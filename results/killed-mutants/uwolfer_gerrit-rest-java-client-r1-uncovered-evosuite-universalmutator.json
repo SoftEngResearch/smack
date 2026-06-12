@@ -1,0 +1,130 @@
+[
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "com.google.gerrit.extensions.client.GerritTopMenu_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "265",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ChangeApiRestClient.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "261",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ChangeApiRestClient_261Test",
+        "test_method_name": "testLine265()"
+    },
+    {
+        "inline_test_linenumber": "265",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ChangeApiRestClient.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "261",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ChangeApiRestClient_261Test",
+        "test_method_name": "testLine265()"
+    },
+    {
+        "inline_test_linenumber": "520",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "515",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_515Test",
+        "test_method_name": "testLine520()"
+    }
+]

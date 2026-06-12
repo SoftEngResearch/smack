@@ -1,0 +1,2746 @@
+[
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "49",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByPathProcessor.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "44",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test",
+        "test_method_name": "testLine49()"
+    },
+    {
+        "inline_test_linenumber": "48",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByPathProcessor.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "44",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test",
+        "test_method_name": "testLine48()"
+    },
+    {
+        "inline_test_linenumber": "48",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByPathProcessor.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "44",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test",
+        "test_method_name": "testLine48()"
+    },
+    {
+        "inline_test_linenumber": "49",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByPathProcessor.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "44",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test",
+        "test_method_name": "testLine49()"
+    },
+    {
+        "inline_test_linenumber": "82",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine82()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "82",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine82()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "82",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine82()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "82",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine82()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "98",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_98Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "66",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/url/impl/RegexBasedContentBundleUrlParser.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.craftercms.core.util.url.impl.RegexBasedContentBundleUrlParser_61Test",
+        "test_method_name": "testLine66()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/url/impl/RegexBasedContentBundleUrlParser.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.craftercms.core.util.url.impl.RegexBasedContentBundleUrlParser_61Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "66",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/url/impl/RegexBasedContentBundleUrlParser.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.craftercms.core.util.url.impl.RegexBasedContentBundleUrlParser_61Test",
+        "test_method_name": "testLine66()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/url/impl/RegexBasedContentBundleUrlParser.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.craftercms.core.util.url.impl.RegexBasedContentBundleUrlParser_61Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "76",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "72",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_72Test",
+        "test_method_name": "testLine76()"
+    },
+    {
+        "inline_test_linenumber": "76",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/xml/mergers/impl/strategies/AbstractInheritFromHierarchyMergeStrategy.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "72",
+        "test_class_name": "org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_72Test",
+        "test_method_name": "testLine76()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/LongToShortUrlTransformer.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.craftercms.core.url.impl.LongToShortUrlTransformer_57Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/LongToShortUrlTransformer.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.craftercms.core.url.impl.LongToShortUrlTransformer_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "62",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/LongToShortUrlTransformer.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.craftercms.core.url.impl.LongToShortUrlTransformer_57Test",
+        "test_method_name": "testLine62()"
+    },
+    {
+        "inline_test_linenumber": "59",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ReplaceSubstringUrlTransformer.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.url.impl.ReplaceSubstringUrlTransformer_51Test",
+        "test_method_name": "testLine59()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ReplaceSubstringUrlTransformer.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.url.impl.ReplaceSubstringUrlTransformer_51Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "55",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ReplaceSubstringUrlTransformer.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.url.impl.ReplaceSubstringUrlTransformer_51Test",
+        "test_method_name": "testLine55()"
+    },
+    {
+        "inline_test_linenumber": "53",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ExtractRequestAttributesUrlTransformer.java",
+        "killed_mutant_id": 38,
+        "target_stmt_linenumber": "48",
+        "test_class_name": "org.craftercms.core.url.impl.ExtractRequestAttributesUrlTransformer_48Test",
+        "test_method_name": "testLine53()"
+    },
+    {
+        "inline_test_linenumber": "53",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ExtractRequestAttributesUrlTransformer.java",
+        "killed_mutant_id": 39,
+        "target_stmt_linenumber": "48",
+        "test_class_name": "org.craftercms.core.url.impl.ExtractRequestAttributesUrlTransformer_48Test",
+        "test_method_name": "testLine53()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/service/CachingOptions.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.craftercms.core.service.CachingOptions_99Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ContentBundleShortToLongUrlTransformer.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "105",
+        "test_class_name": "org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ShortToLongUrlTransformer.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "94",
+        "test_class_name": "org.craftercms.core.url.impl.ShortToLongUrlTransformer_94Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ShortToLongUrlTransformer.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "94",
+        "test_class_name": "org.craftercms.core.url.impl.ShortToLongUrlTransformer_94Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/url/impl/ShortToLongUrlTransformer.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "94",
+        "test_class_name": "org.craftercms.core.url.impl.ShortToLongUrlTransformer_94Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "55",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/UrlUtils.java",
+        "killed_mutant_id": 80,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.util.UrlUtils_51Test",
+        "test_method_name": "testLine55()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/UrlUtils.java",
+        "killed_mutant_id": 80,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.util.UrlUtils_51Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "55",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/UrlUtils.java",
+        "killed_mutant_id": 81,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.util.UrlUtils_51Test",
+        "test_method_name": "testLine55()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/util/UrlUtils.java",
+        "killed_mutant_id": 81,
+        "target_stmt_linenumber": "51",
+        "test_class_name": "org.craftercms.core.util.UrlUtils_51Test",
+        "test_method_name": "testLine56()"
+    }
+]

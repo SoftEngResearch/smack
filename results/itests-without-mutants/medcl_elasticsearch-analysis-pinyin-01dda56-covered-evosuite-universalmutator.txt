@@ -1,0 +1,3 @@
+medcl_elasticsearch-analysis-pinyin;org.elasticsearch.index.analysis.PinyinAlphabetTokenizer;127;134
+medcl_elasticsearch-analysis-pinyin;org.elasticsearch.index.analysis.PinyinAlphabetTokenizer;129;137
+medcl_elasticsearch-analysis-pinyin;org.elasticsearch.index.analysis.PinyinAlphabetTokenizer;86;91

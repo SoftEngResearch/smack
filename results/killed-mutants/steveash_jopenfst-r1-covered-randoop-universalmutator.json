@@ -1,0 +1,314 @@
+[
+    {
+        "inline_test_linenumber": "265",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/io/Convert.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "261",
+        "test_class_name": "com.github.steveash.jopenfst.io.Convert_261Test",
+        "test_method_name": "testLine265()"
+    },
+    {
+        "inline_test_linenumber": "128",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableArc.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.github.steveash.jopenfst.MutableArc_124Test",
+        "test_method_name": "testLine128()"
+    },
+    {
+        "inline_test_linenumber": "128",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableArc.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.github.steveash.jopenfst.MutableArc_124Test",
+        "test_method_name": "testLine128()"
+    },
+    {
+        "inline_test_linenumber": "84",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableArc.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "80",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableArc_80Test",
+        "test_method_name": "testLine84()"
+    },
+    {
+        "inline_test_linenumber": "84",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableArc.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "80",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableArc_80Test",
+        "test_method_name": "testLine84()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "179",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/MutableState.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "173",
+        "test_class_name": "com.github.steveash.jopenfst.MutableState_173Test",
+        "test_method_name": "testLine179()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 39,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 41,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 43,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "71",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/IndexWeight.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "66",
+        "test_class_name": "com.github.steveash.jopenfst.IndexWeight_66Test",
+        "test_method_name": "testLine71()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 65,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/steveash_jopenfst/src/main/java/com/github/steveash/jopenfst/ImmutableState.java",
+        "killed_mutant_id": 69,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.github.steveash.jopenfst.ImmutableState_90Test",
+        "test_method_name": "testLine94()"
+    }
+]

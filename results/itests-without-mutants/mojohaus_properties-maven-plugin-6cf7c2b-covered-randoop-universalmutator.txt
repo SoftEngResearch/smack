@@ -1,0 +1,4 @@
+mojohaus_properties-maven-plugin;org.codehaus.mojo.properties.ExpansionBuffer;36;42
+mojohaus_properties-maven-plugin;org.codehaus.mojo.properties.ReadPropertiesMojo;379;383
+mojohaus_properties-maven-plugin;org.codehaus.mojo.properties.ExpansionBuffer;110;122
+mojohaus_properties-maven-plugin;org.codehaus.mojo.properties.ExpansionBuffer;87;94

@@ -1,0 +1,561 @@
+[
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 1,
+        "killed": true,
+        "time": 8.739282131195068
+    },
+    {
+        "id": 2,
+        "killed": false,
+        "time": 8.708182573318481
+    },
+    {
+        "id": 3,
+        "killed": false,
+        "time": 8.719976663589478
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 4,
+        "killed": true,
+        "time": 8.662322998046875
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 5,
+        "killed": true,
+        "time": 8.829687595367432
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 6,
+        "killed": true,
+        "time": 8.70104432106018
+    },
+    {
+        "id": 7,
+        "killed": false,
+        "time": 8.739080667495728
+    },
+    {
+        "id": 8,
+        "killed": false,
+        "time": 8.889708280563354
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 12,
+        "killed": true,
+        "time": 8.786508321762085
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 13,
+        "killed": true,
+        "time": 8.820793151855469
+    },
+    {
+        "id": 14,
+        "killed": false,
+        "time": 8.876404285430908
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 15,
+        "killed": true,
+        "time": 8.875007152557373
+    },
+    {
+        "exception": "expected: <4*E> but was: <>",
+        "id": 16,
+        "killed": true,
+        "time": 8.800863265991211
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 17,
+        "killed": true,
+        "time": 8.902516603469849
+    },
+    {
+        "exception": "expected: <4*E> but was: <*E>",
+        "id": 18,
+        "killed": true,
+        "time": 8.726303339004517
+    },
+    {
+        "exception": "expected: <4*E> but was: <4*E+>",
+        "id": 19,
+        "killed": true,
+        "time": 8.757404327392578
+    },
+    {
+        "exception": "String index out of range: -3",
+        "id": 20,
+        "killed": true,
+        "time": 8.759290933609009
+    },
+    {
+        "exception": "expected: <4*E> but was: <4*>",
+        "id": 21,
+        "killed": true,
+        "time": 8.674292087554932
+    },
+    {
+        "exception": "expected: <4*E> but was: <4>",
+        "id": 22,
+        "killed": true,
+        "time": 8.766828536987305
+    },
+    {
+        "exception": "expected: <4*E> but was: <*E>",
+        "id": 23,
+        "killed": true,
+        "time": 8.795133590698242
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 24,
+        "killed": true,
+        "time": 8.813449382781982
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 25,
+        "killed": true,
+        "time": 8.857399702072144
+    },
+    {
+        "exception": "expected: <248> but was: <-1>",
+        "id": 26,
+        "killed": true,
+        "time": 8.8654146194458
+    },
+    {
+        "id": 27,
+        "killed": false,
+        "time": 8.792391777038574
+    },
+    {
+        "id": 28,
+        "killed": false,
+        "time": 8.664571762084961
+    },
+    {
+        "id": 29,
+        "killed": false,
+        "time": 8.645253419876099
+    },
+    {
+        "id": 30,
+        "killed": false,
+        "time": 8.719141483306885
+    },
+    {
+        "id": 31,
+        "killed": false,
+        "time": 8.701830387115479
+    },
+    {
+        "id": 32,
+        "killed": false,
+        "time": 8.770793199539185
+    },
+    {
+        "id": 33,
+        "killed": false,
+        "time": 8.753588438034058
+    },
+    {
+        "id": 34,
+        "killed": false,
+        "time": 8.844985961914062
+    },
+    {
+        "id": 35,
+        "killed": false,
+        "time": 8.71993613243103
+    },
+    {
+        "id": 36,
+        "killed": false,
+        "time": 8.779099464416504
+    },
+    {
+        "id": 37,
+        "killed": false,
+        "time": 8.762668132781982
+    },
+    {
+        "id": 38,
+        "killed": false,
+        "time": 8.806113719940186
+    },
+    {
+        "id": 39,
+        "killed": false,
+        "time": 8.810812711715698
+    },
+    {
+        "id": 40,
+        "killed": false,
+        "time": 8.70438528060913
+    },
+    {
+        "id": 41,
+        "killed": false,
+        "time": 8.747758626937866
+    },
+    {
+        "exception": "String index out of range: 2",
+        "id": 42,
+        "killed": true,
+        "time": 8.861913204193115
+    },
+    {
+        "exception": "expected: <l> but was: <>",
+        "id": 43,
+        "killed": true,
+        "time": 8.939973831176758
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 44,
+        "killed": true,
+        "time": 8.759658813476562
+    },
+    {
+        "exception": "expected: <l> but was: <ll>",
+        "id": 45,
+        "killed": true,
+        "time": 8.77039384841919
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 46,
+        "killed": true,
+        "time": 8.59003734588623
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 47,
+        "killed": true,
+        "time": 8.779532194137573
+    },
+    {
+        "exception": "expected: <l> but was: <ll>",
+        "id": 48,
+        "killed": true,
+        "time": 8.874537467956543
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 49,
+        "killed": true,
+        "time": 8.765800476074219
+    },
+    {
+        "exception": "expected: <l> but was: <>",
+        "id": 50,
+        "killed": true,
+        "time": 8.847621202468872
+    },
+    {
+        "exception": "expected: <l> but was: <ll>",
+        "id": 51,
+        "killed": true,
+        "time": 8.784045934677124
+    },
+    {
+        "exception": "expected: <l> but was: <ll>",
+        "id": 52,
+        "killed": true,
+        "time": 8.797221422195435
+    },
+    {
+        "exception": "expected: <l> but was: <>",
+        "id": 53,
+        "killed": true,
+        "time": 8.715817928314209
+    },
+    {
+        "exception": "expected: <l> but was: <>",
+        "id": 54,
+        "killed": true,
+        "time": 8.655646562576294
+    },
+    {
+        "exception": "expected: <l> but was: <ll>",
+        "id": 55,
+        "killed": true,
+        "time": 8.781152486801147
+    },
+    {
+        "exception": "expected: <l> but was: <>",
+        "id": 56,
+        "killed": true,
+        "time": 8.83131217956543
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 57,
+        "killed": true,
+        "time": 8.731873035430908
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 58,
+        "killed": true,
+        "time": 8.889846324920654
+    },
+    {
+        "id": 59,
+        "killed": false,
+        "time": 8.871529340744019
+    },
+    {
+        "id": 60,
+        "killed": false,
+        "time": 8.650696992874146
+    },
+    {
+        "id": 61,
+        "killed": false,
+        "time": 8.824732065200806
+    },
+    {
+        "id": 62,
+        "killed": false,
+        "time": 8.711329221725464
+    },
+    {
+        "id": 63,
+        "killed": false,
+        "time": 8.79970383644104
+    },
+    {
+        "id": 64,
+        "killed": false,
+        "time": 8.551650285720825
+    },
+    {
+        "id": 65,
+        "killed": false,
+        "time": 8.789596319198608
+    },
+    {
+        "id": 66,
+        "killed": false,
+        "time": 8.642801284790039
+    },
+    {
+        "id": 67,
+        "killed": false,
+        "time": 8.747835636138916
+    },
+    {
+        "id": 68,
+        "killed": false,
+        "time": 8.762037754058838
+    },
+    {
+        "id": 69,
+        "killed": false,
+        "time": 8.803931951522827
+    },
+    {
+        "id": 70,
+        "killed": false,
+        "time": 8.847062349319458
+    },
+    {
+        "id": 71,
+        "killed": false,
+        "time": 8.828157186508179
+    },
+    {
+        "id": 72,
+        "killed": false,
+        "time": 8.745534420013428
+    },
+    {
+        "id": 73,
+        "killed": false,
+        "time": 8.81418514251709
+    },
+    {
+        "id": 74,
+        "killed": false,
+        "time": 8.78026008605957
+    },
+    {
+        "exception": "15",
+        "id": 75,
+        "killed": true,
+        "time": 8.652829647064209
+    },
+    {
+        "id": 76,
+        "killed": false,
+        "time": 8.66421103477478
+    },
+    {
+        "id": 77,
+        "killed": false,
+        "time": 8.777590990066528
+    },
+    {
+        "exception": "",
+        "id": 78,
+        "killed": true,
+        "time": 8.884203910827637
+    },
+    {
+        "id": 79,
+        "killed": false,
+        "time": 8.767979621887207
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 80,
+        "killed": true,
+        "time": 8.829776048660278
+    },
+    {
+        "exception": "",
+        "id": 81,
+        "killed": true,
+        "time": 8.688827276229858
+    },
+    {
+        "id": 82,
+        "killed": false,
+        "time": 8.638727188110352
+    },
+    {
+        "exception": "",
+        "id": 83,
+        "killed": true,
+        "time": 8.732332468032837
+    },
+    {
+        "exception": "",
+        "id": 84,
+        "killed": true,
+        "time": 8.812038898468018
+    },
+    {
+        "id": 85,
+        "killed": false,
+        "time": 8.831268072128296
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 86,
+        "killed": true,
+        "time": 8.961341381072998
+    },
+    {
+        "id": 89,
+        "killed": false,
+        "time": 8.707733631134033
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <39gFX=t.i([\u007fiM<[,RL>",
+        "id": 90,
+        "killed": true,
+        "time": 8.875596761703491
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 91,
+        "killed": true,
+        "time": 8.715348720550537
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <_closeX_close=_closet_close._closei_close(_close[_close\u007f_closei_closeM_close<_close[_close,_closeR_closeL_close>",
+        "id": 92,
+        "killed": true,
+        "time": 8.774648427963257
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <9gFX=t.i([\u007fiM<[,RL>",
+        "id": 93,
+        "killed": true,
+        "time": 8.833240509033203
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <=t.i([\u007fiM<[,RL>",
+        "id": 94,
+        "killed": true,
+        "time": 8.905687808990479
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <FX=t.i([\u007fiM<[,RL>",
+        "id": 95,
+        "killed": true,
+        "time": 8.648030996322632
+    },
+    {
+        "id": 96,
+        "killed": false,
+        "time": 8.91093921661377
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <39gFX=t.i([\u007fiM<[,RL>",
+        "id": 97,
+        "killed": true,
+        "time": 8.786903381347656
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 98,
+        "killed": true,
+        "time": 8.84691858291626
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <_openX_open=_opent_open._openi_open(_open[_open\u007f_openi_openM_open<_open[_open,_openR_openL_open>",
+        "id": 99,
+        "killed": true,
+        "time": 8.735142469406128
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <9gFX=t.i([\u007fiM<[,RL>",
+        "id": 100,
+        "killed": true,
+        "time": 8.830353498458862
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <=t.i([\u007fiM<[,RL>",
+        "id": 101,
+        "killed": true,
+        "time": 8.757635116577148
+    },
+    {
+        "exception": "expected: <X=t.i([\u007fiM<[,RL> but was: <FX=t.i([\u007fiM<[,RL>",
+        "id": 102,
+        "killed": true,
+        "time": 8.71867823600769
+    },
+    {
+        "id": 103,
+        "killed": false,
+        "time": 8.807950019836426
+    },
+    {
+        "id": 104,
+        "killed": false,
+        "time": 8.653714656829834
+    },
+    {
+        "id": 105,
+        "killed": false,
+        "time": 8.764851093292236
+    },
+    {
+        "id": 106,
+        "killed": false,
+        "time": 8.838226556777954
+    }
+]

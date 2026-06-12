@@ -1,0 +1,92 @@
+[
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <robleminfo[null]>",
+        "id": 0,
+        "killed": true,
+        "time": 3.077397346496582
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <Pprobleminfo[null]>",
+        "id": 1,
+        "killed": true,
+        "time": 3.0688517093658447
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <robleminfo[null]>",
+        "id": 2,
+        "killed": true,
+        "time": 3.1080281734466553
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 3,
+        "killed": true,
+        "time": 3.1122517585754395
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 4,
+        "killed": true,
+        "time": 3.0773746967315674
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 5,
+        "killed": true,
+        "time": 3.0816564559936523
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <robleminfo[null]>",
+        "id": 6,
+        "killed": true,
+        "time": 3.0550599098205566
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <Prrobleminfo[null]>",
+        "id": 7,
+        "killed": true,
+        "time": 3.0540621280670166
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <Pobleminfo[null]>",
+        "id": 8,
+        "killed": true,
+        "time": 3.116560935974121
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 9,
+        "killed": true,
+        "time": 3.108689546585083
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <robleminfo[null]>",
+        "id": 10,
+        "killed": true,
+        "time": 3.121242046356201
+    },
+    {
+        "exception": "expected: <Probleminfo[null]> but was: <Pprobleminfo[null]>",
+        "id": 11,
+        "killed": true,
+        "time": 3.0585777759552
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 12,
+        "killed": true,
+        "time": 3.0925846099853516
+    },
+    {
+        "exception": "expected: <TestSubmitRuleInfo{status=null, errorMessage=null, ok=null, reject=null, need=null, may=null, impossible=null}/suggest_reviewers?application%2Fvnd.git-lfs%2Bjson%3B+charset%3Dutf-8> but was: <TestSubmitRuleInfo{status=null, errorMessage=null, ok=null, reject=null, need=null, may=null, impossible=null}>",
+        "id": 13,
+        "killed": true,
+        "time": 3.151273488998413
+    },
+    {
+        "exception": "Conversion = 'F'",
+        "id": 14,
+        "killed": true,
+        "time": 3.195835590362549
+    }
+]

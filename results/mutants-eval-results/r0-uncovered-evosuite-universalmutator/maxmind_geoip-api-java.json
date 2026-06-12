@@ -1,0 +1,384 @@
+[
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 0,
+        "killed": true,
+        "time": 2.835980176925659
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 1,
+        "killed": true,
+        "time": 2.855353355407715
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 2,
+        "killed": true,
+        "time": 2.848674774169922
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 3,
+        "killed": true,
+        "time": 2.898591995239258
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 4,
+        "killed": true,
+        "time": 2.8419029712677
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 5,
+        "killed": true,
+        "time": 2.8595776557922363
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 6,
+        "killed": true,
+        "time": 2.8667781352996826
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 7,
+        "killed": true,
+        "time": 2.8400275707244873
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 8,
+        "killed": true,
+        "time": 2.800485849380493
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 9,
+        "killed": true,
+        "time": 2.844287395477295
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 10,
+        "killed": true,
+        "time": 2.840256452560425
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 11,
+        "killed": true,
+        "time": 2.8386459350585938
+    },
+    {
+        "id": 12,
+        "killed": false,
+        "time": 2.8186938762664795
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 13,
+        "killed": true,
+        "time": 2.85384464263916
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 14,
+        "killed": true,
+        "time": 2.8824219703674316
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 15,
+        "killed": true,
+        "time": 2.9090054035186768
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 16,
+        "killed": true,
+        "time": 2.7800872325897217
+    },
+    {
+        "id": 17,
+        "killed": false,
+        "time": 2.8815107345581055
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <829952.0>",
+        "id": 18,
+        "killed": true,
+        "time": 2.7310681343078613
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-0.0>",
+        "id": 19,
+        "killed": true,
+        "time": 2.8170156478881836
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-0.0>",
+        "id": 20,
+        "killed": true,
+        "time": 2.7496068477630615
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <0.0>",
+        "id": 21,
+        "killed": true,
+        "time": 2.785785675048828
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <1.790967808E9>",
+        "id": 22,
+        "killed": true,
+        "time": 2.8316702842712402
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-103744.0>",
+        "id": 23,
+        "killed": true,
+        "time": 2.783972978591919
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-103744.0>",
+        "id": 24,
+        "killed": true,
+        "time": 2.7976417541503906
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-103744.0>",
+        "id": 25,
+        "killed": true,
+        "time": 2.761394500732422
+    },
+    {
+        "exception": "expected: <-1.6778092119925E7> but was: <-1.6777216E7>",
+        "id": 26,
+        "killed": true,
+        "time": 2.7838494777679443
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-3242.0>",
+        "id": 27,
+        "killed": true,
+        "time": 2.7703840732574463
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-2.6558464E7>",
+        "id": 28,
+        "killed": true,
+        "time": 2.7942538261413574
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-1.699741696E9>",
+        "id": 29,
+        "killed": true,
+        "time": 2.7603073120117188
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <1.790967808E9>",
+        "id": 30,
+        "killed": true,
+        "time": 2.7707343101501465
+    },
+    {
+        "exception": "expected: <-829952.0> but was: <-1.34217728E9>",
+        "id": 31,
+        "killed": true,
+        "time": 2.7736032009124756
+    },
+    {
+        "exception": "expected: <-29491650> but was: <29490750>",
+        "id": 32,
+        "killed": true,
+        "time": 2.7881860733032227
+    },
+    {
+        "exception": "expected: <-29491650> but was: <386138112>",
+        "id": 33,
+        "killed": true,
+        "time": 2.7885115146636963
+    },
+    {
+        "exception": "expected: <-29491650> but was: <0>",
+        "id": 34,
+        "killed": true,
+        "time": 2.803920030593872
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-450>",
+        "id": 35,
+        "killed": true,
+        "time": 2.744920015335083
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-29250>",
+        "id": 36,
+        "killed": true,
+        "time": 2.793262481689453
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-1887437250>",
+        "id": 37,
+        "killed": true,
+        "time": 2.787862539291382
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-115650>",
+        "id": 38,
+        "killed": true,
+        "time": 2.735358953475952
+    },
+    {
+        "exception": "expected: <-29491650> but was: <2147483198>",
+        "id": 39,
+        "killed": true,
+        "time": 2.819666862487793
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-29491200>",
+        "id": 40,
+        "killed": true,
+        "time": 2.808304786682129
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-900>",
+        "id": 41,
+        "killed": true,
+        "time": 2.764878511428833
+    },
+    {
+        "exception": "inlinetests/com/maxmind/geoip/LookupService_358Test.java:71: error: cannot find symbol",
+        "id": 42,
+        "killed": true,
+        "time": 2.1234939098358154
+    },
+    {
+        "exception": "expected: <-29491650> but was: <2147483198>",
+        "id": 43,
+        "killed": true,
+        "time": 2.764296770095825
+    },
+    {
+        "exception": "inlinetests/com/maxmind/geoip/LookupService_358Test.java:71: error: cannot find symbol",
+        "id": 44,
+        "killed": true,
+        "time": 2.139641761779785
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-2250>",
+        "id": 45,
+        "killed": true,
+        "time": 2.7945022583007812
+    },
+    {
+        "exception": "inlinetests/com/maxmind/geoip/LookupService_358Test.java:71: error: cannot find symbol",
+        "id": 46,
+        "killed": true,
+        "time": 2.1041245460510254
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-7373250>",
+        "id": 47,
+        "killed": true,
+        "time": 2.7868943214416504
+    },
+    {
+        "exception": "inlinetests/com/maxmind/geoip/LookupService_358Test.java:71: error: cannot find symbol",
+        "id": 48,
+        "killed": true,
+        "time": 2.1070168018341064
+    },
+    {
+        "exception": "expected: <-29491650> but was: <-117965250>",
+        "id": 49,
+        "killed": true,
+        "time": 2.811624526977539
+    },
+    {
+        "exception": "expected: <-2> but was: <0>",
+        "id": 50,
+        "killed": true,
+        "time": 2.798731565475464
+    },
+    {
+        "exception": "expected: <-2> but was: <1>",
+        "id": 51,
+        "killed": true,
+        "time": 2.794743776321411
+    },
+    {
+        "exception": "expected: <-2> but was: <1>",
+        "id": 52,
+        "killed": true,
+        "time": 2.793119430541992
+    },
+    {
+        "exception": "expected: <-2> but was: <0>",
+        "id": 53,
+        "killed": true,
+        "time": 2.7451727390289307
+    },
+    {
+        "exception": "expected: <-2> but was: <-257>",
+        "id": 54,
+        "killed": true,
+        "time": 2.7546627521514893
+    },
+    {
+        "exception": "expected: <-2> but was: <-16777217>",
+        "id": 55,
+        "killed": true,
+        "time": 2.77266001701355
+    },
+    {
+        "exception": "expected: <-301989888> but was: <-33056>",
+        "id": 56,
+        "killed": true,
+        "time": 2.7753331661224365
+    },
+    {
+        "exception": "expected: <-301989888> but was: <1879048192>",
+        "id": 57,
+        "killed": true,
+        "time": 2.7673752307891846
+    },
+    {
+        "exception": "expected: <-2> but was: <-1>",
+        "id": 58,
+        "killed": true,
+        "time": 2.754586935043335
+    },
+    {
+        "exception": "expected: <-301989888> but was: <-2066>",
+        "id": 59,
+        "killed": true,
+        "time": 2.799950122833252
+    },
+    {
+        "exception": "expected: <-301989888> but was: <1879048192>",
+        "id": 60,
+        "killed": true,
+        "time": 2.725095272064209
+    },
+    {
+        "exception": "expected: <-301989888> but was: <-66112>",
+        "id": 61,
+        "killed": true,
+        "time": 2.796177625656128
+    },
+    {
+        "exception": "expected: <-301989888> but was: <-1083179008>",
+        "id": 62,
+        "killed": true,
+        "time": 2.808070659637451
+    },
+    {
+        "exception": "expected: <-301989888> but was: <-1073741824>",
+        "id": 63,
+        "killed": true,
+        "time": 2.7649810314178467
+    }
+]

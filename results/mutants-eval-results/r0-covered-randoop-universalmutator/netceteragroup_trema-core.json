@@ -1,0 +1,58 @@
+[
+    {
+        "id": 0,
+        "killed": false,
+        "time": 2.874755382537842
+    },
+    {
+        "exception": "expected: < [Key]> but was: <\\r>",
+        "id": 1,
+        "killed": true,
+        "time": 2.9131014347076416
+    },
+    {
+        "exception": "expected: <com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.ParseException: Value> but was: <com.netcetera.trema.core.exporting.ExportException: \\rValue>",
+        "id": 2,
+        "killed": true,
+        "time": 2.8725500106811523
+    },
+    {
+        "id": 3,
+        "killed": false,
+        "time": 2.8639583587646484
+    },
+    {
+        "exception": "expected: <com.netcetera.trema.core.ParseException: '> but was: <\\r\\n>",
+        "id": 4,
+        "killed": true,
+        "time": 2.9249184131622314
+    },
+    {
+        "exception": "expected: <com.netcetera.trema.core.exporting.ExportException: Unknown change> but was: <\\r\\nUnknown change>",
+        "id": 5,
+        "killed": true,
+        "time": 2.8844552040100098
+    },
+    {
+        "id": 6,
+        "killed": false,
+        "time": 2.923215866088867
+    },
+    {
+        "exception": "expected: <com.netcetera.trema.core.ParseException: translated [com.netcetera.trema.core.ParseException: ]> but was: <\\n>",
+        "id": 7,
+        "killed": true,
+        "time": 3.0121030807495117
+    },
+    {
+        "exception": "expected: <The master language \"Value\" does not exist in the database> but was: <\\n>",
+        "id": 8,
+        "killed": true,
+        "time": 2.9374349117279053
+    },
+    {
+        "id": 9,
+        "killed": false,
+        "time": 2.9601309299468994
+    }
+]

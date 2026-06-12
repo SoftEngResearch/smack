@@ -1,0 +1,154 @@
+[
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/Endpoint.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "118",
+        "test_class_name": "org.hyperledger.fabric.sdk.Endpoint_118Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "372",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "367",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_367Test",
+        "test_method_name": "testLine372()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "161",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java",
+        "killed_mutant_id": 38,
+        "target_stmt_linenumber": "157",
+        "test_class_name": "org.hyperledger.fabric.sdk.helper.Utils_157Test",
+        "test_method_name": "testLine161()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/security/certgen/TLSCertificateBuilder.java",
+        "killed_mutant_id": 41,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.hyperledger.fabric.sdk.security.certgen.TLSCertificateBuilder_113Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "38",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/identity/IdemixRoles.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "34",
+        "test_class_name": "org.hyperledger.fabric.sdk.identity.IdemixRoles_34Test",
+        "test_method_name": "testLine38()"
+    }
+]

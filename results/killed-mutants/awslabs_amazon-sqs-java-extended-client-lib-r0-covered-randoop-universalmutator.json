@@ -1,0 +1,834 @@
+[
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "1025",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1025()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "1036",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1036()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "1025",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1025()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "978",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine978()"
+    },
+    {
+        "inline_test_linenumber": "955",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine955()"
+    },
+    {
+        "inline_test_linenumber": "959",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine959()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "1010",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1010()"
+    },
+    {
+        "inline_test_linenumber": "1033",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1033()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "947",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine947()"
+    },
+    {
+        "inline_test_linenumber": "981",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine981()"
+    },
+    {
+        "inline_test_linenumber": "985",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine985()"
+    },
+    {
+        "inline_test_linenumber": "1025",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1025()"
+    },
+    {
+        "inline_test_linenumber": "979",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine979()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "994",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine994()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "1028",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1028()"
+    },
+    {
+        "inline_test_linenumber": "1020",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1020()"
+    },
+    {
+        "inline_test_linenumber": "1009",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1009()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "991",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine991()"
+    },
+    {
+        "inline_test_linenumber": "1016",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1016()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "958",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine958()"
+    },
+    {
+        "inline_test_linenumber": "1038",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1038()"
+    },
+    {
+        "inline_test_linenumber": "992",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine992()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "1003",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1003()"
+    },
+    {
+        "inline_test_linenumber": "1022",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1022()"
+    },
+    {
+        "inline_test_linenumber": "984",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine984()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    },
+    {
+        "inline_test_linenumber": "1014",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1014()"
+    },
+    {
+        "inline_test_linenumber": "974",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine974()"
+    },
+    {
+        "inline_test_linenumber": "1037",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1037()"
+    },
+    {
+        "inline_test_linenumber": "975",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine975()"
+    },
+    {
+        "inline_test_linenumber": "967",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine967()"
+    },
+    {
+        "inline_test_linenumber": "976",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine976()"
+    },
+    {
+        "inline_test_linenumber": "1031",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1031()"
+    },
+    {
+        "inline_test_linenumber": "1027",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine1027()"
+    },
+    {
+        "inline_test_linenumber": "964",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine964()"
+    },
+    {
+        "inline_test_linenumber": "950",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/awslabs_amazon-sqs-java-extended-client-lib/src/main/java/com/amazon/sqs/javamessaging/AmazonSQSExtendedClient.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "891",
+        "test_class_name": "com.amazon.sqs.javamessaging.AmazonSQSExtendedClient_891Test",
+        "test_method_name": "testLine950()"
+    }
+]

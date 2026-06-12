@@ -1,0 +1,114 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 0,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, 0) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 1,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, 1) + name().substring(0).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 2,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(1, 1) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 3,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(-1, 1) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 4,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, -1) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 5,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, 1) + name().substring(-1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 6,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring((0+1), 1) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 7,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, (1+1)) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 8,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, 1) + name().substring((1+1)).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 9,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring((0-1), 1) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 10,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, (1-1)) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 11,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring(0, 1) + name().substring((1-1)).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gerrit/extensions/client/GerritTopMenu.java",
+        "id": 12,
+        "linenumber": 28,
+        "mutated_code": "    menuName = name().substring ( 1,0) + name().substring(1).toLowerCase();",
+        "orginal_code": "    menuName = name().substring(0, 1) + name().substring(1).toLowerCase();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ChangeApiRestClient.java",
+        "id": 13,
+        "linenumber": 261,
+        "mutated_code": "        String request = getRequestPath() + String.format(\"\", queryPart);",
+        "orginal_code": "        String request = getRequestPath() + String.format(\"/suggest_reviewers?%s\", queryPart);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ChangeApiRestClient.java",
+        "id": 14,
+        "linenumber": 261,
+        "mutated_code": "        String request = getRequestPath() + String.format ( queryPart,\"/suggest_reviewers?%s\");",
+        "orginal_code": "        String request = getRequestPath() + String.format(\"/suggest_reviewers?%s\", queryPart);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "id": 15,
+        "linenumber": 515,
+        "mutated_code": "        String message = String.format(\"\",",
+        "orginal_code": "        String message = String.format(\"Request not successful. Message: %s. Status-Code: %s. Content: %s.\","
+    }
+]

@@ -1,0 +1,191 @@
+[
+    {
+        "exception": "expected: <-1> but was: <0>",
+        "id": 0,
+        "killed": true,
+        "time": 3.132988929748535
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 1,
+        "killed": true,
+        "time": 3.187217950820923
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <rg.apache.maven.plugin.Mojo>",
+        "id": 2,
+        "killed": true,
+        "time": 3.1728105545043945
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 3,
+        "killed": true,
+        "time": 3.2485642433166504
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <rg.apache.maven.plugin.Mojo>",
+        "id": 4,
+        "killed": true,
+        "time": 3.185901165008545
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <rg.apache.maven.plugin.Mojo>",
+        "id": 5,
+        "killed": true,
+        "time": 3.1733250617980957
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <.apache.maven.plugin.Mojo>",
+        "id": 6,
+        "killed": true,
+        "time": 3.2704405784606934
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 7,
+        "killed": true,
+        "time": 3.1760916709899902
+    },
+    {
+        "exception": "expected: <g.apache.maven.plugin.Mojo> but was: <rg.apache.maven.plugin.Mojo>",
+        "id": 8,
+        "killed": true,
+        "time": 3.1501948833465576
+    },
+    {
+        "exception": "expected: <-1> but was: <0>",
+        "id": 9,
+        "killed": true,
+        "time": 3.171926259994507
+    },
+    {
+        "id": 10,
+        "killed": false,
+        "time": 3.179797887802124
+    },
+    {
+        "id": 11,
+        "killed": false,
+        "time": 3.231117010116577
+    },
+    {
+        "id": 12,
+        "killed": false,
+        "time": 3.2534196376800537
+    },
+    {
+        "id": 13,
+        "killed": false,
+        "time": 3.1361441612243652
+    },
+    {
+        "id": 14,
+        "killed": false,
+        "time": 3.2520453929901123
+    },
+    {
+        "id": 15,
+        "killed": false,
+        "time": 3.235889434814453
+    },
+    {
+        "id": 16,
+        "killed": false,
+        "time": 3.225064516067505
+    },
+    {
+        "id": 17,
+        "killed": false,
+        "time": 3.1417734622955322
+    },
+    {
+        "id": 18,
+        "killed": false,
+        "time": 3.2740800380706787
+    },
+    {
+        "exception": "expected: <rg.apache.maven.plugin.Mojo> but was: <g.apache.maven.plugin.Mojo>",
+        "id": 24,
+        "killed": true,
+        "time": 3.175424814224243
+    },
+    {
+        "exception": "expected: <rg.apache.maven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 25,
+        "killed": true,
+        "time": 3.122584342956543
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 26,
+        "killed": true,
+        "time": 3.1145851612091064
+    },
+    {
+        "exception": "expected: <rg.apache.maven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 27,
+        "killed": true,
+        "time": 3.1773829460144043
+    },
+    {
+        "exception": "expected: <-1> but was: <0>",
+        "id": 28,
+        "killed": true,
+        "time": 3.201570510864258
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <maven.plugin.Mojo>",
+        "id": 29,
+        "killed": true,
+        "time": 3.1843953132629395
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <pache.maven.plugin.Mojo>",
+        "id": 30,
+        "killed": true,
+        "time": 3.1814136505126953
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <he.maven.plugin.Mojo>",
+        "id": 31,
+        "killed": true,
+        "time": 3.182140350341797
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <.maven.plugin.Mojo>",
+        "id": 32,
+        "killed": true,
+        "time": 3.2264959812164307
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <ven.plugin.Mojo>",
+        "id": 33,
+        "killed": true,
+        "time": 3.1352503299713135
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <e.maven.plugin.Mojo>",
+        "id": 34,
+        "killed": true,
+        "time": 3.1625680923461914
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <org.apache.maven.plugin.Mojo>",
+        "id": 35,
+        "killed": true,
+        "time": 3.183779716491699
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <gin.Mojo>",
+        "id": 36,
+        "killed": true,
+        "time": 3.2466464042663574
+    },
+    {
+        "exception": "expected: <aven.plugin.Mojo> but was: <maven.plugin.Mojo>",
+        "id": 37,
+        "killed": true,
+        "time": 3.105213165283203
+    }
+]

@@ -1,0 +1,170 @@
+[
+    {
+        "inline_test_linenumber": "513",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/ExtendedEmailPublisherDescriptor.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "498",
+        "test_class_name": "hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test",
+        "test_method_name": "testLine513()"
+    },
+    {
+        "inline_test_linenumber": "513",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/ExtendedEmailPublisherDescriptor.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "498",
+        "test_class_name": "hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test",
+        "test_method_name": "testLine513()"
+    },
+    {
+        "inline_test_linenumber": "513",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/ExtendedEmailPublisherDescriptor.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "498",
+        "test_class_name": "hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test",
+        "test_method_name": "testLine513()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/EmailRecipientUtils.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "136",
+        "test_class_name": "hudson.plugins.emailext.EmailRecipientUtils_136Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "103",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "103",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "103",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "103",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "103",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/plugins/content/FailedTestsContent.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "118",
+        "test_class_name": "hudson.plugins.emailext.plugins.content.FailedTestsContent_118Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "89",
+        "test_class_name": "hudson.plugins.emailext.RecipientListStringAnalyser_89Test",
+        "test_method_name": "testLine95()"
+    }
+]

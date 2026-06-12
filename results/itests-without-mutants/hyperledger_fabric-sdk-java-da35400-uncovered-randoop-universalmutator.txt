@@ -1,0 +1,2 @@
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.Channel;2345;2350
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.Channel;2336;2340

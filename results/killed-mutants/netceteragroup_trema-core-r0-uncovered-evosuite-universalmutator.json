@@ -1,0 +1,618 @@
+[
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "114",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine114()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "113",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine113()"
+    },
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "116",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine116()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "com.netcetera.trema.core.exporting.AndroidExporter_104Test",
+        "test_method_name": "testLine110()"
+    }
+]

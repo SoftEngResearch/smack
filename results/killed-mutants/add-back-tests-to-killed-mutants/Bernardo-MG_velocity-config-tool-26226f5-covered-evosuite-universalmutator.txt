@@ -1,0 +1,1 @@
+Bernardo-MG_velocity-config-tool#com.bernardomg.velocity.tool.ConfigTool_288Test#testLine305(),Bernardo-MG_velocity-config-tool-10,Bernardo-MG_velocity-config-tool-12,Bernardo-MG_velocity-config-tool-4,Bernardo-MG_velocity-config-tool-6

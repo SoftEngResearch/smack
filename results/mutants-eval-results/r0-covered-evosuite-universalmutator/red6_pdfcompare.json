@@ -1,0 +1,25 @@
+[
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 19,
+        "killed": true,
+        "time": 2.8261172771453857
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 30,
+        "killed": true,
+        "time": 2.8432421684265137
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 31,
+        "killed": true,
+        "time": 2.81693959236145
+    },
+    {
+        "id": 32,
+        "killed": false,
+        "time": 2.7816946506500244
+    }
+]

@@ -1,0 +1,3 @@
+Bernardo-MG_maven-site-fixer#com.bernardomg.velocity.tool.SiteTool_108Test#testLine112()#r1,Bernardo-MG_maven-site-fixer-10,Bernardo-MG_maven-site-fixer-13,Bernardo-MG_maven-site-fixer-15,Bernardo-MG_maven-site-fixer-16,Bernardo-MG_maven-site-fixer-18,Bernardo-MG_maven-site-fixer-6
+Bernardo-MG_maven-site-fixer#com.bernardomg.velocity.tool.SiteTool_376Test#testLine382()#r0,Bernardo-MG_maven-site-fixer-0,Bernardo-MG_maven-site-fixer-2,Bernardo-MG_maven-site-fixer-3
+Bernardo-MG_maven-site-fixer#com.bernardomg.velocity.tool.SiteTool_108Test#testLine113()#r0,Bernardo-MG_maven-site-fixer-12,Bernardo-MG_maven-site-fixer-14,Bernardo-MG_maven-site-fixer-17,Bernardo-MG_maven-site-fixer-19,Bernardo-MG_maven-site-fixer-21

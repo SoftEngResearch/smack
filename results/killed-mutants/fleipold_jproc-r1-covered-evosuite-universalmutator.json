@@ -1,0 +1,26 @@
+[
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/fleipold_jproc/src/main/java/org/buildobjects/process/ExternalProcessFailureException.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "39",
+        "test_class_name": "org.buildobjects.process.ExternalProcessFailureException_39Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "209",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/fleipold_jproc/src/main/java/org/buildobjects/process/Proc.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "205",
+        "test_class_name": "org.buildobjects.process.Proc_205Test",
+        "test_method_name": "testLine209()"
+    },
+    {
+        "inline_test_linenumber": "209",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/fleipold_jproc/src/main/java/org/buildobjects/process/Proc.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "205",
+        "test_class_name": "org.buildobjects.process.Proc_205Test",
+        "test_method_name": "testLine209()"
+    }
+]

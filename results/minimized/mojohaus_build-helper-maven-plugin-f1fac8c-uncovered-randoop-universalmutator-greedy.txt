@@ -1,0 +1,13 @@
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.ReleasedVersionMojo_130Test#testLine135()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test#testLine421()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test#testLine432()#r0
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_465Test#testLine471()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_128Test#testLine143()#r0
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test#testLine193()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test#testLine198()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test#testLine203()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test#testLine208()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test#testLine213()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test#testLine218()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test#testLine223()#r1
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test#testLine228()#r1

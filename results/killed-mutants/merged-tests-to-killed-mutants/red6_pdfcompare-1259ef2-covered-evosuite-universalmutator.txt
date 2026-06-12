@@ -1,0 +1,6 @@
+red6_pdfcompare#de.redsix.pdfcompare.Exclusions_149Test#testLine153()#r1,red6_pdfcompare-30,red6_pdfcompare-31
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine137()#r0,red6_pdfcompare-19
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine139()#r0,red6_pdfcompare-19
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine135()#r0,red6_pdfcompare-19
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine142()#r0,red6_pdfcompare-19
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine134()#r0,red6_pdfcompare-19

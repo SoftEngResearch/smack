@@ -1,0 +1,1 @@
+red6_pdfcompare#de.redsix.pdfcompare.PdfComparator_492Test#testLine496()#r1,red6_pdfcompare-1,red6_pdfcompare-10,red6_pdfcompare-11,red6_pdfcompare-12,red6_pdfcompare-2,red6_pdfcompare-3,red6_pdfcompare-4,red6_pdfcompare-5,red6_pdfcompare-6,red6_pdfcompare-7,red6_pdfcompare-8,red6_pdfcompare-9

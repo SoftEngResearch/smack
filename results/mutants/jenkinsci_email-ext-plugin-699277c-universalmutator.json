@@ -1,0 +1,30 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/groovy/sandbox/EmailExtScriptTokenMacroWhitelist.java",
+        "id": 0,
+        "linenumber": 67,
+        "mutated_code": "            String name = String.valueOf(args[1]);",
+        "orginal_code": "            String name = String.valueOf(args[0]);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/groovy/sandbox/EmailExtScriptTokenMacroWhitelist.java",
+        "id": 1,
+        "linenumber": 67,
+        "mutated_code": "            String name = String.valueOf(args[-1]);",
+        "orginal_code": "            String name = String.valueOf(args[0]);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/groovy/sandbox/EmailExtScriptTokenMacroWhitelist.java",
+        "id": 2,
+        "linenumber": 67,
+        "mutated_code": "            String name = String.valueOf(args[(0+1)]);",
+        "orginal_code": "            String name = String.valueOf(args[0]);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/groovy/sandbox/EmailExtScriptTokenMacroWhitelist.java",
+        "id": 3,
+        "linenumber": 67,
+        "mutated_code": "            String name = String.valueOf(args[(0-1)]);",
+        "orginal_code": "            String name = String.valueOf(args[0]);"
+    }
+]

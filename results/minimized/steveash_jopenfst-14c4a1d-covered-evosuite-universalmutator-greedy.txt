@@ -1,0 +1,10 @@
+steveash_jopenfst#com.github.steveash.jopenfst.ImmutableArc_80Test#testLine89()#r0
+steveash_jopenfst#com.github.steveash.jopenfst.ImmutableState_90Test#testLine104()#r0
+steveash_jopenfst#com.github.steveash.jopenfst.ImmutableState_90Test#testLine94()#r1
+steveash_jopenfst#com.github.steveash.jopenfst.IndexWeight_66Test#testLine71()#r1
+steveash_jopenfst#com.github.steveash.jopenfst.IndexWeight_66Test#testLine79()#r0
+steveash_jopenfst#com.github.steveash.jopenfst.MutableArc_124Test#testLine128()#r1
+steveash_jopenfst#com.github.steveash.jopenfst.MutableArc_124Test#testLine131()#r0
+steveash_jopenfst#com.github.steveash.jopenfst.MutableState_173Test#testLine179()#r1
+steveash_jopenfst#com.github.steveash.jopenfst.MutableState_173Test#testLine187()#r0
+steveash_jopenfst#com.github.steveash.jopenfst.io.Convert_261Test#testLine265()#r1

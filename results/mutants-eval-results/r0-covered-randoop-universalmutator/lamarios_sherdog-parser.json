@@ -1,0 +1,14 @@
+[
+    {
+        "exception": "expected: <httpss://www.sherdog.com> but was: <s://www.sherdog.com>",
+        "id": 4,
+        "killed": true,
+        "time": 3.0454256534576416
+    },
+    {
+        "exception": "expected: <httpss://www.sherdog.com> but was: <http://www.sherdog.com>",
+        "id": 5,
+        "killed": true,
+        "time": 3.0904030799865723
+    }
+]

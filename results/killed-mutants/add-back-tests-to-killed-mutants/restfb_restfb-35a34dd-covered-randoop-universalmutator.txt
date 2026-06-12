@@ -1,0 +1,8 @@
+restfb_restfb#com.restfb.util.DateUtils_97Test#testLine104(),restfb_restfb-2
+restfb_restfb#com.restfb.util.DateUtils_97Test#testLine101(),restfb_restfb-2,restfb_restfb-3
+restfb_restfb#com.restfb.types.send.MediaAttachment_40Test#testLine50(),restfb_restfb-7
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine97(),restfb_restfb-103,restfb_restfb-104,restfb_restfb-105,restfb_restfb-106
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine96(),restfb_restfb-103,restfb_restfb-104,restfb_restfb-105,restfb_restfb-106
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine95(),restfb_restfb-103,restfb_restfb-104,restfb_restfb-105,restfb_restfb-106
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine94(),restfb_restfb-103,restfb_restfb-104,restfb_restfb-105,restfb_restfb-106
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine92(),restfb_restfb-103,restfb_restfb-104,restfb_restfb-105,restfb_restfb-106

@@ -1,0 +1,266 @@
+[
+    {
+        "inline_test_linenumber": "55",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine55()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "47",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine47()"
+    },
+    {
+        "inline_test_linenumber": "48",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine48()"
+    },
+    {
+        "inline_test_linenumber": "49",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine49()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "51",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine51()"
+    },
+    {
+        "inline_test_linenumber": "52",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine52()"
+    },
+    {
+        "inline_test_linenumber": "53",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine53()"
+    },
+    {
+        "inline_test_linenumber": "54",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine54()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "25",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine25()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "26",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine26()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "34",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine34()"
+    },
+    {
+        "inline_test_linenumber": "31",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine31()"
+    },
+    {
+        "inline_test_linenumber": "32",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine32()"
+    },
+    {
+        "inline_test_linenumber": "30",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine30()"
+    },
+    {
+        "inline_test_linenumber": "29",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine29()"
+    },
+    {
+        "inline_test_linenumber": "28",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine28()"
+    },
+    {
+        "inline_test_linenumber": "25",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "21",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test",
+        "test_method_name": "testLine25()"
+    },
+    {
+        "inline_test_linenumber": "42",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine42()"
+    },
+    {
+        "inline_test_linenumber": "41",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine41()"
+    },
+    {
+        "inline_test_linenumber": "40",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine40()"
+    },
+    {
+        "inline_test_linenumber": "45",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine45()"
+    },
+    {
+        "inline_test_linenumber": "44",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine44()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "39",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine39()"
+    },
+    {
+        "inline_test_linenumber": "38",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine38()"
+    },
+    {
+        "inline_test_linenumber": "37",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine37()"
+    },
+    {
+        "inline_test_linenumber": "36",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine36()"
+    },
+    {
+        "inline_test_linenumber": "45",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/HtmlLineBreakConverter.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test",
+        "test_method_name": "testLine45()"
+    }
+]

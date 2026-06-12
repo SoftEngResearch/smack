@@ -1,0 +1,1 @@
+jkuhnert_ognl;ognl.security.OgnlSecurityManagerFactory;50;55

@@ -1,0 +1,474 @@
+[
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "96",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_96Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "157",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_148Test",
+        "test_method_name": "testLine157()"
+    },
+    {
+        "inline_test_linenumber": "273",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "266",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_266Test",
+        "test_method_name": "testLine273()"
+    },
+    {
+        "inline_test_linenumber": "273",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "266",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_266Test",
+        "test_method_name": "testLine273()"
+    },
+    {
+        "inline_test_linenumber": "273",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "266",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_266Test",
+        "test_method_name": "testLine273()"
+    },
+    {
+        "inline_test_linenumber": "273",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "266",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_266Test",
+        "test_method_name": "testLine273()"
+    },
+    {
+        "inline_test_linenumber": "142",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_135Test",
+        "test_method_name": "testLine142()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "275",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "267",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_267Test",
+        "test_method_name": "testLine275()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 38,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 39,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 40,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "297",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 41,
+        "target_stmt_linenumber": "286",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_286Test",
+        "test_method_name": "testLine297()"
+    },
+    {
+        "inline_test_linenumber": "48",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 42,
+        "target_stmt_linenumber": "43",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_43Test",
+        "test_method_name": "testLine48()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 51,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "152",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "148",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_148Test",
+        "test_method_name": "testLine152()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_99Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 73,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 75,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 76,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "146",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 77,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_138Test",
+        "test_method_name": "testLine146()"
+    },
+    {
+        "inline_test_linenumber": "160",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_150Test",
+        "test_method_name": "testLine160()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/RuntimeContainer.java",
+        "killed_mutant_id": 79,
+        "target_stmt_linenumber": "122",
+        "test_class_name": "biz.paluch.logging.RuntimeContainer_122Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/RuntimeContainer.java",
+        "killed_mutant_id": 80,
+        "target_stmt_linenumber": "122",
+        "test_class_name": "biz.paluch.logging.RuntimeContainer_122Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/RuntimeContainer.java",
+        "killed_mutant_id": 81,
+        "target_stmt_linenumber": "122",
+        "test_class_name": "biz.paluch.logging.RuntimeContainer_122Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/RuntimeContainer.java",
+        "killed_mutant_id": 82,
+        "target_stmt_linenumber": "122",
+        "test_class_name": "biz.paluch.logging.RuntimeContainer_122Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/RuntimeContainer.java",
+        "killed_mutant_id": 83,
+        "target_stmt_linenumber": "122",
+        "test_class_name": "biz.paluch.logging.RuntimeContainer_122Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "177",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/RedisPoolHolder.java",
+        "killed_mutant_id": 84,
+        "target_stmt_linenumber": "166",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_166Test",
+        "test_method_name": "testLine177()"
+    },
+    {
+        "inline_test_linenumber": "86",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/intern/sender/GelfHTTPSender.java",
+        "killed_mutant_id": 85,
+        "target_stmt_linenumber": "82",
+        "test_class_name": "biz.paluch.logging.gelf.intern.sender.GelfHTTPSender_82Test",
+        "test_method_name": "testLine86()"
+    },
+    {
+        "inline_test_linenumber": "295",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 86,
+        "target_stmt_linenumber": "285",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_285Test",
+        "test_method_name": "testLine295()"
+    },
+    {
+        "inline_test_linenumber": "295",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 87,
+        "target_stmt_linenumber": "285",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_285Test",
+        "test_method_name": "testLine295()"
+    },
+    {
+        "inline_test_linenumber": "295",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 88,
+        "target_stmt_linenumber": "285",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_285Test",
+        "test_method_name": "testLine295()"
+    },
+    {
+        "inline_test_linenumber": "295",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mp911de_logstash-gelf/src/main/java/biz/paluch/logging/gelf/GelfMessageAssembler.java",
+        "killed_mutant_id": 89,
+        "target_stmt_linenumber": "285",
+        "test_class_name": "biz.paluch.logging.gelf.GelfMessageAssembler_285Test",
+        "test_method_name": "testLine295()"
+    }
+]

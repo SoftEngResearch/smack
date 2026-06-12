@@ -1,0 +1,1453 @@
+{
+    "testsuite": {
+        "@errors": "0",
+        "@failures": "0",
+        "@hostname": "848fe7fe56f1",
+        "@name": "JUnit Jupiter",
+        "@skipped": "0",
+        "@tests": "205",
+        "@time": "0.177",
+        "@timestamp": "2024-12-28T19:52:09",
+        "properties": {
+            "property": [
+                {
+                    "@name": "awt.toolkit",
+                    "@value": "sun.awt.X11.XToolkit"
+                },
+                {
+                    "@name": "file.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "file.encoding.pkg",
+                    "@value": "sun.io"
+                },
+                {
+                    "@name": "file.separator",
+                    "@value": "/"
+                },
+                {
+                    "@name": "java.awt.graphicsenv",
+                    "@value": "sun.awt.X11GraphicsEnvironment"
+                },
+                {
+                    "@name": "java.awt.printerjob",
+                    "@value": "sun.print.PSPrinterJob"
+                },
+                {
+                    "@name": "java.class.path",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar"
+                },
+                {
+                    "@name": "java.class.version",
+                    "@value": "52.0"
+                },
+                {
+                    "@name": "java.endorsed.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/endorsed"
+                },
+                {
+                    "@name": "java.ext.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/ext:/usr/java/packages/lib/ext"
+                },
+                {
+                    "@name": "java.home",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre"
+                },
+                {
+                    "@name": "java.io.tmpdir",
+                    "@value": "/tmp"
+                },
+                {
+                    "@name": "java.library.path",
+                    "@value": "/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/lib"
+                },
+                {
+                    "@name": "java.runtime.name",
+                    "@value": "OpenJDK Runtime Environment"
+                },
+                {
+                    "@name": "java.runtime.version",
+                    "@value": "1.8.0_302-b08"
+                },
+                {
+                    "@name": "java.specification.name",
+                    "@value": "Java Platform API Specification"
+                },
+                {
+                    "@name": "java.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vendor.url",
+                    "@value": "http://java.oracle.com/"
+                },
+                {
+                    "@name": "java.vendor.url.bug",
+                    "@value": "http://bugreport.sun.com/bugreport/"
+                },
+                {
+                    "@name": "java.version",
+                    "@value": "1.8.0_302"
+                },
+                {
+                    "@name": "java.vm.info",
+                    "@value": "mixed mode"
+                },
+                {
+                    "@name": "java.vm.name",
+                    "@value": "OpenJDK 64-Bit Server VM"
+                },
+                {
+                    "@name": "java.vm.specification.name",
+                    "@value": "Java Virtual Machine Specification"
+                },
+                {
+                    "@name": "java.vm.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vm.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.version",
+                    "@value": "25.302-b08"
+                },
+                {
+                    "@name": "line.separator",
+                    "@value": "\n"
+                },
+                {
+                    "@name": "os.arch",
+                    "@value": "amd64"
+                },
+                {
+                    "@name": "os.name",
+                    "@value": "Linux"
+                },
+                {
+                    "@name": "os.version",
+                    "@value": "6.8.0-49-generic"
+                },
+                {
+                    "@name": "path.separator",
+                    "@value": ":"
+                },
+                {
+                    "@name": "sun.arch.data.model",
+                    "@value": "64"
+                },
+                {
+                    "@name": "sun.boot.class.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/resources.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/rt.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/sunrsasign.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jsse.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jce.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/charsets.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jfr.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/classes"
+                },
+                {
+                    "@name": "sun.boot.library.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/amd64"
+                },
+                {
+                    "@name": "sun.cpu.endian",
+                    "@value": "little"
+                },
+                {
+                    "@name": "sun.cpu.isalist",
+                    "@value": ""
+                },
+                {
+                    "@name": "sun.io.unicode.encoding",
+                    "@value": "UnicodeLittle"
+                },
+                {
+                    "@name": "sun.java.command",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar -cp /home/itdocker/.m2/repository/org/inlinetest/inlinetest/1.0/inlinetest-1.0.jar:inlinetests:/home/itdocker/exli/java/raninline/target/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/xpp3/xpp3/1.1.3.3/xpp3-1.1.3.3.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/schema/XmlSchema/1.4.7/XmlSchema-1.4.7.jar:/home/itdocker/.m2/repository/org/apache/woden/woden-impl-dom/1.0M9/woden-impl-dom-1.0M9.jar:/home/itdocker/.m2/repository/org/codehaus/woodstox/stax2-api/3.1.1/stax2-api-3.1.1.jar:/home/itdocker/.m2/repository/commons-fileupload/commons-fileupload/1.3.1/commons-fileupload-1.3.1.jar:/home/itdocker/.m2/repository/stax/stax-api/1.0.1/stax-api-1.0.1.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-activation_1.1_spec/1.0.2/geronimo-activation_1.1_spec-1.0.2.jar:/home/itdocker/.m2/repository/commons-logging/commons-logging/1.1.1/commons-logging-1.1.1.jar:/home/itdocker/.m2/repository/commons-httpclient/commons-httpclient/3.1/commons-httpclient-3.1.jar:/home/itdocker/.m2/repository/org/apache/httpcomponents/httpcore/4.0/httpcore-4.0.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-transport-http/1.6.4/axis2-transport-http-1.6.4.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-api/1.2.15/axiom-api-1.2.15.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-adb/1.6.4/axis2-adb-1.6.4.jar:/home/itdocker/.m2/repository/org/codehaus/woodstox/woodstox-core-asl/4.2.0/woodstox-core-asl-4.2.0.jar:/home/itdocker/.m2/repository/javax/ws/rs/jsr311-api/1.1.1/jsr311-api-1.1.1.jar:/home/itdocker/.m2/repository/org/apache/neethi/neethi/3.0.2/neethi-3.0.2.jar:/home/itdocker/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar:/home/itdocker/.m2/repository/org/slf4j/slf4j-api/1.7.33/slf4j-api-1.7.33.jar:/home/itdocker/.m2/repository/org/raninline/raninline/1.0-SNAPSHOT/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-compat/1.2.15/axiom-compat-1.2.15.jar:/home/itdocker/.m2/repository/org/apache/woden/woden-api/1.0M9/woden-api-1.0M9.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-stax-api_1.0_spec/1.0.1/geronimo-stax-api_1.0_spec-1.0.1.jar:/home/itdocker/.m2/repository/org/slf4j/slf4j-simple/1.7.33/slf4j-simple-1.7.33.jar:/home/itdocker/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/test-classes:/home/itdocker/.m2/repository/org/apache/woden/woden-impl-commons/1.0M9/woden-impl-commons-1.0M9.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-transport-local/1.6.4/axis2-transport-local-1.6.4.jar:/home/itdocker/.m2/repository/commons-io/commons-io/2.2/commons-io-2.2.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-impl/1.2.15/axiom-impl-1.2.15.jar:/home/itdocker/.m2/repository/stax/stax/1.2.0/stax-1.2.0.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-kernel/1.6.4/axis2-kernel-1.6.4.jar:/home/itdocker/.m2/repository/wsdl4j/wsdl4j/1.6.2/wsdl4j-1.6.2.jar:/home/itdocker/.m2/repository/org/apache/james/apache-mime4j-core/0.7.2/apache-mime4j-core-0.7.2.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-jta_1.1_spec/1.1/geronimo-jta_1.1_spec-1.1.jar:/home/itdocker/.m2/repository/commons-codec/commons-codec/1.2/commons-codec-1.2.jar:/home/itdocker/.m2/repository/jaxen/jaxen/1.1.6/jaxen-1.1.6.jar:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-ws-metadata_2.0_spec/1.1.2/geronimo-ws-metadata_2.0_spec-1.1.2.jar:/home/itdocker/.m2/repository/org/simpleframework/simple-xml/2.7.1/simple-xml-2.7.1.jar:/home/itdocker/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar --select-package com --reports-dir reports"
+                },
+                {
+                    "@name": "sun.java.launcher",
+                    "@value": "SUN_STANDARD"
+                },
+                {
+                    "@name": "sun.jnu.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "sun.management.compiler",
+                    "@value": "HotSpot 64-Bit Tiered Compilers"
+                },
+                {
+                    "@name": "sun.os.patch.level",
+                    "@value": "unknown"
+                },
+                {
+                    "@name": "user.country",
+                    "@value": "US"
+                },
+                {
+                    "@name": "user.dir",
+                    "@value": "/home/itdocker/exli/_downloads/wmixvideo_nfe"
+                },
+                {
+                    "@name": "user.home",
+                    "@value": "/home/itdocker"
+                },
+                {
+                    "@name": "user.language",
+                    "@value": "en"
+                },
+                {
+                    "@name": "user.name",
+                    "@value": "itdocker"
+                },
+                {
+                    "@name": "user.timezone",
+                    "@value": "Etc/UTC"
+                }
+            ]
+        },
+        "system-out": "unique-id: [engine:junit-jupiter]\ndisplay-name: JUnit Jupiter",
+        "testcase": [
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_583Test",
+                "@name": "testLine588()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_583Test]/[method:testLine588()]\ndisplay-name: testLine588()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_561Test",
+                "@name": "testLine568()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_561Test]/[method:testLine568()]\ndisplay-name: testLine568()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_815Test",
+                "@name": "testLine819()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_815Test]/[method:testLine819()]\ndisplay-name: testLine819()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_432Test",
+                "@name": "testLine437()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_432Test]/[method:testLine437()]\ndisplay-name: testLine437()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_847Test",
+                "@name": "testLine853()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_847Test]/[method:testLine853()]\ndisplay-name: testLine853()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_347Test",
+                "@name": "testLine352()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_347Test]/[method:testLine352()]\ndisplay-name: testLine352()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_677Test",
+                "@name": "testLine682()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_677Test]/[method:testLine682()]\ndisplay-name: testLine682()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_497Test",
+                "@name": "testLine501()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_497Test]/[method:testLine501()]\ndisplay-name: testLine501()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1010Test",
+                "@name": "testLine1016()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1010Test]/[method:testLine1016()]\ndisplay-name: testLine1016()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1120Test",
+                "@name": "testLine1126()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1120Test]/[method:testLine1126()]\ndisplay-name: testLine1126()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_925Test",
+                "@name": "testLine930()",
+                "@time": "0.011",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_925Test]/[method:testLine930()]\ndisplay-name: testLine930()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1556Test",
+                "@name": "testLine1565()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1556Test]/[method:testLine1565()]\ndisplay-name: testLine1565()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1556Test",
+                "@name": "testLine1564()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1556Test]/[method:testLine1564()]\ndisplay-name: testLine1564()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1222Test",
+                "@name": "testLine1228()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1222Test]/[method:testLine1228()]\ndisplay-name: testLine1228()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_659Test",
+                "@name": "testLine664()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_659Test]/[method:testLine664()]\ndisplay-name: testLine664()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.NFGeraChave_38Test",
+                "@name": "testLine42()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.NFGeraChave_38Test]/[method:testLine42()]\ndisplay-name: testLine42()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_358Test",
+                "@name": "testLine362()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_358Test]/[method:testLine362()]\ndisplay-name: testLine362()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_562Test",
+                "@name": "testLine569()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_562Test]/[method:testLine569()]\ndisplay-name: testLine569()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_673Test",
+                "@name": "testLine680()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_673Test]/[method:testLine680()]\ndisplay-name: testLine680()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.utils.MDFGeraChave_39Test",
+                "@name": "testLine43()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.utils.MDFGeraChave_39Test]/[method:testLine43()]\ndisplay-name: testLine43()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_539Test",
+                "@name": "testLine543()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_539Test]/[method:testLine543()]\ndisplay-name: testLine543()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1430Test",
+                "@name": "testLine1441()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1430Test]/[method:testLine1441()]\ndisplay-name: testLine1441()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_685Test",
+                "@name": "testLine689()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_685Test]/[method:testLine689()]\ndisplay-name: testLine689()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_458Test",
+                "@name": "testLine463()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_458Test]/[method:testLine463()]\ndisplay-name: testLine463()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_1284Test",
+                "@name": "testLine1293()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_1284Test]/[method:testLine1293()]\ndisplay-name: testLine1293()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_400Test",
+                "@name": "testLine405()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_400Test]/[method:testLine405()]\ndisplay-name: testLine405()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1578Test",
+                "@name": "testLine1604()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1578Test]/[method:testLine1604()]\ndisplay-name: testLine1604()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_286Test",
+                "@name": "testLine290()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_286Test]/[method:testLine290()]\ndisplay-name: testLine290()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1011Test",
+                "@name": "testLine1017()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1011Test]/[method:testLine1017()]\ndisplay-name: testLine1017()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1975Test",
+                "@name": "testLine2008()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1975Test]/[method:testLine2008()]\ndisplay-name: testLine2008()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_362Test",
+                "@name": "testLine367()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_362Test]/[method:testLine367()]\ndisplay-name: testLine367()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_842Test",
+                "@name": "testLine851()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_842Test]/[method:testLine851()]\ndisplay-name: testLine851()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_656Test",
+                "@name": "testLine660()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_656Test]/[method:testLine660()]\ndisplay-name: testLine660()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1553Test",
+                "@name": "testLine1561()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1553Test]/[method:testLine1561()]\ndisplay-name: testLine1561()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_346Test",
+                "@name": "testLine350()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_346Test]/[method:testLine350()]\ndisplay-name: testLine350()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_772Test",
+                "@name": "testLine779()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_772Test]/[method:testLine779()]\ndisplay-name: testLine779()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_599Test",
+                "@name": "testLine605()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_599Test]/[method:testLine605()]\ndisplay-name: testLine605()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_349Test",
+                "@name": "testLine354()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_349Test]/[method:testLine354()]\ndisplay-name: testLine354()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_455Test",
+                "@name": "testLine459()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_455Test]/[method:testLine459()]\ndisplay-name: testLine459()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_557Test",
+                "@name": "testLine561()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_557Test]/[method:testLine561()]\ndisplay-name: testLine561()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_847Test",
+                "@name": "testLine853()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_847Test]/[method:testLine853()]\ndisplay-name: testLine853()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1575Test",
+                "@name": "testLine1584()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1575Test]/[method:testLine1584()]\ndisplay-name: testLine1584()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_545Test",
+                "@name": "testLine549()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_545Test]/[method:testLine549()]\ndisplay-name: testLine549()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_397Test",
+                "@name": "testLine401()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_397Test]/[method:testLine401()]\ndisplay-name: testLine401()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_821Test",
+                "@name": "testLine825()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_821Test]/[method:testLine825()]\ndisplay-name: testLine825()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1427Test",
+                "@name": "testLine1437()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1427Test]/[method:testLine1437()]\ndisplay-name: testLine1437()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_289Test",
+                "@name": "testLine294()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_289Test]/[method:testLine294()]\ndisplay-name: testLine294()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1257Test",
+                "@name": "testLine1264()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1257Test]/[method:testLine1264()]\ndisplay-name: testLine1264()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1254Test",
+                "@name": "testLine1260()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1254Test]/[method:testLine1260()]\ndisplay-name: testLine1260()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1396Test",
+                "@name": "testLine1407()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1396Test]/[method:testLine1407()]\ndisplay-name: testLine1407()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1100Test",
+                "@name": "testLine1108()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1100Test]/[method:testLine1108()]\ndisplay-name: testLine1108()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_820Test",
+                "@name": "testLine828()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_820Test]/[method:testLine828()]\ndisplay-name: testLine828()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1014Test",
+                "@name": "testLine1021()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1014Test]/[method:testLine1021()]\ndisplay-name: testLine1021()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_552Test",
+                "@name": "testLine559()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_552Test]/[method:testLine559()]\ndisplay-name: testLine559()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_670Test",
+                "@name": "testLine676()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_670Test]/[method:testLine676()]\ndisplay-name: testLine676()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_735Test",
+                "@name": "testLine741()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_735Test]/[method:testLine741()]\ndisplay-name: testLine741()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_808Test",
+                "@name": "testLine816()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_808Test]/[method:testLine816()]\ndisplay-name: testLine816()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_421Test",
+                "@name": "testLine425()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_421Test]/[method:testLine425()]\ndisplay-name: testLine425()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_824Test",
+                "@name": "testLine829()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_824Test]/[method:testLine829()]\ndisplay-name: testLine829()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_674Test",
+                "@name": "testLine678()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_674Test]/[method:testLine678()]\ndisplay-name: testLine678()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_344Test",
+                "@name": "testLine348()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_344Test]/[method:testLine348()]\ndisplay-name: testLine348()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_397Test",
+                "@name": "testLine401()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_397Test]/[method:testLine401()]\ndisplay-name: testLine401()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_688Test",
+                "@name": "testLine693()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_688Test]/[method:testLine693()]\ndisplay-name: testLine693()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1576Test",
+                "@name": "testLine1584()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1576Test]/[method:testLine1584()]\ndisplay-name: testLine1584()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_400Test",
+                "@name": "testLine405()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_400Test]/[method:testLine405()]\ndisplay-name: testLine405()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1584Test",
+                "@name": "testLine1611()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1584Test]/[method:testLine1611()]\ndisplay-name: testLine1611()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_1535Test",
+                "@name": "testLine1543()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_1535Test]/[method:testLine1543()]\ndisplay-name: testLine1543()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1123Test",
+                "@name": "testLine1130()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_1123Test]/[method:testLine1130()]\ndisplay-name: testLine1130()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_557Test",
+                "@name": "testLine563()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_557Test]/[method:testLine563()]\ndisplay-name: testLine563()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_548Test",
+                "@name": "testLine553()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_548Test]/[method:testLine553()]\ndisplay-name: testLine553()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_535Test",
+                "@name": "testLine539()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_535Test]/[method:testLine539()]\ndisplay-name: testLine539()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_780Test",
+                "@name": "testLine789()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_780Test]/[method:testLine789()]\ndisplay-name: testLine789()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1171Test",
+                "@name": "testLine1186()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1171Test]/[method:testLine1186()]\ndisplay-name: testLine1186()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1237Test",
+                "@name": "testLine1243()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1237Test]/[method:testLine1243()]\ndisplay-name: testLine1243()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_773Test",
+                "@name": "testLine779()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_773Test]/[method:testLine779()]\ndisplay-name: testLine779()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_834Test",
+                "@name": "testLine841()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_834Test]/[method:testLine841()]\ndisplay-name: testLine841()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_789Test",
+                "@name": "testLine793()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_789Test]/[method:testLine793()]\ndisplay-name: testLine793()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1554Test",
+                "@name": "testLine1562()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1554Test]/[method:testLine1562()]\ndisplay-name: testLine1562()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_811Test",
+                "@name": "testLine820()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_811Test]/[method:testLine820()]\ndisplay-name: testLine820()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_733Test",
+                "@name": "testLine739()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_733Test]/[method:testLine739()]\ndisplay-name: testLine739()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1253Test",
+                "@name": "testLine1260()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1253Test]/[method:testLine1260()]\ndisplay-name: testLine1260()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_560Test",
+                "@name": "testLine565()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_560Test]/[method:testLine565()]\ndisplay-name: testLine565()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_678Test",
+                "@name": "testLine683()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_678Test]/[method:testLine683()]\ndisplay-name: testLine683()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_424Test",
+                "@name": "testLine429()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_424Test]/[method:testLine429()]\ndisplay-name: testLine429()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_738Test",
+                "@name": "testLine745()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_738Test]/[method:testLine745()]\ndisplay-name: testLine745()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_580Test",
+                "@name": "testLine584()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_580Test]/[method:testLine584()]\ndisplay-name: testLine584()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_502Test",
+                "@name": "testLine507()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_502Test]/[method:testLine507()]\ndisplay-name: testLine507()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1290Test",
+                "@name": "testLine1298()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1290Test]/[method:testLine1298()]\ndisplay-name: testLine1298()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1066Test",
+                "@name": "testLine1074()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1066Test]/[method:testLine1074()]\ndisplay-name: testLine1074()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1579Test",
+                "@name": "testLine1588()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1579Test]/[method:testLine1588()]\ndisplay-name: testLine1588()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_338Test",
+                "@name": "testLine342()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_338Test]/[method:testLine342()]\ndisplay-name: testLine342()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_1281Test",
+                "@name": "testLine1289()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_1281Test]/[method:testLine1289()]\ndisplay-name: testLine1289()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_847Test",
+                "@name": "testLine853()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_847Test]/[method:testLine853()]\ndisplay-name: testLine853()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_839Test",
+                "@name": "testLine847()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeRetAutorizacaoStub_839Test]/[method:testLine847()]\ndisplay-name: testLine847()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1069Test",
+                "@name": "testLine1078()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1069Test]/[method:testLine1078()]\ndisplay-name: testLine1078()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1343Test",
+                "@name": "testLine1352()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1343Test]/[method:testLine1352()]\ndisplay-name: testLine1352()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_1304Test",
+                "@name": "testLine1313()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_1304Test]/[method:testLine1313()]\ndisplay-name: testLine1313()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_840Test",
+                "@name": "testLine847()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_840Test]/[method:testLine847()]\ndisplay-name: testLine847()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.utils.CTeGeraChave_40Test",
+                "@name": "testLine44()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.utils.CTeGeraChave_40Test]/[method:testLine44()]\ndisplay-name: testLine44()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1128Test",
+                "@name": "testLine1134()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1128Test]/[method:testLine1134()]\ndisplay-name: testLine1134()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1982Test",
+                "@name": "testLine2018()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1982Test]/[method:testLine2018()]\ndisplay-name: testLine2018()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_659Test",
+                "@name": "testLine665()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_659Test]/[method:testLine665()]\ndisplay-name: testLine665()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1466Test",
+                "@name": "testLine1493()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1466Test]/[method:testLine1493()]\ndisplay-name: testLine1493()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1013Test",
+                "@name": "testLine1020()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1013Test]/[method:testLine1020()]\ndisplay-name: testLine1020()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1013Test",
+                "@name": "testLine1020()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1013Test]/[method:testLine1020()]\ndisplay-name: testLine1020()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_850Test",
+                "@name": "testLine857()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_850Test]/[method:testLine857()]\ndisplay-name: testLine857()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1340Test",
+                "@name": "testLine1348()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsultaStub_1340Test]/[method:testLine1348()]\ndisplay-name: testLine1348()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1557Test",
+                "@name": "testLine1566()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1557Test]/[method:testLine1566()]\ndisplay-name: testLine1566()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1293Test",
+                "@name": "testLine1302()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1293Test]/[method:testLine1302()]\ndisplay-name: testLine1302()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_563Test",
+                "@name": "testLine569()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_563Test]/[method:testLine569()]\ndisplay-name: testLine569()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1555Test",
+                "@name": "testLine1561()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1555Test]/[method:testLine1561()]\ndisplay-name: testLine1561()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_538Test",
+                "@name": "testLine543()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_538Test]/[method:testLine543()]\ndisplay-name: testLine543()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1169Test",
+                "@name": "testLine1187()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1169Test]/[method:testLine1187()]\ndisplay-name: testLine1187()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_538Test",
+                "@name": "testLine543()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_538Test]/[method:testLine543()]\ndisplay-name: testLine543()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_429Test",
+                "@name": "testLine433()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_429Test]/[method:testLine433()]\ndisplay-name: testLine433()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_823Test",
+                "@name": "testLine832()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_823Test]/[method:testLine832()]\ndisplay-name: testLine832()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1014Test",
+                "@name": "testLine1021()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcao.MDFeRecepcaoStub_1014Test]/[method:testLine1021()]\ndisplay-name: testLine1021()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_587Test",
+                "@name": "testLine594()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_587Test]/[method:testLine594()]\ndisplay-name: testLine594()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_297Test",
+                "@name": "testLine302()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_297Test]/[method:testLine302()]\ndisplay-name: testLine302()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_473Test",
+                "@name": "testLine479()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_473Test]/[method:testLine479()]\ndisplay-name: testLine479()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_560Test",
+                "@name": "testLine565()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_560Test]/[method:testLine565()]\ndisplay-name: testLine565()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_356Test",
+                "@name": "testLine361()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_356Test]/[method:testLine361()]\ndisplay-name: testLine361()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1562Test",
+                "@name": "testLine1571()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1562Test]/[method:testLine1571()]\ndisplay-name: testLine1571()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_589Test",
+                "@name": "testLine596()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_589Test]/[method:testLine596()]\ndisplay-name: testLine596()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFCadeiaCertificados_126Test",
+                "@name": "testLine130()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFCadeiaCertificados_126Test]/[method:testLine130()]\ndisplay-name: testLine130()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_542Test",
+                "@name": "testLine547()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_542Test]/[method:testLine547()]\ndisplay-name: testLine547()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_558Test",
+                "@name": "testLine564()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_558Test]/[method:testLine564()]\ndisplay-name: testLine564()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_548Test",
+                "@name": "testLine553()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_548Test]/[method:testLine553()]\ndisplay-name: testLine553()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_361Test",
+                "@name": "testLine366()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_361Test]/[method:testLine366()]\ndisplay-name: testLine366()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_878Test",
+                "@name": "testLine887()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_878Test]/[method:testLine887()]\ndisplay-name: testLine887()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_1216Test",
+                "@name": "testLine1227()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_1216Test]/[method:testLine1227()]\ndisplay-name: testLine1227()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1172Test",
+                "@name": "testLine1189()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1172Test]/[method:testLine1189()]\ndisplay-name: testLine1189()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_1284Test",
+                "@name": "testLine1293()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_1284Test]/[method:testLine1293()]\ndisplay-name: testLine1293()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_539Test",
+                "@name": "testLine546()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_539Test]/[method:testLine546()]\ndisplay-name: testLine546()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_1281Test",
+                "@name": "testLine1289()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_1281Test]/[method:testLine1289()]\ndisplay-name: testLine1289()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_602Test",
+                "@name": "testLine609()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_602Test]/[method:testLine609()]\ndisplay-name: testLine609()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1225Test",
+                "@name": "testLine1232()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_1225Test]/[method:testLine1232()]\ndisplay-name: testLine1232()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1172Test",
+                "@name": "testLine1191()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1172Test]/[method:testLine1191()]\ndisplay-name: testLine1191()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_1538Test",
+                "@name": "testLine1547()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_1538Test]/[method:testLine1547()]\ndisplay-name: testLine1547()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_400Test",
+                "@name": "testLine405()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_400Test]/[method:testLine405()]\ndisplay-name: testLine405()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_831Test",
+                "@name": "testLine837()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_831Test]/[method:testLine837()]\ndisplay-name: testLine837()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1579Test",
+                "@name": "testLine1588()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1579Test]/[method:testLine1588()]\ndisplay-name: testLine1588()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1178Test",
+                "@name": "testLine1196()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1178Test]/[method:testLine1196()]\ndisplay-name: testLine1196()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1576Test",
+                "@name": "testLine1584()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1576Test]/[method:testLine1584()]\ndisplay-name: testLine1584()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1103Test",
+                "@name": "testLine1112()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_1103Test]/[method:testLine1112()]\ndisplay-name: testLine1112()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_359Test",
+                "@name": "testLine363()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_359Test]/[method:testLine363()]\ndisplay-name: testLine363()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_769Test",
+                "@name": "testLine775()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte.webservices.distribuicao.CTeDistribuicaoDFeSoapStub_769Test]/[method:testLine775()]\ndisplay-name: testLine775()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_850Test",
+                "@name": "testLine857()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_850Test]/[method:testLine857()]\ndisplay-name: testLine857()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1572Test",
+                "@name": "testLine1580()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1572Test]/[method:testLine1580()]\ndisplay-name: testLine1580()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1393Test",
+                "@name": "testLine1403()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe.webservices.distribuicao.NFeDistribuicaoDFeSoapStub_1393Test]/[method:testLine1403()]\ndisplay-name: testLine1403()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1559Test",
+                "@name": "testLine1567()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1559Test]/[method:testLine1567()]\ndisplay-name: testLine1567()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_559Test",
+                "@name": "testLine565()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeInutilizacao4Stub_559Test]/[method:testLine565()]\ndisplay-name: testLine565()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_1213Test",
+                "@name": "testLine1223()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_1213Test]/[method:testLine1223()]\ndisplay-name: testLine1223()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1571Test",
+                "@name": "testLine1580()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1571Test]/[method:testLine1580()]\ndisplay-name: testLine1580()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_839Test",
+                "@name": "testLine848()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_839Test]/[method:testLine848()]\ndisplay-name: testLine848()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_922Test",
+                "@name": "testLine926()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_922Test]/[method:testLine926()]\ndisplay-name: testLine926()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_536Test",
+                "@name": "testLine542()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeInutilizacao2Stub_536Test]/[method:testLine542()]\ndisplay-name: testLine542()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_294Test",
+                "@name": "testLine298()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_294Test]/[method:testLine298()]\ndisplay-name: testLine298()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_1301Test",
+                "@name": "testLine1309()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_1301Test]/[method:testLine1309()]\ndisplay-name: testLine1309()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_792Test",
+                "@name": "testLine797()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoevento.RecepcaoEventoStub_792Test]/[method:testLine797()]\ndisplay-name: testLine797()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1577Test",
+                "@name": "testLine1601()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1577Test]/[method:testLine1601()]\ndisplay-name: testLine1601()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_549Test",
+                "@name": "testLine555()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_549Test]/[method:testLine555()]\ndisplay-name: testLine555()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1131Test",
+                "@name": "testLine1138()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1131Test]/[method:testLine1138()]\ndisplay-name: testLine1138()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_353Test",
+                "@name": "testLine357()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRecepcaoEvento4Stub_353Test]/[method:testLine357()]\ndisplay-name: testLine357()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_535Test",
+                "@name": "testLine539()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.retrecepcao.CteRetRecepcaoStub_535Test]/[method:testLine539()]\ndisplay-name: testLine539()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_837Test",
+                "@name": "testLine843()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.consulta.CteConsultaStub_837Test]/[method:testLine843()]\ndisplay-name: testLine843()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1240Test",
+                "@name": "testLine1247()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.downloadnf.NfeDownloadNFStub_1240Test]/[method:testLine1247()]\ndisplay-name: testLine1247()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_774Test",
+                "@name": "testLine782()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_774Test]/[method:testLine782()]\ndisplay-name: testLine782()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_584Test",
+                "@name": "testLine590()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_584Test]/[method:testLine590()]\ndisplay-name: testLine590()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1315Test",
+                "@name": "testLine1323()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1315Test]/[method:testLine1323()]\ndisplay-name: testLine1323()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1010Test",
+                "@name": "testLine1016()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1010Test]/[method:testLine1016()]\ndisplay-name: testLine1016()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1463Test",
+                "@name": "testLine1489()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServicoStub_1463Test]/[method:testLine1489()]\ndisplay-name: testLine1489()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_675Test",
+                "@name": "testLine679()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_675Test]/[method:testLine679()]\ndisplay-name: testLine679()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_637Test",
+                "@name": "testLine644()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_637Test]/[method:testLine644()]\ndisplay-name: testLine644()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1318Test",
+                "@name": "testLine1327()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.retornorecepcao.MDFeRetRecepcaoStub_1318Test]/[method:testLine1327()]\ndisplay-name: testLine1327()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_560Test",
+                "@name": "testLine567()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeRetAutorizacao4Stub_560Test]/[method:testLine567()]\ndisplay-name: testLine567()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_557Test",
+                "@name": "testLine561()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.nota.consulta.NfeConsulta2Stub_557Test]/[method:testLine561()]\ndisplay-name: testLine561()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_586Test",
+                "@name": "testLine592()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_586Test]/[method:testLine592()]\ndisplay-name: testLine592()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_818Test",
+                "@name": "testLine823()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.recepcaoevento.MDFeRecepcaoEventoStub_818Test]/[method:testLine823()]\ndisplay-name: testLine823()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_397Test",
+                "@name": "testLine401()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_397Test]/[method:testLine401()]\ndisplay-name: testLine401()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_875Test",
+                "@name": "testLine883()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeAutorizacaoStub_875Test]/[method:testLine883()]\ndisplay-name: testLine883()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_850Test",
+                "@name": "testLine857()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.statusservico.CteStatusServicoStub_850Test]/[method:testLine857()]\ndisplay-name: testLine857()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_836Test",
+                "@name": "testLine844()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_836Test]/[method:testLine844()]\ndisplay-name: testLine844()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1568Test",
+                "@name": "testLine1576()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.statusservico.MDFeStatusServicoStub_1568Test]/[method:testLine1576()]\ndisplay-name: testLine1576()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_662Test",
+                "@name": "testLine669()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.CadConsultaCadastro2Stub_662Test]/[method:testLine669()]\ndisplay-name: testLine669()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine54()",
+                "@time": "0.071",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoCana_50Test]/[method:testLine54()]\ndisplay-name: testLine54()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_931Test",
+                "@name": "testLine935()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_931Test]/[method:testLine935()]\ndisplay-name: testLine935()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.NFVerificaChave_35Test",
+                "@name": "testLine39()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.NFVerificaChave_35Test]/[method:testLine39()]\ndisplay-name: testLine39()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_634Test",
+                "@name": "testLine640()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeAutorizacao4Stub_634Test]/[method:testLine640()]\ndisplay-name: testLine640()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1559Test",
+                "@name": "testLine1568()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcaoOS.CteRecepcaoOSStub_1559Test]/[method:testLine1568()]\ndisplay-name: testLine1568()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1016Test",
+                "@name": "testLine1022()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1016Test]/[method:testLine1022()]\ndisplay-name: testLine1022()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1976Test",
+                "@name": "testLine2011()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub_1976Test]/[method:testLine2011()]\ndisplay-name: testLine2011()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_566Test",
+                "@name": "testLine573()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.statusservico.consulta.NfeStatusServico4Stub_566Test]/[method:testLine573()]\ndisplay-name: testLine573()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_836Test",
+                "@name": "testLine844()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_836Test]/[method:testLine844()]\ndisplay-name: testLine844()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1019Test",
+                "@name": "testLine1026()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.statusservico.consulta.NfeStatusServico2Stub_1019Test]/[method:testLine1026()]\ndisplay-name: testLine1026()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1250Test",
+                "@name": "testLine1256()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consulta.MDFeConsultaStub_1250Test]/[method:testLine1256()]\ndisplay-name: testLine1256()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_738Test",
+                "@name": "testLine745()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.CadConsultaCadastro4Stub_738Test]/[method:testLine745()]\ndisplay-name: testLine745()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_545Test",
+                "@name": "testLine549()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_545Test]/[method:testLine549()]\ndisplay-name: testLine549()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_1535Test",
+                "@name": "testLine1543()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_1535Test]/[method:testLine1543()]\ndisplay-name: testLine1543()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_1538Test",
+                "@name": "testLine1547()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.inutilizacao.CteInutilizacaoStub_1538Test]/[method:testLine1547()]\ndisplay-name: testLine1547()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1011Test",
+                "@name": "testLine1017()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.mdfe3.webservices.consultanaoencerrado.MDFeConsNaoEncStub_1011Test]/[method:testLine1017()]\ndisplay-name: testLine1017()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_341Test",
+                "@name": "testLine346()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.webservices.gerado.NFeConsultaProtocolo4Stub_341Test]/[method:testLine346()]\ndisplay-name: testLine346()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_839Test",
+                "@name": "testLine848()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.NfeConsulta2Stub_839Test]/[method:testLine848()]\ndisplay-name: testLine848()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_476Test",
+                "@name": "testLine483()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.webservices.gerado.RecepcaoEventoStub_476Test]/[method:testLine483()]\ndisplay-name: testLine483()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1253Test",
+                "@name": "testLine1258()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1253Test]/[method:testLine1258()]\ndisplay-name: testLine1258()"
+            }
+        ]
+    }
+}

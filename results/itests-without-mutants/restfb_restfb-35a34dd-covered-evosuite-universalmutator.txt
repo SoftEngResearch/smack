@@ -1,0 +1,3 @@
+restfb_restfb;com.restfb.util.EncodingUtils;91;97
+restfb_restfb;com.restfb.logging.JulMessage;68;73
+restfb_restfb;com.restfb.DefaultJsonMapper;386;391

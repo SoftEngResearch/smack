@@ -1,0 +1,8 @@
+mp911de_logstash-gelf#biz.paluch.logging.RuntimeContainer_122Test#testLine126()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.GelfMessageAssembler_148Test#testLine152()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.GelfMessageAssembler_266Test#testLine273()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.GelfMessageAssembler_267Test#testLine275()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.GelfMessageAssembler_285Test#testLine295()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.GelfMessageAssembler_286Test#testLine297()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.intern.sender.GelfHTTPSender_82Test#testLine86()#r1
+mp911de_logstash-gelf#biz.paluch.logging.gelf.intern.sender.RedisPoolHolder_150Test#testLine154()#r1

@@ -1,0 +1,2 @@
+jkuhnert_ognl;ognl.ObjectPropertyAccessor;228;234
+jkuhnert_ognl;ognl.ObjectPropertyAccessor;281;289

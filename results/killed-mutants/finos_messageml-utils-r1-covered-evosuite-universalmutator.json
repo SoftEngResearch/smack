@@ -1,0 +1,202 @@
+[
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Div.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Div_92Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "88",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/entityjson/StructuredObject.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "84",
+        "test_class_name": "org.symphonyoss.symphony.entityjson.StructuredObject_84Test",
+        "test_method_name": "testLine88()"
+    },
+    {
+        "inline_test_linenumber": "389",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/MarkdownRenderer.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "385",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.MarkdownRenderer_385Test",
+        "test_method_name": "testLine389()"
+    },
+    {
+        "inline_test_linenumber": "389",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/MarkdownRenderer.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "385",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.MarkdownRenderer_385Test",
+        "test_method_name": "testLine389()"
+    },
+    {
+        "inline_test_linenumber": "389",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/MarkdownRenderer.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "385",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.MarkdownRenderer_385Test",
+        "test_method_name": "testLine389()"
+    },
+    {
+        "inline_test_linenumber": "246",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/TimePicker.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "242",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.TimePicker_242Test",
+        "test_method_name": "testLine246()"
+    },
+    {
+        "inline_test_linenumber": "246",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/TimePicker.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "242",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.TimePicker_242Test",
+        "test_method_name": "testLine246()"
+    },
+    {
+        "inline_test_linenumber": "246",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/TimePicker.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "242",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.TimePicker_242Test",
+        "test_method_name": "testLine246()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "61",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/pojo/DateInterval.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "57",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.pojo.DateInterval_57Test",
+        "test_method_name": "testLine61()"
+    },
+    {
+        "inline_test_linenumber": "162",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Emoji.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "158",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Emoji_158Test",
+        "test_method_name": "testLine162()"
+    },
+    {
+        "inline_test_linenumber": "162",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Emoji.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "158",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Emoji_158Test",
+        "test_method_name": "testLine162()"
+    },
+    {
+        "inline_test_linenumber": "162",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Emoji.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "158",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Emoji_158Test",
+        "test_method_name": "testLine162()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/bi/BiItem.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.symphonyoss.symphony.messageml.bi.BiItem_97Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/bi/BiItem.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "org.symphonyoss.symphony.messageml.bi.BiItem_97Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/DatePicker.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.DatePicker_117Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/DatePicker.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.DatePicker_117Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/DatePicker.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.DatePicker_117Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Keyword.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Keyword_61Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Keyword.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Keyword_61Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/elements/Keyword.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "61",
+        "test_class_name": "org.symphonyoss.symphony.messageml.elements.Keyword_61Test",
+        "test_method_name": "testLine65()"
+    }
+]

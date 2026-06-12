@@ -1,0 +1,7 @@
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_104Test#testLine115()#r1
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_35Test#testLine40()#r1
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine127()#r0
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine96()#r1
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_98Test#testLine107()#r1
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_99Test#testLine109()#r1
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ReadPropertiesMojo_382Test#testLine387()#r1

@@ -1,0 +1,66 @@
+[
+    {
+        "inline_test_linenumber": "132",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_125Test",
+        "test_method_name": "testLine132()"
+    },
+    {
+        "inline_test_linenumber": "132",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_125Test",
+        "test_method_name": "testLine132()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 51,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_60Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_60Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "100",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_100Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "100",
+        "test_class_name": "org.codehaus.mojo.buildhelper.versioning.VersionInformation_100Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "69",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/AbstractRegexPropertyMojo.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "64",
+        "test_class_name": "org.codehaus.mojo.buildhelper.AbstractRegexPropertyMojo_64Test",
+        "test_method_name": "testLine69()"
+    },
+    {
+        "inline_test_linenumber": "69",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/AbstractRegexPropertyMojo.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "64",
+        "test_class_name": "org.codehaus.mojo.buildhelper.AbstractRegexPropertyMojo_64Test",
+        "test_method_name": "testLine69()"
+    }
+]

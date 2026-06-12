@@ -1,0 +1,194 @@
+[
+    {
+        "inline_test_linenumber": "115",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "104",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_104Test",
+        "test_method_name": "testLine115()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_88Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "40",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "35",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_35Test",
+        "test_method_name": "testLine40()"
+    },
+    {
+        "inline_test_linenumber": "80",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/PropertyResolver.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "76",
+        "test_class_name": "org.codehaus.mojo.properties.PropertyResolver_76Test",
+        "test_method_name": "testLine80()"
+    },
+    {
+        "inline_test_linenumber": "387",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ReadPropertiesMojo.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "382",
+        "test_class_name": "org.codehaus.mojo.properties.ReadPropertiesMojo_382Test",
+        "test_method_name": "testLine387()"
+    },
+    {
+        "inline_test_linenumber": "387",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ReadPropertiesMojo.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "382",
+        "test_class_name": "org.codehaus.mojo.properties.ReadPropertiesMojo_382Test",
+        "test_method_name": "testLine387()"
+    },
+    {
+        "inline_test_linenumber": "387",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ReadPropertiesMojo.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "382",
+        "test_class_name": "org.codehaus.mojo.properties.ReadPropertiesMojo_382Test",
+        "test_method_name": "testLine387()"
+    },
+    {
+        "inline_test_linenumber": "387",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ReadPropertiesMojo.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "382",
+        "test_class_name": "org.codehaus.mojo.properties.ReadPropertiesMojo_382Test",
+        "test_method_name": "testLine387()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_properties-maven-plugin/src/main/java/org/codehaus/mojo/properties/ExpansionBuffer.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "99",
+        "test_class_name": "org.codehaus.mojo.properties.ExpansionBuffer_99Test",
+        "test_method_name": "testLine109()"
+    }
+]

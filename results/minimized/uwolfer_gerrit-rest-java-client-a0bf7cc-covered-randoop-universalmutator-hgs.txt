@@ -1,0 +1,7 @@
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_67Test#testLine83()#r1
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine111()#r0
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine115()#r0
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine98()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.GerritAuthData_135Test#testLine139()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test#testLine91()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test#testLine120()#r1

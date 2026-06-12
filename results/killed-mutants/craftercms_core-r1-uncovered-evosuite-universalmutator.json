@@ -1,0 +1,18 @@
+[
+    {
+        "inline_test_linenumber": "78",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByFieldValueProcessor.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "74",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByFieldValueProcessor_74Test",
+        "test_method_name": "testLine78()"
+    },
+    {
+        "inline_test_linenumber": "78",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByFieldValueProcessor.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "74",
+        "test_class_name": "org.craftercms.core.processors.impl.TaggingByFieldValueProcessor_74Test",
+        "test_method_name": "testLine78()"
+    }
+]

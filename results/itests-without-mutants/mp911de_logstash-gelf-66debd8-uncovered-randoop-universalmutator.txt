@@ -1,0 +1,2 @@
+mp911de_logstash-gelf;biz.paluch.logging.gelf.GelfMessageAssembler;263;269
+mp911de_logstash-gelf;biz.paluch.logging.gelf.GelfMessageAssembler;282;291

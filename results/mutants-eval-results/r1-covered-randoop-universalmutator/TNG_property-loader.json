@@ -1,0 +1,103 @@
+[
+    {
+        "exception": "expected: <er/exli/_downloads/TNG_property-loader/randoop-tests/> but was: <n path /home/itdocker/exli/_downloads/TNG_property-loader/randoop-tests/>",
+        "id": 0,
+        "killed": true,
+        "time": 2.607612133026123
+    },
+    {
+        "exception": "String index out of range: -18",
+        "id": 1,
+        "killed": true,
+        "time": 2.5036120414733887
+    },
+    {
+        "exception": "expected: <er/exli/_downloads/TNG_property-loader/randoop-tests/> but was: <ker/exli/_downloads/TNG_property-loader/randoop-tests/>",
+        "id": 2,
+        "killed": true,
+        "time": 2.585911512374878
+    },
+    {
+        "exception": "expected: <er/exli/_downloads/TNG_property-loader/randoop-tests/> but was: <in path /home/itdocker/exli/_downloads/TNG_property-loader/randoop-tests/>",
+        "id": 3,
+        "killed": true,
+        "time": 2.5397324562072754
+    },
+    {
+        "id": 4,
+        "killed": false,
+        "time": 2.535898208618164
+    },
+    {
+        "id": 5,
+        "killed": false,
+        "time": 2.56711745262146
+    },
+    {
+        "id": 6,
+        "killed": false,
+        "time": 2.5971944332122803
+    },
+    {
+        "id": 7,
+        "killed": false,
+        "time": 2.540677309036255
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 8,
+        "killed": true,
+        "time": 2.476212978363037
+    },
+    {
+        "exception": "expected: <in path /home/itdocker/exli/_downlo> but was: <n path /home/itdocker/exli/_downlo>",
+        "id": 9,
+        "killed": true,
+        "time": 2.5491340160369873
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 10,
+        "killed": true,
+        "time": 2.503612518310547
+    },
+    {
+        "exception": "String index out of range: -35",
+        "id": 11,
+        "killed": true,
+        "time": 2.5908148288726807
+    },
+    {
+        "exception": "expected: <in path /home/itdocker/exli/_downlo> but was: <n path /home/itdocker/exli/_downlo>",
+        "id": 12,
+        "killed": true,
+        "time": 2.538806676864624
+    },
+    {
+        "exception": "/ by zero",
+        "id": 13,
+        "killed": true,
+        "time": 2.4811971187591553
+    },
+    {
+        "id": 14,
+        "killed": false,
+        "time": 2.465247869491577
+    },
+    {
+        "id": 15,
+        "killed": false,
+        "time": 2.503554582595825
+    },
+    {
+        "id": 16,
+        "killed": false,
+        "time": 2.481642723083496
+    },
+    {
+        "exception": "/ by zero",
+        "id": 17,
+        "killed": true,
+        "time": 2.5878000259399414
+    }
+]

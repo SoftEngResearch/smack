@@ -1,0 +1,50 @@
+[
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"+s\">verified [] []</string>>",
+        "id": 0,
+        "killed": true,
+        "time": 2.987220048904419
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"-s\">verified [] []</string>>",
+        "id": 1,
+        "killed": true,
+        "time": 3.0014090538024902
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"*s\">verified [] []</string>>",
+        "id": 2,
+        "killed": true,
+        "time": 2.9111006259918213
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"/s\">verified [] []</string>>",
+        "id": 3,
+        "killed": true,
+        "time": 2.9943764209747314
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <>",
+        "id": 4,
+        "killed": true,
+        "time": 2.939387321472168
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\">",
+        "id": 5,
+        "killed": true,
+        "time": 2.9514732360839844
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"verified [] []\">",
+        "id": 6,
+        "killed": true,
+        "time": 2.9535553455352783
+    },
+    {
+        "exception": "expected: <  <string name=\"verified [] []\">com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException</string>> but was: <  <string name=\"com.netcetera.trema.core.exporting.ExportException: com.netcetera.trema.core.exporting.ExportException\">verified [] []</string>>",
+        "id": 7,
+        "killed": true,
+        "time": 2.9344489574432373
+    }
+]

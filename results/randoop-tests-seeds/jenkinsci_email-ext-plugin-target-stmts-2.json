@@ -1,0 +1,20 @@
+[
+    {
+        "evosuite_inst_count": 0,
+        "evosuite_method_count": 0,
+        "evosuite_method_covered": false,
+        "evosuite_stmt_covered": false,
+        "filename": "/jenkinsci_email-ext-plugin/src/main/java/hudson/plugins/emailext/groovy/sandbox/EmailExtScriptTokenMacroWhitelist.java",
+        "line_number": "67",
+        "project": "jenkinsci_email-ext-plugin",
+        "randoop_inst_count": 0,
+        "randoop_method_count": 0,
+        "randoop_method_covered": false,
+        "randoop_stmt_covered": false,
+        "type": "string",
+        "unit_inst_count": 0,
+        "unit_method_count": 0,
+        "unit_method_covered": false,
+        "unit_stmt_covered": false
+    }
+]

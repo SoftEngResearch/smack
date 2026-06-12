@@ -1,0 +1,55 @@
+[
+    {
+        "id": 0,
+        "killed": false,
+        "time": 2.7421061992645264
+    },
+    {
+        "exception": "expected: <Text Resources> but was: <\\r>",
+        "id": 1,
+        "killed": true,
+        "time": 2.70125675201416
+    },
+    {
+        "id": 2,
+        "killed": false,
+        "time": 2.725306272506714
+    },
+    {
+        "id": 3,
+        "killed": false,
+        "time": 2.7587080001831055
+    },
+    {
+        "exception": "expected: <Master> but was: <\\r\\n>",
+        "id": 4,
+        "killed": true,
+        "time": 2.707230567932129
+    },
+    {
+        "id": 5,
+        "killed": false,
+        "time": 2.7267043590545654
+    },
+    {
+        "id": 6,
+        "killed": false,
+        "time": 2.7678563594818115
+    },
+    {
+        "exception": "expected: <undefined> but was: <\\n>",
+        "id": 7,
+        "killed": true,
+        "time": 2.7074832916259766
+    },
+    {
+        "id": 8,
+        "killed": false,
+        "time": 2.6757726669311523
+    },
+    {
+        "id": 9,
+        "killed": false,
+        "time": 2.6956264972686768
+    }
+]

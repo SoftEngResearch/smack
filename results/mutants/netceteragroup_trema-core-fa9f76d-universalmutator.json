@@ -1,0 +1,58 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 0,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"+s\\\">%s</string>\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 1,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"-s\\\">%s</string>\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 2,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"*s\\\">%s</string>\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 3,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"/s\\\">%s</string>\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 4,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 5,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 6,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\"\", key, formattedText);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/netceteragroup_trema-core/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java",
+        "id": 7,
+        "linenumber": 104,
+        "mutated_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\" , formattedText, key);",
+        "orginal_code": "                String rowText = String.format(\"  <string name=\\\"%s\\\">%s</string>\", key, formattedText);"
+    }
+]

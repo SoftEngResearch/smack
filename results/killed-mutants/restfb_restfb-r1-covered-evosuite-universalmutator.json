@@ -1,0 +1,434 @@
+[
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/DateUtils.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "com.restfb.util.DateUtils_97Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/DateUtils.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "97",
+        "test_class_name": "com.restfb.util.DateUtils_97Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "44",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/send/MediaAttachment.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "40",
+        "test_class_name": "com.restfb.types.send.MediaAttachment_40Test",
+        "test_method_name": "testLine44()"
+    },
+    {
+        "inline_test_linenumber": "44",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/send/MediaAttachment.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "40",
+        "test_class_name": "com.restfb.types.send.MediaAttachment_40Test",
+        "test_method_name": "testLine44()"
+    },
+    {
+        "inline_test_linenumber": "144",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/exception/generator/DefaultFacebookExceptionGenerator.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.restfb.exception.generator.DefaultFacebookExceptionGenerator_138Test",
+        "test_method_name": "testLine144()"
+    },
+    {
+        "inline_test_linenumber": "144",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/exception/generator/DefaultFacebookExceptionGenerator.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.restfb.exception.generator.DefaultFacebookExceptionGenerator_138Test",
+        "test_method_name": "testLine144()"
+    },
+    {
+        "inline_test_linenumber": "144",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/exception/generator/DefaultFacebookExceptionGenerator.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.restfb.exception.generator.DefaultFacebookExceptionGenerator_138Test",
+        "test_method_name": "testLine144()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "64",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "60",
+        "test_class_name": "com.restfb.types.Hours_60Test",
+        "test_method_name": "testLine64()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/EncodingUtils.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.restfb.util.EncodingUtils_90Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 42,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 43,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 44,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 51,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/ReflectionUtils.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "299",
+        "test_class_name": "com.restfb.util.ReflectionUtils_299Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/util/EncodingUtils.java",
+        "killed_mutant_id": 75,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.restfb.util.EncodingUtils_92Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 80,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 81,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 83,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 84,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "639",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/java/com/restfb/FacebookClient.java",
+        "killed_mutant_id": 86,
+        "target_stmt_linenumber": "635",
+        "test_class_name": "com.restfb.FacebookClient_635Test",
+        "test_method_name": "testLine639()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 90,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 91,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 92,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 93,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 94,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 95,
+        "target_stmt_linenumber": "75",
+        "test_class_name": "com.restfb.types.Hours_75Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 97,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 98,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 99,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 100,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 101,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    },
+    {
+        "inline_test_linenumber": "74",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/restfb_restfb/src/main/lombok/com/restfb/types/Hours.java",
+        "killed_mutant_id": 102,
+        "target_stmt_linenumber": "69",
+        "test_class_name": "com.restfb.types.Hours_69Test",
+        "test_method_name": "testLine74()"
+    }
+]

@@ -1,0 +1,11 @@
+jkuhnert_ognl#ognl.ASTAdd_244Test#testLine285()#r1
+jkuhnert_ognl#ognl.DefaultClassResolver_61Test#testLine65()#r1
+jkuhnert_ognl#ognl.IntHashMap_189Test#testLine193()#r1
+jkuhnert_ognl#ognl.ListPropertyAccessor_160Test#testLine177()#r1
+jkuhnert_ognl#ognl.ListPropertyAccessor_232Test#testLine254()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_1846Test#testLine1932()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_4038Test#testLine4223()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_4045Test#testLine4231()#r1
+jkuhnert_ognl#ognl.enhance.ExpressionCompiler_214Test#testLine237()#r1
+jkuhnert_ognl#ognl.enhance.ExpressionCompiler_590Test#testLine670()#r1
+jkuhnert_ognl#ognl.enhance.ExpressionCompiler_639Test#testLine730()#r1

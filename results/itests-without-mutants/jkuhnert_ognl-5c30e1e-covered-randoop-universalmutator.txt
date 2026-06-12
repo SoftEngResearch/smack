@@ -1,0 +1,3 @@
+jkuhnert_ognl;ognl.MapPropertyAccessor;116;126
+jkuhnert_ognl;ognl.MapPropertyAccessor;145;156
+jkuhnert_ognl;ognl.ObjectPropertyAccessor;281;285

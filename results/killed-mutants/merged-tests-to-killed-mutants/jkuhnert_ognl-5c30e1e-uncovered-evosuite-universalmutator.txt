@@ -1,0 +1,10 @@
+jkuhnert_ognl#ognl.OgnlRuntime_2611Test#testLine2727()#r1,jkuhnert_ognl-1,jkuhnert_ognl-10,jkuhnert_ognl-11,jkuhnert_ognl-12,jkuhnert_ognl-13,jkuhnert_ognl-14,jkuhnert_ognl-15,jkuhnert_ognl-17,jkuhnert_ognl-2,jkuhnert_ognl-3,jkuhnert_ognl-4,jkuhnert_ognl-5,jkuhnert_ognl-6,jkuhnert_ognl-7,jkuhnert_ognl-8
+jkuhnert_ognl#ognl.ASTAdd_209Test#testLine245()#r1,jkuhnert_ognl-18,jkuhnert_ognl-19,jkuhnert_ognl-20,jkuhnert_ognl-21
+jkuhnert_ognl#ognl.internal.ClassCacheImpl_49Test#testLine53()#r1,jkuhnert_ognl-22
+jkuhnert_ognl#ognl.ASTAssign_82Test#testLine87()#r1,jkuhnert_ognl-23,jkuhnert_ognl-24,jkuhnert_ognl-25,jkuhnert_ognl-26,jkuhnert_ognl-27
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2739()#r1,jkuhnert_ognl-28,jkuhnert_ognl-29,jkuhnert_ognl-31,jkuhnert_ognl-32,jkuhnert_ognl-33,jkuhnert_ognl-34,jkuhnert_ognl-35,jkuhnert_ognl-36,jkuhnert_ognl-38,jkuhnert_ognl-40,jkuhnert_ognl-41,jkuhnert_ognl-42,jkuhnert_ognl-43,jkuhnert_ognl-44
+jkuhnert_ognl#ognl.OgnlRuntime_2616Test#testLine2733()#r1,jkuhnert_ognl-47,jkuhnert_ognl-49,jkuhnert_ognl-50,jkuhnert_ognl-51,jkuhnert_ognl-52,jkuhnert_ognl-53,jkuhnert_ognl-54,jkuhnert_ognl-56,jkuhnert_ognl-58,jkuhnert_ognl-59,jkuhnert_ognl-60,jkuhnert_ognl-61,jkuhnert_ognl-63
+jkuhnert_ognl#ognl.ASTAdd_193Test#testLine227()#r1,jkuhnert_ognl-64,jkuhnert_ognl-65,jkuhnert_ognl-66,jkuhnert_ognl-67
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2742()#r0,jkuhnert_ognl-30,jkuhnert_ognl-39
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2741()#r0,jkuhnert_ognl-45
+jkuhnert_ognl#ognl.OgnlRuntime_2616Test#testLine2735()#r0,jkuhnert_ognl-48,jkuhnert_ognl-57

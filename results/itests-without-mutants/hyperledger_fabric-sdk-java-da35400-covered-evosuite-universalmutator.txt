@@ -1,0 +1,4 @@
+hyperledger_fabric-sdk-java;org.hyperledger.fabric_ca.sdk.HFCAClient;1605;1609
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.Channel;1788;1792
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.idemix.IdemixSignature;311;316
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.idemix.IdemixSignature;125;129

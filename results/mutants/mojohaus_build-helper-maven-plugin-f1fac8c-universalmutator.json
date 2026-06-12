@@ -1,0 +1,968 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 0,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 1,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 2,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 3,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 4,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 5,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 6,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 7,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 8,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"hour\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 9,
+        "linenumber": 199,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 10,
+        "linenumber": 199,
+        "mutated_code": "            else if (!( unit.indexOf( \"hour\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 11,
+        "linenumber": 199,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 12,
+        "linenumber": 199,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 13,
+        "linenumber": 199,
+        "mutated_code": "             if ( unit.indexOf( \"hour\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"hour\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 14,
+        "linenumber": 416,
+        "mutated_code": "                    if ( !line.isEmpty() || !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 15,
+        "linenumber": 416,
+        "mutated_code": "                    if ( line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 16,
+        "linenumber": 416,
+        "mutated_code": "                    if ( !line.isEmpty() && line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 17,
+        "linenumber": 416,
+        "mutated_code": "                    if ( !line.isEmpty() && !line.replace ( \"\" , \" \").startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 18,
+        "linenumber": 416,
+        "mutated_code": "                    if (true && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 19,
+        "linenumber": 416,
+        "mutated_code": "                    if ( true && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 20,
+        "linenumber": 416,
+        "mutated_code": "                    if ( !true && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 21,
+        "linenumber": 416,
+        "mutated_code": "                    if (!( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) ))",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 22,
+        "linenumber": 416,
+        "mutated_code": "                    if (0==1)",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 23,
+        "linenumber": 416,
+        "mutated_code": "                    if (1==1)",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 24,
+        "linenumber": 416,
+        "mutated_code": "                    if ( !line.isEmpty() && (1==1))",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 25,
+        "linenumber": 416,
+        "mutated_code": "                    if ((1==1) && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 26,
+        "linenumber": 416,
+        "mutated_code": "                    if ( (1==1) && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )",
+        "orginal_code": "                    if ( !line.isEmpty() && !line.replace( \" \", \"\" ).startsWith( \"#\" ) )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 27,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) != 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 28,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) <= 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 29,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) >= 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 30,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) > 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 31,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) < 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 32,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) == 1 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 33,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) == -1 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 34,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) == (0+1) )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 35,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"millisecond\" ) == (0-1) )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 36,
+        "linenumber": 187,
+        "mutated_code": "            if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 37,
+        "linenumber": 187,
+        "mutated_code": "            if (!( unit.indexOf( \"millisecond\" ) == 0 ))",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 38,
+        "linenumber": 187,
+        "mutated_code": "            if (0==1)",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 39,
+        "linenumber": 187,
+        "mutated_code": "            if (1==1)",
+        "orginal_code": "            if ( unit.indexOf( \"millisecond\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 40,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 41,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 42,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 43,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 44,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 45,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 46,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 47,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 48,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"week\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 49,
+        "linenumber": 207,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 50,
+        "linenumber": 207,
+        "mutated_code": "            else if (!( unit.indexOf( \"week\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 51,
+        "linenumber": 207,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 52,
+        "linenumber": 207,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 53,
+        "linenumber": 207,
+        "mutated_code": "             if ( unit.indexOf( \"week\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"week\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 54,
+        "linenumber": 130,
+        "mutated_code": "                    releasedVersionValue = releasedVersionValue.substring( 1, dashIndex );",
+        "orginal_code": "                    releasedVersionValue = releasedVersionValue.substring( 0, dashIndex );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 55,
+        "linenumber": 130,
+        "mutated_code": "                    releasedVersionValue = releasedVersionValue.substring( -1, dashIndex );",
+        "orginal_code": "                    releasedVersionValue = releasedVersionValue.substring( 0, dashIndex );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 56,
+        "linenumber": 130,
+        "mutated_code": "                    releasedVersionValue = releasedVersionValue.substring( (0+1), dashIndex );",
+        "orginal_code": "                    releasedVersionValue = releasedVersionValue.substring( 0, dashIndex );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 57,
+        "linenumber": 130,
+        "mutated_code": "                    releasedVersionValue = releasedVersionValue.substring( (0-1), dashIndex );",
+        "orginal_code": "                    releasedVersionValue = releasedVersionValue.substring( 0, dashIndex );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 58,
+        "linenumber": 130,
+        "mutated_code": "                    releasedVersionValue = releasedVersionValue.substring ( dashIndex , 0);",
+        "orginal_code": "                    releasedVersionValue = releasedVersionValue.substring( 0, dashIndex );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 59,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 60,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 61,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 62,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 63,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 64,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 65,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 66,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 67,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"month\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 68,
+        "linenumber": 211,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 69,
+        "linenumber": 211,
+        "mutated_code": "            else if (!( unit.indexOf( \"month\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 70,
+        "linenumber": 211,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 71,
+        "linenumber": 211,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 72,
+        "linenumber": 211,
+        "mutated_code": "             if ( unit.indexOf( \"month\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"month\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 73,
+        "linenumber": 465,
+        "mutated_code": "                    resource = resource.substring( 0, resource.length() );",
+        "orginal_code": "                    resource = resource.substring( 1, resource.length() );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 74,
+        "linenumber": 465,
+        "mutated_code": "                    resource = resource.substring( -1, resource.length() );",
+        "orginal_code": "                    resource = resource.substring( 1, resource.length() );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 75,
+        "linenumber": 465,
+        "mutated_code": "                    resource = resource.substring( (1+1), resource.length() );",
+        "orginal_code": "                    resource = resource.substring( 1, resource.length() );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "id": 76,
+        "linenumber": 465,
+        "mutated_code": "                    resource = resource.substring( (1-1), resource.length() );",
+        "orginal_code": "                    resource = resource.substring( 1, resource.length() );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 77,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 78,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 79,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 80,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 81,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 82,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 83,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 84,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 85,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"minute\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 86,
+        "linenumber": 195,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 87,
+        "linenumber": 195,
+        "mutated_code": "            else if (!( unit.indexOf( \"minute\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 88,
+        "linenumber": 195,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 89,
+        "linenumber": 195,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 90,
+        "linenumber": 195,
+        "mutated_code": "             if ( unit.indexOf( \"minute\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"minute\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 91,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 92,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 93,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 94,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 95,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 96,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 97,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 98,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 99,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"second\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 100,
+        "linenumber": 191,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 101,
+        "linenumber": 191,
+        "mutated_code": "            else if (!( unit.indexOf( \"second\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 102,
+        "linenumber": 191,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 103,
+        "linenumber": 191,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 104,
+        "linenumber": 191,
+        "mutated_code": "             if ( unit.indexOf( \"second\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"second\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 105,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 106,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 107,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 108,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 109,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 110,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 111,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 112,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 113,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"year\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 114,
+        "linenumber": 215,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 115,
+        "linenumber": 215,
+        "mutated_code": "            else if (!( unit.indexOf( \"year\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 116,
+        "linenumber": 215,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 117,
+        "linenumber": 215,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 118,
+        "linenumber": 215,
+        "mutated_code": "             if ( unit.indexOf( \"year\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"year\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 119,
+        "linenumber": 127,
+        "mutated_code": "                int dashIndex = releasedVersionValue.indexOf( '+' );",
+        "orginal_code": "                int dashIndex = releasedVersionValue.indexOf( '-' );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 120,
+        "linenumber": 127,
+        "mutated_code": "                int dashIndex = releasedVersionValue.indexOf( '*' );",
+        "orginal_code": "                int dashIndex = releasedVersionValue.indexOf( '-' );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 121,
+        "linenumber": 127,
+        "mutated_code": "                int dashIndex = releasedVersionValue.indexOf( '/' );",
+        "orginal_code": "                int dashIndex = releasedVersionValue.indexOf( '-' );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "id": 122,
+        "linenumber": 127,
+        "mutated_code": "                int dashIndex = releasedVersionValue.indexOf( '%' );",
+        "orginal_code": "                int dashIndex = releasedVersionValue.indexOf( '-' );"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 123,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) != 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 124,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) <= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 125,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) >= 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 126,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) > 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 127,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) < 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 128,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) == 1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 129,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) == -1 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 130,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) == (0+1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 131,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"day\" ) == (0-1) )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 132,
+        "linenumber": 203,
+        "mutated_code": "            else if ( unit.indexOf( \"\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 133,
+        "linenumber": 203,
+        "mutated_code": "            else if (!( unit.indexOf( \"day\" ) == 0 ))",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 134,
+        "linenumber": 203,
+        "mutated_code": "            else if (0==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 135,
+        "linenumber": 203,
+        "mutated_code": "            else if (1==1)",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 136,
+        "linenumber": 203,
+        "mutated_code": "             if ( unit.indexOf( \"day\" ) == 0 )",
+        "orginal_code": "            else if ( unit.indexOf( \"day\" ) == 0 )"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "id": 137,
+        "linenumber": 128,
+        "mutated_code": "            String[] bits = this.locale.split( \"\" );",
+        "orginal_code": "            String[] bits = this.locale.split( \"[,_]\" );"
+    }
+]

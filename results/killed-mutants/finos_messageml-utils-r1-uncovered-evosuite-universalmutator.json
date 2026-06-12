@@ -1,0 +1,178 @@
+[
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "102",
+        "test_class_name": "org.symphonyoss.symphony.messageml.util.ShortID_102Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "78",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_78Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    },
+    {
+        "inline_test_linenumber": "81",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "77",
+        "test_class_name": "org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor_77Test",
+        "test_method_name": "testLine81()"
+    }
+]

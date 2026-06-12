@@ -1,0 +1,16 @@
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.Endpoint_118Test#testLine122()#r1,hyperledger_fabric-sdk-java-0
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Utils_367Test#testLine372()#r1,hyperledger_fabric-sdk-java-1,hyperledger_fabric-sdk-java-10,hyperledger_fabric-sdk-java-3,hyperledger_fabric-sdk-java-4,hyperledger_fabric-sdk-java-5,hyperledger_fabric-sdk-java-6,hyperledger_fabric-sdk-java-7,hyperledger_fabric-sdk-java-9
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Utils_157Test#testLine161()#r1,hyperledger_fabric-sdk-java-31,hyperledger_fabric-sdk-java-32,hyperledger_fabric-sdk-java-33,hyperledger_fabric-sdk-java-34,hyperledger_fabric-sdk-java-35,hyperledger_fabric-sdk-java-36,hyperledger_fabric-sdk-java-37,hyperledger_fabric-sdk-java-38
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.security.certgen.TLSCertificateBuilder_113Test#testLine117()#r1,hyperledger_fabric-sdk-java-41
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.identity.IdemixRoles_34Test#testLine38()#r1,hyperledger_fabric-sdk-java-66
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Utils_367Test#testLine377()#r0,hyperledger_fabric-sdk-java-2
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Utils_367Test#testLine378()#r0,hyperledger_fabric-sdk-java-2
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_368Test#testLine383()#r0,hyperledger_fabric-sdk-java-39
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_368Test#testLine385()#r0,hyperledger_fabric-sdk-java-39
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_368Test#testLine382()#r0,hyperledger_fabric-sdk-java-39
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_368Test#testLine381()#r0,hyperledger_fabric-sdk-java-39
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_365Test#testLine371()#r0,hyperledger_fabric-sdk-java-40
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_365Test#testLine376()#r0,hyperledger_fabric-sdk-java-40
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_365Test#testLine375()#r0,hyperledger_fabric-sdk-java-40
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_365Test#testLine372()#r0,hyperledger_fabric-sdk-java-40
+hyperledger_fabric-sdk-java#org.hyperledger.fabric.sdk.helper.Config_365Test#testLine369()#r0,hyperledger_fabric-sdk-java-40

@@ -1,0 +1,450 @@
+[
+    {
+        "grep-cmd": "grep -rn SdkServiceClient_191 /home/itdocker/mlinline-internal/generated-tests/AquaticInformatics_aquarius-sdk-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String parameterName = m.group(1);",
+        "tool": [],
+        "url": "https://github.com/AquaticInformatics/aquarius-sdk-java/tree/8f4edb9/src/main/java/com/aquaticinformatics/aquarius/sdk/helpers/SdkServiceClient.java#L191"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeEndorsementPolicy_92 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String matchStingNo = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeEndorsementPolicy.java#L92"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeCollectionConfiguration_291 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String matchStingNo = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeCollectionConfiguration.java#L291"
+    },
+    {
+        "grep-cmd": "grep -rn Endpoint_346 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "methodName = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/Endpoint.java#L346"
+    },
+    {
+        "grep-cmd": "grep -rn IdemixRoles_47 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "mask = mask | getIdemixRoleFromMSPRole(role);",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/identity/IdemixRoles.java#L47"
+    },
+    {
+        "grep-cmd": "grep -rn EmailRecipientUtils_111 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String message = String.format(\"Resolved %s to %s\", user.getId(), addr);",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/EmailRecipientUtils.java#L111"
+    },
+    {
+        "grep-cmd": "grep -rn EmailRecipientUtils_136 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "input = input.replace(\" \", \",\");",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/EmailRecipientUtils.java#L136"
+    },
+    {
+        "grep-cmd": "grep -rn EmailRecipientUtils_139 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "input = input.replace(';', ',');",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/EmailRecipientUtils.java#L139"
+    },
+    {
+        "grep-cmd": "grep -rn ExtendedEmailPublisherDescriptor_498 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (value.matches(\"@[A-Za-z0-9.\\\\-]+\") || Util.fixEmptyAndTrim(value) == null)",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/ExtendedEmailPublisherDescriptor.java#L498"
+    },
+    {
+        "grep-cmd": "grep -rn RecipientListStringAnalyser_81 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "int foundIdx = recipients.indexOf(search, idx);",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java#L81"
+    },
+    {
+        "grep-cmd": "grep -rn RecipientListStringAnalyser_87 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (recipients.indexOf(\"bcc:\", firstFoundIdx) == firstFoundIdx)",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java#L87"
+    },
+    {
+        "grep-cmd": "grep -rn RecipientListStringAnalyser_89 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (recipients.indexOf(\"cc:\", firstFoundIdx) == firstFoundIdx)",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/RecipientListStringAnalyser.java#L89"
+    },
+    {
+        "grep-cmd": "grep -rn AbstractEvalContent_103 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String managedFileName = fileName.substring(8);",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/plugins/content/AbstractEvalContent.java#L103"
+    },
+    {
+        "grep-cmd": "grep -rn FailedTestsContent_118 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "result.summary = String.format(\"%d tests failed.\", failCount);",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/plugins/content/FailedTestsContent.java#L118"
+    },
+    {
+        "grep-cmd": "grep -rn FailedTestsContent_137 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String name = String.format(\"%s.%s\", (failedTest instanceof CaseResult) ? ((CaseResult) failedTest).getClassName() : failedTest.getFullName(), failedTest.getDisplayName());",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/plugins/content/FailedTestsContent.java#L137"
+    },
+    {
+        "grep-cmd": "grep -rn DatabaseInfo_111 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String dateString = info.substring(i + 1, i + 9);",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/DatabaseInfo.java#L111"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_304 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_CHECK_CACHE) != 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L304"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_374 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_MEMORY_CACHE) == 1)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L374"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_382 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_INDEX_CACHE) != 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L382"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_473 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L473"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_492 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L492"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_549 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (read == 3 && (delim[0] & 0xFF) == 255 && (delim[1] & 0xFF) == 255 && (delim[2] & 0xFF) == 255)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L549"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_584 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_CHECK_CACHE) != 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L584"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_747 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_MEMORY_CACHE) == 1)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L747"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_881 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "int idx = bnum >> 3;",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L881"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_882 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "int bMask = 1 << (bnum & 7 ^ 7);",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L882"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_883 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((v6vec[idx] & bMask) > 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L883"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_917 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((ipAddress & (1 << depth)) > 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L917"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_936 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_MEMORY_CACHE) == 1)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L936"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_939 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if ((dboptions & GEOIP_INDEX_CACHE) != 0)",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L939"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_958 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "x[i] += (y << (j * 8));",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L958"
+    },
+    {
+        "grep-cmd": "grep -rn LookupService_977 /home/itdocker/mlinline-internal/generated-tests/maxmind_geoip-api-java/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "ipnum += y << ((3 - i) * 8);",
+        "tool": [],
+        "url": "https://github.com/maxmind/geoip-api-java/tree/1030316/src/main/java/com/maxmind/geoip/LookupService.java#L977"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_62 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String buildNumber = matcher.group(4);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L62"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_63 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String qualifier = matcher.group(5);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L63"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_70 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (matcher.group(7) != null)",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L70"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_72 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "qualifier = matcher.group(7);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L72"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_75 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (matcher.group(9) != null)",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L75"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_77 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "qualifier = matcher.group(9);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L77"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_102 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String majorString = matcher.group(2);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L102"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_103 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String minorString = matcher.group(4);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L103"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_104 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String patchString = matcher.group(6);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L104"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_151 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (\"mm\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L151"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_153 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (\"cm\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L153"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_155 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "if (\"pt\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L155"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_142 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "parameters = Pattern.compile(\"&\").splitAsStream(query).map(s -> Arrays.copyOf(s.split(\"=\"), 2)).collect(Collectors.groupingBy(s -> urlDecode(s[0]), Collectors.mapping(s -> urlDecode(s[1]), toList())));",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L142"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_164 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String[] urlParts = url.split(\"\\\\?\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L164"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_191 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String[] urlParts = url.split(\"\\\\?\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L191"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_197 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String result = url.replace(key + \"=\" + queryValue, \"\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L197"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_200 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "result = result.replace(\"?&\", \"?\").replace(\"&&\", \"&\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L200"
+    },
+    {
+        "grep-cmd": "grep -rn Element_697 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String permittedParentsClassAsString = permittedParents.stream().map(permittedParentClass -> permittedParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L697"
+    },
+    {
+        "grep-cmd": "grep -rn Element_714 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String permittedParentsClassAsString = permittedParents.stream().map(permittedParentClass -> permittedParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L714"
+    },
+    {
+        "grep-cmd": "grep -rn Element_731 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "String forbiddenParentsClassAsString = forbiddenParents.stream().map(forbiddenParentClass -> forbiddenParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L731"
+    },
+    {
+        "grep-cmd": "grep -rn Styles_148 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "int separator = input.indexOf(\":\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Styles.java#L148"
+    },
+    {
+        "grep-cmd": "grep -rn BiContext_101 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (!StringUtils.isEmpty(String.valueOf(value)) && optionalBiItem.get().getAttributes().get(key) != null)",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/bi/BiContext.java#L101"
+    },
+    {
+        "grep-cmd": "grep -rn ListChangesOptionByVersion_57 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "ListChangesOption maxOption = MAX_CHANGE_OPTION_BY_VERSION.get(versionMatcher.group(1) + \".\" + versionMatcher.group(2));",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java#L57"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_829 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "Method modalidadeMethod = Arrays.stream(typeMethods).filter(method1 -> method1.getReturnType().equals(NFNotaInfoItemModalidadeBCICMSST.class)).findAny().get();",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L829"
+    }
+]

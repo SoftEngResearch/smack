@@ -1,0 +1,15 @@
+restfb_restfb#com.restfb.DefaultFacebookClient_555Test#testLine559()#r1
+restfb_restfb#com.restfb.FacebookClient_635Test#testLine639()#r1
+restfb_restfb#com.restfb.types.Hours_60Test#testLine64()#r1
+restfb_restfb#com.restfb.types.Hours_69Test#testLine74()#r1
+restfb_restfb#com.restfb.types.Hours_75Test#testLine81()#r1
+restfb_restfb#com.restfb.types.send.MediaAttachment_40Test#testLine44()#r1
+restfb_restfb#com.restfb.types.send.MediaAttachment_40Test#testLine50()#r0
+restfb_restfb#com.restfb.util.DateUtils_97Test#testLine101()#r0
+restfb_restfb#com.restfb.util.DateUtils_97Test#testLine101()#r1
+restfb_restfb#com.restfb.util.EncodingUtils_88Test#testLine97()#r0
+restfb_restfb#com.restfb.util.EncodingUtils_90Test#testLine95()#r1
+restfb_restfb#com.restfb.util.EncodingUtils_91Test#testLine97()#r1
+restfb_restfb#com.restfb.util.EncodingUtils_92Test#testLine99()#r1
+restfb_restfb#com.restfb.util.ReflectionUtils_299Test#testLine305()#r1
+restfb_restfb#com.restfb.util.UrlUtils_138Test#testLine142()#r1

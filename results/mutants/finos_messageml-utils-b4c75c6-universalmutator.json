@@ -1,0 +1,240 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 0,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 + loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 1,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 - loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 2,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 / loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 3,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 % loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 4,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >>= (4 * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 5,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (0 * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 6,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (1 * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 7,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 * loopCounter)) & 0x1f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 8,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (-1 * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 9,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> ((4+1) * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 10,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> ((4-1) * loopCounter)) & 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 11,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 * loopCounter)) | 0x0f) | randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/util/ShortID.java",
+        "id": 12,
+        "linenumber": 102,
+        "mutated_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) & randomByte();",
+        "orginal_code": "      index = ((number >> (4 * loopCounter)) & 0x0f) | randomByte();"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 13,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[0].substring(1);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 14,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[1].substring(0);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 15,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[-1].substring(1);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 16,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[1].substring(-1);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 17,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[(1+1)].substring(1);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 18,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[1].substring((1+1));",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 19,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[(1-1)].substring(1);",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 20,
+        "linenumber": 78,
+        "mutated_code": "          String value = text[1].substring((1-1));",
+        "orginal_code": "          String value = text[1].substring(1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 21,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[0].substring(0, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 22,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(0, 0);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 23,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(1, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 24,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[-1].substring(0, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 25,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(-1, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 26,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(0, -1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 27,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[(1+1)].substring(0, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 28,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring((0+1), 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 29,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(0, (1+1));",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 30,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[(1-1)].substring(0, 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 31,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring((0-1), 1);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 32,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring(0, (1-1));",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/finos_messageml-utils/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java",
+        "id": 33,
+        "linenumber": 77,
+        "mutated_code": "          String prefix = text[1].substring ( 1,0);",
+        "orginal_code": "          String prefix = text[1].substring(0, 1);"
+    }
+]

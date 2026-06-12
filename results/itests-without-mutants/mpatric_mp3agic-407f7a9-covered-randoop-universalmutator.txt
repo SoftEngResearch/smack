@@ -1,0 +1,6 @@
+mpatric_mp3agic;com.mpatric.mp3agic.AbstractID3v2Tag;286;302
+mpatric_mp3agic;com.mpatric.mp3agic.Mp3File;175;185
+mpatric_mp3agic;com.mpatric.mp3agic.AbstractID3v2Tag;238;253
+mpatric_mp3agic;com.mpatric.mp3agic.AbstractID3v2Tag;155;161
+mpatric_mp3agic;com.mpatric.mp3agic.AbstractID3v2Tag;657;700
+mpatric_mp3agic;com.mpatric.mp3agic.AbstractID3v2Tag;670;714

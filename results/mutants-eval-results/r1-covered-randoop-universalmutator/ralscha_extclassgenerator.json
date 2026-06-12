@@ -1,0 +1,18 @@
+[
+    {
+        "exception": "expected: </hasMany/> but was: <>",
+        "id": 0,
+        "killed": true,
+        "time": 2.5270071029663086
+    },
+    {
+        "id": 1,
+        "killed": false,
+        "time": 2.545535087585449
+    },
+    {
+        "id": 2,
+        "killed": false,
+        "time": 2.5201942920684814
+    }
+]

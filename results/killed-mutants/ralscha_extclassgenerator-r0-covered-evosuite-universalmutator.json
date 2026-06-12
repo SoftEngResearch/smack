@@ -1,0 +1,34 @@
+[
+    {
+        "inline_test_linenumber": "32",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/FormatValidation.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+        "test_method_name": "testLine32()"
+    },
+    {
+        "inline_test_linenumber": "35",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/FormatValidation.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+        "test_method_name": "testLine35()"
+    },
+    {
+        "inline_test_linenumber": "33",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/FormatValidation.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+        "test_method_name": "testLine33()"
+    },
+    {
+        "inline_test_linenumber": "34",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/FormatValidation.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "28",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+        "test_method_name": "testLine34()"
+    }
+]

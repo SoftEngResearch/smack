@@ -1,0 +1,74 @@
+[
+    {
+        "exception": "expected: <visearch-java-sdk/null:null:35 > but was: <null:null:35>",
+        "id": 0,
+        "killed": true,
+        "time": 2.63118052482605
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/null:null:35 > but was: <>",
+        "id": 1,
+        "killed": true,
+        "time": 2.6080853939056396
+    },
+    {
+        "exception": "expected: <get_all_flsort_group_strategy/ > but was: <get_all_fl>",
+        "id": 2,
+        "killed": true,
+        "time": 2.5604794025421143
+    },
+    {
+        "exception": "expected: <get_all_flsort_group_strategy/ > but was: <get_all_fl/sort_group_strategy >",
+        "id": 3,
+        "killed": true,
+        "time": 2.6113109588623047
+    },
+    {
+        "exception": "expected: <get_all_flsort_group_strategy/ > but was: <get_all_flsort_group_strategy>",
+        "id": 4,
+        "killed": true,
+        "time": 2.65917706489563
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/> but was: <>",
+        "id": 5,
+        "killed": true,
+        "time": 2.657133102416992
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/> but was: <>",
+        "id": 6,
+        "killed": true,
+        "time": 2.608893871307373
+    },
+    {
+        "exception": "expected: <return_image_s3_urlsort_group_by/,/:/product_types> but was: <return_image_s3_urlsort_group_by/,/product_types/:>",
+        "id": 7,
+        "killed": true,
+        "time": 2.5946972370147705
+    },
+    {
+        "exception": "expected: <return_image_s3_urlsort_group_by/,/:/product_types> but was: <return_image_s3_urlsort_group_by>",
+        "id": 8,
+        "killed": true,
+        "time": 2.64151668548584
+    },
+    {
+        "exception": "expected: <return_image_s3_urlsort_group_by/,/:/product_types> but was: <return_image_s3_url>",
+        "id": 9,
+        "killed": true,
+        "time": 2.5967321395874023
+    },
+    {
+        "exception": "expected: <return_image_s3_urlsort_group_by/,/:/product_types> but was: <return_image_s3_url,/sort_group_by/:/product_types>",
+        "id": 10,
+        "killed": true,
+        "time": 2.6433331966400146
+    },
+    {
+        "exception": "expected: <return_image_s3_urlsort_group_by/,/:/product_types> but was: <return_image_s3_urlsort_group_by/:/,/product_types>",
+        "id": 11,
+        "killed": true,
+        "time": 2.5746381282806396
+    }
+]

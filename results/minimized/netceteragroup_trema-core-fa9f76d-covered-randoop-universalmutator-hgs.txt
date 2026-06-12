@@ -1,0 +1,6 @@
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test#testLine25()#r1
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_21Test#testLine79()#r0
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test#testLine184()#r0
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_22Test#testLine27()#r1
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test#testLine29()#r1
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.HtmlLineBreakConverter_23Test#testLine314()#r0

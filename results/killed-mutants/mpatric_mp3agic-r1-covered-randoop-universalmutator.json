@@ -1,0 +1,850 @@
+[
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "46",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_42Test",
+        "test_method_name": "testLine46()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "100",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_100Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "88",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_88Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_116Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 77,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_116Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_116Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 94,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 106,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 117,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 122,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 123,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 132,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 144,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 149,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "249",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 150,
+        "target_stmt_linenumber": "210",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_210Test",
+        "test_method_name": "testLine249()"
+    },
+    {
+        "inline_test_linenumber": "151",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 161,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_126Test",
+        "test_method_name": "testLine151()"
+    },
+    {
+        "inline_test_linenumber": "151",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 163,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_126Test",
+        "test_method_name": "testLine151()"
+    },
+    {
+        "inline_test_linenumber": "151",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 168,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_126Test",
+        "test_method_name": "testLine151()"
+    },
+    {
+        "inline_test_linenumber": "151",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 171,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_126Test",
+        "test_method_name": "testLine151()"
+    },
+    {
+        "inline_test_linenumber": "151",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 173,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_126Test",
+        "test_method_name": "testLine151()"
+    },
+    {
+        "inline_test_linenumber": "165",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 175,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_138Test",
+        "test_method_name": "testLine165()"
+    },
+    {
+        "inline_test_linenumber": "165",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 183,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_138Test",
+        "test_method_name": "testLine165()"
+    },
+    {
+        "inline_test_linenumber": "165",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 184,
+        "target_stmt_linenumber": "138",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_138Test",
+        "test_method_name": "testLine165()"
+    },
+    {
+        "inline_test_linenumber": "133",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 193,
+        "target_stmt_linenumber": "115",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_115Test",
+        "test_method_name": "testLine133()"
+    },
+    {
+        "inline_test_linenumber": "149",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 202,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_125Test",
+        "test_method_name": "testLine149()"
+    },
+    {
+        "inline_test_linenumber": "149",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 208,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_125Test",
+        "test_method_name": "testLine149()"
+    },
+    {
+        "inline_test_linenumber": "149",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 211,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_125Test",
+        "test_method_name": "testLine149()"
+    },
+    {
+        "inline_test_linenumber": "149",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 212,
+        "target_stmt_linenumber": "125",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_125Test",
+        "test_method_name": "testLine149()"
+    },
+    {
+        "inline_test_linenumber": "57",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 216,
+        "target_stmt_linenumber": "50",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_50Test",
+        "test_method_name": "testLine57()"
+    },
+    {
+        "inline_test_linenumber": "57",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 217,
+        "target_stmt_linenumber": "50",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_50Test",
+        "test_method_name": "testLine57()"
+    },
+    {
+        "inline_test_linenumber": "147",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 219,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_124Test",
+        "test_method_name": "testLine147()"
+    },
+    {
+        "inline_test_linenumber": "147",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 222,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_124Test",
+        "test_method_name": "testLine147()"
+    },
+    {
+        "inline_test_linenumber": "147",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 228,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_124Test",
+        "test_method_name": "testLine147()"
+    },
+    {
+        "inline_test_linenumber": "147",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 231,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_124Test",
+        "test_method_name": "testLine147()"
+    },
+    {
+        "inline_test_linenumber": "147",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 232,
+        "target_stmt_linenumber": "124",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_124Test",
+        "test_method_name": "testLine147()"
+    },
+    {
+        "inline_test_linenumber": "53",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v1Tag.java",
+        "killed_mutant_id": 233,
+        "target_stmt_linenumber": "49",
+        "test_class_name": "com.mpatric.mp3agic.ID3v1Tag_49Test",
+        "test_method_name": "testLine53()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 234,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 235,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 236,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 239,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 240,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 241,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 242,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 244,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 245,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2ChapterTOCFrameData.java",
+        "killed_mutant_id": 246,
+        "target_stmt_linenumber": "45",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2ChapterTOCFrameData_45Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "169",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 247,
+        "target_stmt_linenumber": "140",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_140Test",
+        "test_method_name": "testLine169()"
+    },
+    {
+        "inline_test_linenumber": "169",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 256,
+        "target_stmt_linenumber": "140",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_140Test",
+        "test_method_name": "testLine169()"
+    },
+    {
+        "inline_test_linenumber": "169",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 262,
+        "target_stmt_linenumber": "140",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_140Test",
+        "test_method_name": "testLine169()"
+    },
+    {
+        "inline_test_linenumber": "24",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ByteBufferUtils.java",
+        "killed_mutant_id": 264,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.mpatric.mp3agic.ByteBufferUtils_19Test",
+        "test_method_name": "testLine24()"
+    },
+    {
+        "inline_test_linenumber": "24",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ByteBufferUtils.java",
+        "killed_mutant_id": 265,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.mpatric.mp3agic.ByteBufferUtils_19Test",
+        "test_method_name": "testLine24()"
+    },
+    {
+        "inline_test_linenumber": "24",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ByteBufferUtils.java",
+        "killed_mutant_id": 266,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.mpatric.mp3agic.ByteBufferUtils_19Test",
+        "test_method_name": "testLine24()"
+    },
+    {
+        "inline_test_linenumber": "24",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ByteBufferUtils.java",
+        "killed_mutant_id": 267,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.mpatric.mp3agic.ByteBufferUtils_19Test",
+        "test_method_name": "testLine24()"
+    },
+    {
+        "inline_test_linenumber": "24",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ByteBufferUtils.java",
+        "killed_mutant_id": 268,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.mpatric.mp3agic.ByteBufferUtils_19Test",
+        "test_method_name": "testLine24()"
+    },
+    {
+        "inline_test_linenumber": "112",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 269,
+        "target_stmt_linenumber": "96",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_96Test",
+        "test_method_name": "testLine112()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 289,
+        "target_stmt_linenumber": "90",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_90Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "47",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 294,
+        "target_stmt_linenumber": "41",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_41Test",
+        "test_method_name": "testLine47()"
+    },
+    {
+        "inline_test_linenumber": "47",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 295,
+        "target_stmt_linenumber": "41",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_41Test",
+        "test_method_name": "testLine47()"
+    },
+    {
+        "inline_test_linenumber": "137",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 301,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_117Test",
+        "test_method_name": "testLine137()"
+    },
+    {
+        "inline_test_linenumber": "137",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 302,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_117Test",
+        "test_method_name": "testLine137()"
+    },
+    {
+        "inline_test_linenumber": "137",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 305,
+        "target_stmt_linenumber": "117",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_117Test",
+        "test_method_name": "testLine137()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 307,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 308,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 309,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 310,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 311,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 312,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 313,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 314,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 315,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "65",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/ID3v2CommentFrameData.java",
+        "killed_mutant_id": 316,
+        "target_stmt_linenumber": "59",
+        "test_class_name": "com.mpatric.mp3agic.ID3v2CommentFrameData_59Test",
+        "test_method_name": "testLine65()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 323,
+        "target_stmt_linenumber": "118",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_118Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 326,
+        "target_stmt_linenumber": "118",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_118Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 327,
+        "target_stmt_linenumber": "118",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_118Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "163",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 382,
+        "target_stmt_linenumber": "137",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_137Test",
+        "test_method_name": "testLine163()"
+    },
+    {
+        "inline_test_linenumber": "163",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 387,
+        "target_stmt_linenumber": "137",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_137Test",
+        "test_method_name": "testLine163()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 390,
+        "target_stmt_linenumber": "106",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_106Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "167",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 399,
+        "target_stmt_linenumber": "139",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_139Test",
+        "test_method_name": "testLine167()"
+    },
+    {
+        "inline_test_linenumber": "167",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 401,
+        "target_stmt_linenumber": "139",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_139Test",
+        "test_method_name": "testLine167()"
+    },
+    {
+        "inline_test_linenumber": "167",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 407,
+        "target_stmt_linenumber": "139",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_139Test",
+        "test_method_name": "testLine167()"
+    },
+    {
+        "inline_test_linenumber": "145",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 409,
+        "target_stmt_linenumber": "123",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_123Test",
+        "test_method_name": "testLine145()"
+    },
+    {
+        "inline_test_linenumber": "145",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 410,
+        "target_stmt_linenumber": "123",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_123Test",
+        "test_method_name": "testLine145()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 413,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 415,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 417,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 420,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 421,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 422,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 423,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 426,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 427,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/MpegFrame.java",
+        "killed_mutant_id": 428,
+        "target_stmt_linenumber": "92",
+        "test_class_name": "com.mpatric.mp3agic.MpegFrame_92Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 445,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 457,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 468,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 473,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 474,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 483,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 495,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 500,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    },
+    {
+        "inline_test_linenumber": "226",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mpatric_mp3agic/src/main/java/com/mpatric/mp3agic/BufferTools.java",
+        "killed_mutant_id": 501,
+        "target_stmt_linenumber": "192",
+        "test_class_name": "com.mpatric.mp3agic.BufferTools_192Test",
+        "test_method_name": "testLine226()"
+    }
+]

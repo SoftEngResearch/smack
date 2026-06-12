@@ -1,0 +1,6 @@
+netceteragroup_trema-core;com.netcetera.trema.core.XMLDatabase;470;475
+netceteragroup_trema-core;com.netcetera.trema.core.XMLDatabase;455;459
+netceteragroup_trema-core;com.netcetera.trema.core.exporting.AndroidExporter;140;145
+netceteragroup_trema-core;com.netcetera.trema.core.importing.CSVFile;183;187
+netceteragroup_trema-core;com.netcetera.trema.core.importing.CSVFile;184;189
+netceteragroup_trema-core;com.netcetera.trema.core.exporting.AndroidExporter;137;141

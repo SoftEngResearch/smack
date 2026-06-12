@@ -1,0 +1,2 @@
+jenkinsci_email-ext-plugin;hudson.plugins.emailext.RecipientListStringAnalyser;81;85
+jenkinsci_email-ext-plugin;hudson.plugins.emailext.EmailRecipientUtils;139;144

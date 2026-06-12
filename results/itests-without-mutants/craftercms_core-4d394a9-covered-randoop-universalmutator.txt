@@ -1,0 +1,4 @@
+craftercms_core;org.craftercms.core.xml.mergers.impl.cues.impl.MergeCueResolverImpl;134;138
+craftercms_core;org.craftercms.core.url.impl.AddDebugParamUrlTransformer;50;54
+craftercms_core;org.craftercms.core.xml.mergers.impl.strategies.ContentBundleMergeStrategy;103;107
+craftercms_core;org.craftercms.core.xml.mergers.impl.strategies.ContentBundleMergeStrategy;133;139

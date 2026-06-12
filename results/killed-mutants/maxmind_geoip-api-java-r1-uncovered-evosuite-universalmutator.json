@@ -1,0 +1,234 @@
+[
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "523",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "518",
+        "test_class_name": "com.maxmind.geoip.LookupService_518Test",
+        "test_method_name": "testLine523()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "791",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "785",
+        "test_class_name": "com.maxmind.geoip.LookupService_785Test",
+        "test_method_name": "testLine791()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "362",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "358",
+        "test_class_name": "com.maxmind.geoip.LookupService_358Test",
+        "test_method_name": "testLine362()"
+    },
+    {
+        "inline_test_linenumber": "803",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "796",
+        "test_class_name": "com.maxmind.geoip.LookupService_796Test",
+        "test_method_name": "testLine803()"
+    },
+    {
+        "inline_test_linenumber": "803",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "796",
+        "test_class_name": "com.maxmind.geoip.LookupService_796Test",
+        "test_method_name": "testLine803()"
+    }
+]

@@ -1,0 +1,6 @@
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test#testLine31()#r1,TNG_property-loader-0,TNG_property-loader-3
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_20Test#testLine24()#r1,TNG_property-loader-4,TNG_property-loader-7
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test#testLine27()#r1,TNG_property-loader-10,TNG_property-loader-12,TNG_property-loader-8,TNG_property-loader-9
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_23Test#testLine29()#r1,TNG_property-loader-13,TNG_property-loader-16,TNG_property-loader-17
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.EnvironmentResolvingFilter_22Test#testLine26()#r1,TNG_property-loader-18,TNG_property-loader-20
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_20Test#testLine28()#r0,TNG_property-loader-6

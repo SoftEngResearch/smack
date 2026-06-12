@@ -1,0 +1,946 @@
+[
+    {
+        "inline_test_linenumber": "425",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "288",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_288Test",
+        "test_method_name": "testLine425()"
+    },
+    {
+        "inline_test_linenumber": "425",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "288",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_288Test",
+        "test_method_name": "testLine425()"
+    },
+    {
+        "inline_test_linenumber": "425",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "288",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_288Test",
+        "test_method_name": "testLine425()"
+    },
+    {
+        "inline_test_linenumber": "329",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine329()"
+    },
+    {
+        "inline_test_linenumber": "317",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine317()"
+    },
+    {
+        "inline_test_linenumber": "306",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine306()"
+    },
+    {
+        "inline_test_linenumber": "316",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine316()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "315",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine315()"
+    },
+    {
+        "inline_test_linenumber": "314",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine314()"
+    },
+    {
+        "inline_test_linenumber": "313",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine313()"
+    },
+    {
+        "inline_test_linenumber": "312",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine312()"
+    },
+    {
+        "inline_test_linenumber": "311",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine311()"
+    },
+    {
+        "inline_test_linenumber": "310",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine310()"
+    },
+    {
+        "inline_test_linenumber": "321",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine321()"
+    },
+    {
+        "inline_test_linenumber": "322",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine322()"
+    },
+    {
+        "inline_test_linenumber": "323",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine323()"
+    },
+    {
+        "inline_test_linenumber": "324",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine324()"
+    },
+    {
+        "inline_test_linenumber": "325",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine325()"
+    },
+    {
+        "inline_test_linenumber": "326",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine326()"
+    },
+    {
+        "inline_test_linenumber": "309",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine309()"
+    },
+    {
+        "inline_test_linenumber": "327",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine327()"
+    },
+    {
+        "inline_test_linenumber": "319",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine319()"
+    },
+    {
+        "inline_test_linenumber": "308",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine308()"
+    },
+    {
+        "inline_test_linenumber": "328",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine328()"
+    },
+    {
+        "inline_test_linenumber": "318",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine318()"
+    },
+    {
+        "inline_test_linenumber": "307",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine307()"
+    },
+    {
+        "inline_test_linenumber": "320",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine320()"
+    },
+    {
+        "inline_test_linenumber": "329",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine329()"
+    },
+    {
+        "inline_test_linenumber": "317",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine317()"
+    },
+    {
+        "inline_test_linenumber": "306",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine306()"
+    },
+    {
+        "inline_test_linenumber": "316",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine316()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "315",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine315()"
+    },
+    {
+        "inline_test_linenumber": "314",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine314()"
+    },
+    {
+        "inline_test_linenumber": "313",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine313()"
+    },
+    {
+        "inline_test_linenumber": "312",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine312()"
+    },
+    {
+        "inline_test_linenumber": "311",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine311()"
+    },
+    {
+        "inline_test_linenumber": "310",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine310()"
+    },
+    {
+        "inline_test_linenumber": "321",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine321()"
+    },
+    {
+        "inline_test_linenumber": "322",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine322()"
+    },
+    {
+        "inline_test_linenumber": "323",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine323()"
+    },
+    {
+        "inline_test_linenumber": "324",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine324()"
+    },
+    {
+        "inline_test_linenumber": "325",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine325()"
+    },
+    {
+        "inline_test_linenumber": "326",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine326()"
+    },
+    {
+        "inline_test_linenumber": "309",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine309()"
+    },
+    {
+        "inline_test_linenumber": "327",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine327()"
+    },
+    {
+        "inline_test_linenumber": "319",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine319()"
+    },
+    {
+        "inline_test_linenumber": "308",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine308()"
+    },
+    {
+        "inline_test_linenumber": "328",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine328()"
+    },
+    {
+        "inline_test_linenumber": "318",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine318()"
+    },
+    {
+        "inline_test_linenumber": "307",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine307()"
+    },
+    {
+        "inline_test_linenumber": "320",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine320()"
+    },
+    {
+        "inline_test_linenumber": "329",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine329()"
+    },
+    {
+        "inline_test_linenumber": "317",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine317()"
+    },
+    {
+        "inline_test_linenumber": "306",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine306()"
+    },
+    {
+        "inline_test_linenumber": "316",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine316()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "315",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine315()"
+    },
+    {
+        "inline_test_linenumber": "314",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine314()"
+    },
+    {
+        "inline_test_linenumber": "313",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine313()"
+    },
+    {
+        "inline_test_linenumber": "312",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine312()"
+    },
+    {
+        "inline_test_linenumber": "311",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine311()"
+    },
+    {
+        "inline_test_linenumber": "310",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine310()"
+    },
+    {
+        "inline_test_linenumber": "321",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine321()"
+    },
+    {
+        "inline_test_linenumber": "322",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine322()"
+    },
+    {
+        "inline_test_linenumber": "323",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine323()"
+    },
+    {
+        "inline_test_linenumber": "324",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine324()"
+    },
+    {
+        "inline_test_linenumber": "325",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine325()"
+    },
+    {
+        "inline_test_linenumber": "326",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine326()"
+    },
+    {
+        "inline_test_linenumber": "309",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine309()"
+    },
+    {
+        "inline_test_linenumber": "327",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine327()"
+    },
+    {
+        "inline_test_linenumber": "319",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine319()"
+    },
+    {
+        "inline_test_linenumber": "308",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine308()"
+    },
+    {
+        "inline_test_linenumber": "328",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine328()"
+    },
+    {
+        "inline_test_linenumber": "318",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine318()"
+    },
+    {
+        "inline_test_linenumber": "307",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine307()"
+    },
+    {
+        "inline_test_linenumber": "320",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine320()"
+    },
+    {
+        "inline_test_linenumber": "329",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine329()"
+    },
+    {
+        "inline_test_linenumber": "317",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine317()"
+    },
+    {
+        "inline_test_linenumber": "314",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine314()"
+    },
+    {
+        "inline_test_linenumber": "313",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine313()"
+    },
+    {
+        "inline_test_linenumber": "312",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine312()"
+    },
+    {
+        "inline_test_linenumber": "311",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine311()"
+    },
+    {
+        "inline_test_linenumber": "310",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine310()"
+    },
+    {
+        "inline_test_linenumber": "322",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine322()"
+    },
+    {
+        "inline_test_linenumber": "323",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine323()"
+    },
+    {
+        "inline_test_linenumber": "325",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine325()"
+    },
+    {
+        "inline_test_linenumber": "326",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine326()"
+    },
+    {
+        "inline_test_linenumber": "309",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine309()"
+    },
+    {
+        "inline_test_linenumber": "327",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine327()"
+    },
+    {
+        "inline_test_linenumber": "328",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine328()"
+    },
+    {
+        "inline_test_linenumber": "320",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine320()"
+    },
+    {
+        "inline_test_linenumber": "329",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine329()"
+    },
+    {
+        "inline_test_linenumber": "317",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine317()"
+    },
+    {
+        "inline_test_linenumber": "306",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine306()"
+    },
+    {
+        "inline_test_linenumber": "316",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine316()"
+    },
+    {
+        "inline_test_linenumber": "305",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine305()"
+    },
+    {
+        "inline_test_linenumber": "315",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine315()"
+    },
+    {
+        "inline_test_linenumber": "314",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine314()"
+    },
+    {
+        "inline_test_linenumber": "313",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine313()"
+    },
+    {
+        "inline_test_linenumber": "312",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine312()"
+    },
+    {
+        "inline_test_linenumber": "311",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine311()"
+    },
+    {
+        "inline_test_linenumber": "310",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine310()"
+    },
+    {
+        "inline_test_linenumber": "321",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine321()"
+    },
+    {
+        "inline_test_linenumber": "322",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine322()"
+    },
+    {
+        "inline_test_linenumber": "323",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine323()"
+    },
+    {
+        "inline_test_linenumber": "324",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine324()"
+    },
+    {
+        "inline_test_linenumber": "325",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine325()"
+    },
+    {
+        "inline_test_linenumber": "326",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine326()"
+    },
+    {
+        "inline_test_linenumber": "309",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine309()"
+    },
+    {
+        "inline_test_linenumber": "327",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine327()"
+    },
+    {
+        "inline_test_linenumber": "319",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine319()"
+    },
+    {
+        "inline_test_linenumber": "308",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine308()"
+    },
+    {
+        "inline_test_linenumber": "328",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine328()"
+    },
+    {
+        "inline_test_linenumber": "318",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine318()"
+    },
+    {
+        "inline_test_linenumber": "307",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine307()"
+    },
+    {
+        "inline_test_linenumber": "320",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine320()"
+    }
+]

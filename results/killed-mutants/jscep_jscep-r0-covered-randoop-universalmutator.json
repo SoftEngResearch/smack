@@ -1,0 +1,138 @@
+[
+    {
+        "inline_test_linenumber": "130",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine130()"
+    },
+    {
+        "inline_test_linenumber": "128",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine128()"
+    },
+    {
+        "inline_test_linenumber": "129",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine129()"
+    },
+    {
+        "inline_test_linenumber": "133",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine133()"
+    },
+    {
+        "inline_test_linenumber": "134",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine134()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "132",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "114",
+        "test_class_name": "org.jscep.transaction.TransactionId_114Test",
+        "test_method_name": "testLine132()"
+    },
+    {
+        "inline_test_linenumber": "117",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine117()"
+    },
+    {
+        "inline_test_linenumber": "119",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine119()"
+    },
+    {
+        "inline_test_linenumber": "118",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine118()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "125",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jscep_jscep/src/main/java/org/jscep/transaction/TransactionId.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "113",
+        "test_class_name": "org.jscep.transaction.TransactionId_113Test",
+        "test_method_name": "testLine125()"
+    }
+]

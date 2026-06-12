@@ -1,0 +1,5 @@
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.DialogChild;66;70
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Dialog;137;141
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Form;92;97
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.MarkdownParser;249;254
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Select;166;173

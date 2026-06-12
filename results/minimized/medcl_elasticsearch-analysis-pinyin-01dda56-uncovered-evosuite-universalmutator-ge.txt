@@ -1,0 +1,2 @@
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenFilter_187Test#testLine195()#r1
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenizer_247Test#testLine257()#r1

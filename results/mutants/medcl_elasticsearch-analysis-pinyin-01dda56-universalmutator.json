@@ -1,0 +1,72 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "id": 0,
+        "linenumber": 187,
+        "mutated_code": "                fl = firstLetters.substring(1, config.LimitFirstLetterLength);",
+        "orginal_code": "                fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "id": 1,
+        "linenumber": 187,
+        "mutated_code": "                fl = firstLetters.substring(-1, config.LimitFirstLetterLength);",
+        "orginal_code": "                fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "id": 2,
+        "linenumber": 187,
+        "mutated_code": "                fl = firstLetters.substring((0+1), config.LimitFirstLetterLength);",
+        "orginal_code": "                fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "id": 3,
+        "linenumber": 187,
+        "mutated_code": "                fl = firstLetters.substring((0-1), config.LimitFirstLetterLength);",
+        "orginal_code": "                fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "id": 4,
+        "linenumber": 187,
+        "mutated_code": "                fl = firstLetters.substring ( config.LimitFirstLetterLength,0);",
+        "orginal_code": "                fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "id": 5,
+        "linenumber": 247,
+        "mutated_code": "                    fl = firstLetters.substring(1, config.LimitFirstLetterLength);",
+        "orginal_code": "                    fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "id": 6,
+        "linenumber": 247,
+        "mutated_code": "                    fl = firstLetters.substring(-1, config.LimitFirstLetterLength);",
+        "orginal_code": "                    fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "id": 7,
+        "linenumber": 247,
+        "mutated_code": "                    fl = firstLetters.substring((0+1), config.LimitFirstLetterLength);",
+        "orginal_code": "                    fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "id": 8,
+        "linenumber": 247,
+        "mutated_code": "                    fl = firstLetters.substring((0-1), config.LimitFirstLetterLength);",
+        "orginal_code": "                    fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "id": 9,
+        "linenumber": 247,
+        "mutated_code": "                    fl = firstLetters.substring ( config.LimitFirstLetterLength,0);",
+        "orginal_code": "                    fl = firstLetters.substring(0, config.LimitFirstLetterLength);"
+    }
+]

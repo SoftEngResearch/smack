@@ -1,0 +1,12 @@
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test#testLine513()#r1
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test#testLine515()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.ExtendedEmailPublisherDescriptor_498Test#testLine525()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_87Test#testLine92()#r1
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_87Test#testLine95()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_87Test#testLine98()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_89Test#testLine116()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_89Test#testLine119()#r0
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.RecipientListStringAnalyser_89Test#testLine95()#r1
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.plugins.content.AbstractEvalContent_103Test#testLine107()#r1
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.plugins.content.FailedTestsContent_118Test#testLine124()#r1
+jenkinsci_email-ext-plugin#hudson.plugins.emailext.plugins.content.FailedTestsContent_137Test#testLine145()#r1

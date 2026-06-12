@@ -1,0 +1,13 @@
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_67Test#testLine83()#r1
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine101()#r0
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine98()#r1
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine99()#r0
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_91Test#testLine109()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.GerritAuthData_135Test#testLine139()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test#testLine392()#r0
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test#testLine392()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.UserAgentHttpRequestInterceptor_34Test#testLine39()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test#testLine91()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test#testLine56()#r1
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test#testLine58()#r0
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test#testLine120()#r1

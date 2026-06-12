@@ -1,0 +1,586 @@
+[
+    {
+        "exception": "expected: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes/schemas/PL_008i2/> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 0,
+        "killed": true,
+        "time": 4.735522985458374
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 1,
+        "killed": true,
+        "time": 4.68003511428833
+    },
+    {
+        "exception": "expected: < Falha no schema XML - inexiste atributo versao na tag raiz da mensagem> but was: <Rejei\u00e7\u00e3o: Falha no schema XML - inexiste atributo versao na tag raiz da mensagem>",
+        "id": 10,
+        "killed": true,
+        "time": 4.638549327850342
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 11,
+        "killed": true,
+        "time": 4.703028440475464
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 12,
+        "killed": true,
+        "time": 4.651623249053955
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 13,
+        "killed": true,
+        "time": 4.623230457305908
+    },
+    {
+        "exception": "String index out of range: -2",
+        "id": 14,
+        "killed": true,
+        "time": 4.65059494972229
+    },
+    {
+        "exception": "String index out of range: -2",
+        "id": 15,
+        "killed": true,
+        "time": 4.768773317337036
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 16,
+        "killed": true,
+        "time": 4.620686054229736
+    },
+    {
+        "exception": "expected: <Pagamento Instantaneo (PIX)> but was: <agamento Instantaneo (PIX)>",
+        "id": 17,
+        "killed": true,
+        "time": 4.607415437698364
+    },
+    {
+        "id": 18,
+        "killed": false,
+        "time": 4.575455188751221
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 19,
+        "killed": true,
+        "time": 4.622695446014404
+    },
+    {
+        "id": 20,
+        "killed": false,
+        "time": 4.651533365249634
+    },
+    {
+        "id": 21,
+        "killed": false,
+        "time": 4.597404718399048
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 22,
+        "killed": true,
+        "time": 4.64563512802124
+    },
+    {
+        "id": 23,
+        "killed": false,
+        "time": 4.60275673866272
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 24,
+        "killed": true,
+        "time": 4.583616495132446
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 25,
+        "killed": true,
+        "time": 4.621684789657593
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 26,
+        "killed": true,
+        "time": 4.567655563354492
+    },
+    {
+        "id": 27,
+        "killed": false,
+        "time": 4.607938528060913
+    },
+    {
+        "exception": "expected: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes/schemas/Evento_EPEC_PL_v1.01/> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 28,
+        "killed": true,
+        "time": 4.7407143115997314
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 29,
+        "killed": true,
+        "time": 4.768747329711914
+    },
+    {
+        "exception": "expected: <2090> but was: <209209>",
+        "id": 68,
+        "killed": true,
+        "time": 4.67676305770874
+    },
+    {
+        "exception": "expected: <va> but was: <iva>",
+        "id": 69,
+        "killed": true,
+        "time": 4.669330358505249
+    },
+    {
+        "exception": "expected: <va> but was: <Lista Negativa>",
+        "id": 70,
+        "killed": true,
+        "time": 4.702513933181763
+    },
+    {
+        "exception": "expected: <va> but was: <a>",
+        "id": 71,
+        "killed": true,
+        "time": 4.6609296798706055
+    },
+    {
+        "exception": "String index out of range: -2",
+        "id": 72,
+        "killed": true,
+        "time": 4.675858497619629
+    },
+    {
+        "exception": "expected: <va> but was: <a>",
+        "id": 73,
+        "killed": true,
+        "time": 4.594558000564575
+    },
+    {
+        "exception": "String index out of range: -14",
+        "id": 74,
+        "killed": true,
+        "time": 4.625197172164917
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 75,
+        "killed": true,
+        "time": 4.6720030307769775
+    },
+    {
+        "exception": "expected: <va> but was: <>",
+        "id": 76,
+        "killed": true,
+        "time": 4.566926717758179
+    },
+    {
+        "exception": "expected: <va> but was: <egativa>",
+        "id": 77,
+        "killed": true,
+        "time": 4.56955623626709
+    },
+    {
+        "id": 78,
+        "killed": false,
+        "time": 4.659840106964111
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <https://nfe>",
+        "id": 84,
+        "killed": true,
+        "time": 4.659048795700073
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 85,
+        "killed": true,
+        "time": 4.546059608459473
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <>",
+        "id": 86,
+        "killed": true,
+        "time": 4.63195013999939
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <https://nfe.s>",
+        "id": 87,
+        "killed": true,
+        "time": 4.643049001693726
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <ttps://nfe.>",
+        "id": 88,
+        "killed": true,
+        "time": 4.5957136154174805
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 89,
+        "killed": true,
+        "time": 4.670210599899292
+    },
+    {
+        "exception": "String index out of range: -12",
+        "id": 90,
+        "killed": true,
+        "time": 4.610034942626953
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <ttps://nfe.>",
+        "id": 91,
+        "killed": true,
+        "time": 4.6287078857421875
+    },
+    {
+        "exception": "expected: <https://nfe.> but was: <h>",
+        "id": 92,
+        "killed": true,
+        "time": 4.561287879943848
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 93,
+        "killed": true,
+        "time": 4.62182092666626
+    },
+    {
+        "id": 94,
+        "killed": false,
+        "time": 4.6133482456207275
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 95,
+        "killed": true,
+        "time": 4.686324834823608
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 133,
+        "killed": true,
+        "time": 4.611266613006592
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 134,
+        "killed": true,
+        "time": 4.638986110687256
+    },
+    {
+        "id": 135,
+        "killed": false,
+        "time": 4.649855852127075
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 136,
+        "killed": true,
+        "time": 4.645350456237793
+    },
+    {
+        "id": 137,
+        "killed": false,
+        "time": 4.626338958740234
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 138,
+        "killed": true,
+        "time": 4.612035751342773
+    },
+    {
+        "id": 139,
+        "killed": false,
+        "time": 4.645711660385132
+    },
+    {
+        "id": 140,
+        "killed": false,
+        "time": 4.629108428955078
+    },
+    {
+        "id": 141,
+        "killed": false,
+        "time": 4.647892951965332
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 142,
+        "killed": true,
+        "time": 4.626026391983032
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 143,
+        "killed": true,
+        "time": 4.637106895446777
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 144,
+        "killed": true,
+        "time": 4.585418224334717
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <https://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 145,
+        "killed": true,
+        "time": 4.664596080780029
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 146,
+        "killed": true,
+        "time": 4.652889251708984
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 147,
+        "killed": true,
+        "time": 4.540282964706421
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 148,
+        "killed": true,
+        "time": 4.694066286087036
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <s://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 149,
+        "killed": true,
+        "time": 4.649909257888794
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <s://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 150,
+        "killed": true,
+        "time": 4.673881769180298
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: <://nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 151,
+        "killed": true,
+        "time": 4.593212604522705
+    },
+    {
+        "exception": "expected: <//nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx> but was: </nfe.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx>",
+        "id": 152,
+        "killed": true,
+        "time": 4.696715593338013
+    },
+    {
+        "exception": "expected: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes/schemas/PL_009i_NT2021_004_v100a/> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 193,
+        "killed": true,
+        "time": 4.724693775177002
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 194,
+        "killed": true,
+        "time": 4.661921501159668
+    },
+    {
+        "exception": "expected: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes/schemas/PL_NFeDistDFe_102/> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 195,
+        "killed": true,
+        "time": 4.6843719482421875
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 196,
+        "killed": true,
+        "time": 4.67681884765625
+    },
+    {
+        "id": 197,
+        "killed": false,
+        "time": 4.578414440155029
+    },
+    {
+        "exception": "expected: <null> but was: <file:/home/itdocker/exli/_downloads/wmixvideo_nfe/inlinetests/>",
+        "id": 198,
+        "killed": true,
+        "time": 4.66538667678833
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <https://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 199,
+        "killed": true,
+        "time": 4.651341438293457
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 200,
+        "killed": true,
+        "time": 4.715765953063965
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 201,
+        "killed": true,
+        "time": 4.645230770111084
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 202,
+        "killed": true,
+        "time": 4.632833957672119
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <s://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 203,
+        "killed": true,
+        "time": 4.652700424194336
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <s://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 204,
+        "killed": true,
+        "time": 4.572553396224976
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: <://nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 205,
+        "killed": true,
+        "time": 4.664448976516724
+    },
+    {
+        "exception": "expected: <//nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl> but was: </nfe.sefa.pr.gov.br/nfe/CadConsultaCadastro4?wsdl>",
+        "id": 206,
+        "killed": true,
+        "time": 4.580056667327881
+    },
+    {
+        "id": 211,
+        "killed": false,
+        "time": 4.6239447593688965
+    },
+    {
+        "id": 212,
+        "killed": false,
+        "time": 4.57030725479126
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 213,
+        "killed": true,
+        "time": 4.667999982833862
+    },
+    {
+        "id": 214,
+        "killed": false,
+        "time": 4.6498863697052
+    },
+    {
+        "id": 215,
+        "killed": false,
+        "time": 4.5851569175720215
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 216,
+        "killed": true,
+        "time": 4.626025438308716
+    },
+    {
+        "id": 217,
+        "killed": false,
+        "time": 4.6300599575042725
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 218,
+        "killed": true,
+        "time": 4.616786003112793
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 219,
+        "killed": true,
+        "time": 4.642019987106323
+    },
+    {
+        "exception": "expected: <true> but was: <false>",
+        "id": 220,
+        "killed": true,
+        "time": 4.6240129470825195
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 266,
+        "killed": true,
+        "time": 4.6455159187316895
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 267,
+        "killed": true,
+        "time": 4.72525691986084
+    },
+    {
+        "id": 268,
+        "killed": false,
+        "time": 4.651236295700073
+    },
+    {
+        "id": 269,
+        "killed": false,
+        "time": 4.709474325180054
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 270,
+        "killed": true,
+        "time": 4.688822031021118
+    },
+    {
+        "id": 271,
+        "killed": false,
+        "time": 4.613070964813232
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 272,
+        "killed": true,
+        "time": 4.6276490688323975
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 273,
+        "killed": true,
+        "time": 4.652248859405518
+    },
+    {
+        "id": 274,
+        "killed": false,
+        "time": 4.690052509307861
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 275,
+        "killed": true,
+        "time": 4.665351152420044
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 276,
+        "killed": true,
+        "time": 4.700661659240723
+    },
+    {
+        "exception": "expected: <false> but was: <true>",
+        "id": 277,
+        "killed": true,
+        "time": 4.688517332077026
+    }
+]

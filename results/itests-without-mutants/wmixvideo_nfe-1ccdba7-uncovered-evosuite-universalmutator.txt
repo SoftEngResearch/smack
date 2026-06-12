@@ -1,0 +1,4 @@
+wmixvideo_nfe;com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub;780;789
+wmixvideo_nfe;com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub;1982;2018
+wmixvideo_nfe;com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub;1584;1611
+wmixvideo_nfe;com.fincatto.documentofiscal.nfe400.webservices.consultacadastro.MTCadConsultaCadastro4Stub;1178;1196

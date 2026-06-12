@@ -1,0 +1,8 @@
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.MarkdownParser;388;392
+finos_messageml-utils;org.symphonyoss.symphony.messageml.MessageMLParser;388;395
+finos_messageml-utils;org.symphonyoss.symphony.messageml.util.EmojiShortcodeToUnicode;36;40
+finos_messageml-utils;org.symphonyoss.symphony.messageml.util.NoOpDataProvider;29;33
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.EntityDelimiterProcessor;73;77
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.nodes.EmojiNode;30;34
+finos_messageml-utils;org.symphonyoss.symphony.messageml.util.NoOpDataProvider;30;35
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Mention;182;186

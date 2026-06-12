@@ -1,0 +1,55 @@
+[
+    {
+        "id": 0,
+        "killed": false,
+        "time": 2.7575247287750244
+    },
+    {
+        "exception": "expected: <> but was: <\\r>",
+        "id": 1,
+        "killed": true,
+        "time": 2.7814579010009766
+    },
+    {
+        "id": 2,
+        "killed": false,
+        "time": 2.7418768405914307
+    },
+    {
+        "id": 3,
+        "killed": false,
+        "time": 2.764857530593872
+    },
+    {
+        "exception": "expected: <> but was: <\\r\\n>",
+        "id": 4,
+        "killed": true,
+        "time": 2.751675844192505
+    },
+    {
+        "id": 5,
+        "killed": false,
+        "time": 2.7169108390808105
+    },
+    {
+        "id": 6,
+        "killed": false,
+        "time": 2.759875774383545
+    },
+    {
+        "exception": "expected: <null> but was: <\\n>",
+        "id": 7,
+        "killed": true,
+        "time": 2.7369134426116943
+    },
+    {
+        "id": 8,
+        "killed": false,
+        "time": 2.7436230182647705
+    },
+    {
+        "id": 9,
+        "killed": false,
+        "time": 2.7645301818847656
+    }
+]

@@ -1,0 +1,242 @@
+[
+    {
+        "inline_test_linenumber": "244",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "209",
+        "test_class_name": "ognl.ASTAdd_209Test",
+        "test_method_name": "testLine244()"
+    },
+    {
+        "inline_test_linenumber": "244",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "209",
+        "test_class_name": "ognl.ASTAdd_209Test",
+        "test_method_name": "testLine244()"
+    },
+    {
+        "inline_test_linenumber": "244",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "209",
+        "test_class_name": "ognl.ASTAdd_209Test",
+        "test_method_name": "testLine244()"
+    },
+    {
+        "inline_test_linenumber": "244",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "209",
+        "test_class_name": "ognl.ASTAdd_209Test",
+        "test_method_name": "testLine244()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 36,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 38,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 40,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 41,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 42,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 43,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2738",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "2621",
+        "test_class_name": "ognl.OgnlRuntime_2621Test",
+        "test_method_name": "testLine2738()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 51,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 52,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 53,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 58,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    },
+    {
+        "inline_test_linenumber": "2732",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "2616",
+        "test_class_name": "ognl.OgnlRuntime_2616Test",
+        "test_method_name": "testLine2732()"
+    }
+]

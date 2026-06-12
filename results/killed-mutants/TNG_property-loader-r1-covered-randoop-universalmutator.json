@@ -1,0 +1,90 @@
+[
+    {
+        "inline_test_linenumber": "31",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "24",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test",
+        "test_method_name": "testLine31()"
+    },
+    {
+        "inline_test_linenumber": "31",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "24",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test",
+        "test_method_name": "testLine31()"
+    },
+    {
+        "inline_test_linenumber": "31",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "24",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test",
+        "test_method_name": "testLine31()"
+    },
+    {
+        "inline_test_linenumber": "31",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "24",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test",
+        "test_method_name": "testLine31()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "27",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "22",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test",
+        "test_method_name": "testLine27()"
+    },
+    {
+        "inline_test_linenumber": "29",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_23Test",
+        "test_method_name": "testLine29()"
+    },
+    {
+        "inline_test_linenumber": "29",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/VariableResolvingFilter.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "23",
+        "test_class_name": "com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_23Test",
+        "test_method_name": "testLine29()"
+    }
+]

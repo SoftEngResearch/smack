@@ -1,0 +1,20 @@
+[
+    {
+        "evosuite_inst_count": 9,
+        "evosuite_method_count": 1,
+        "evosuite_method_covered": true,
+        "evosuite_stmt_covered": true,
+        "filename": "/Asana_java-asana/src/main/java/com/asana/resources/PortfolioMemberships.java",
+        "line_number": "33",
+        "project": "Asana_java-asana",
+        "randoop_inst_count": 9,
+        "randoop_method_count": 1,
+        "randoop_method_covered": true,
+        "randoop_stmt_covered": true,
+        "type": "string",
+        "unit_inst_count": 0,
+        "unit_method_count": 0,
+        "unit_method_covered": false,
+        "unit_stmt_covered": false
+    }
+]

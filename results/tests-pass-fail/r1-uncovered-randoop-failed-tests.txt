@@ -1,0 +1,12 @@
+Asana_java-asana;com.asana.resources.Attachments;31;40
+TNG_property-loader;com.tngtech.propertyloader.impl.openers.URLFileOpener;34;38
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.GroupedElement;61;65
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.SplittableElement;53;57
+jenkinsci_email-ext-plugin;hudson.plugins.emailext.EmailRecipientUtils;46;50
+jenkinsci_email-ext-plugin;hudson.plugins.emailext.groovy.sandbox.EmailExtScriptTokenMacroWhitelist;67;71
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.OrganizationParser;63;67
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.OrganizationParser;79;84
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.ParserUtils;142;162
+mp911de_logstash-gelf;biz.paluch.logging.gelf.GelfMessageAssembler;248;253
+red6_pdfcompare;de.redsix.pdfcompare.Exclusions;174;178
+restfb_restfb;com.restfb.DefaultFacebookClient;275;280

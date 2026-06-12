@@ -1,0 +1,450 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 0,
+        "linenumber": 518,
+        "mutated_code": "        if (file != null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 1,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) != 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 2,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) <= 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 3,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) >= 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 4,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) > 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 5,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) < 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 6,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 1) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 7,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == -1) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 8,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == (0+1)) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 9,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == (0-1)) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 10,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null || (dboptions & GEOIP_MEMORY_CACHE) == 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 11,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (dboptions | GEOIP_MEMORY_CACHE) == 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 12,
+        "linenumber": 518,
+        "mutated_code": "        if (true && (dboptions & GEOIP_MEMORY_CACHE) == 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 13,
+        "linenumber": 518,
+        "mutated_code": "        if (!(file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0)) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 14,
+        "linenumber": 518,
+        "mutated_code": "        if (0==1) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 15,
+        "linenumber": 518,
+        "mutated_code": "        if (1==1) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 16,
+        "linenumber": 518,
+        "mutated_code": "        if (file == null && (1==1)) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 17,
+        "linenumber": 518,
+        "mutated_code": "        if ((1==1) && (dboptions & GEOIP_MEMORY_CACHE) == 0) {",
+        "orginal_code": "        if (file == null && (dboptions & GEOIP_MEMORY_CACHE) == 0) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 18,
+        "linenumber": 785,
+        "mutated_code": "            num -= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 19,
+        "linenumber": 785,
+        "mutated_code": "            num *= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 20,
+        "linenumber": 785,
+        "mutated_code": "            num /= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 21,
+        "linenumber": 785,
+        "mutated_code": "            num %= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 22,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j + 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 23,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j - 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 24,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j / 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 25,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j % 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 26,
+        "linenumber": 785,
+        "mutated_code": "            num =+ unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 27,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j * 0);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 28,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j * 1);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 29,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j * -1);",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 30,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j * (8+1));",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 31,
+        "linenumber": 785,
+        "mutated_code": "            num += unsignedByteToInt(buffer.get()) << (j * (8-1));",
+        "orginal_code": "            num += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 32,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] -= (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 33,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] *= (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 34,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] /= (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 35,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] %= (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 36,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j + 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 37,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j - 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 38,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j / 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 39,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j % 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 40,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] =+ (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 41,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 0));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 42,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[1] += (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 43,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 1));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 44,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[-1] += (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 45,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * -1));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 46,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[(0+1)] += (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 47,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * (8+1)));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 48,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[(0-1)] += (unsignedByteToInt(buf[j]) << (j * 8));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 49,
+        "linenumber": 358,
+        "mutated_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * (8-1)));",
+        "orginal_code": "                        databaseSegments[0] += (unsignedByteToInt(buf[j]) << (j * 8));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 50,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo -= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 51,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo *= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 52,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo /= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 53,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo %= unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 54,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j + 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 55,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j - 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 56,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j / 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 57,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j % 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 58,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo =+ unsignedByteToInt(buffer.get()) << (j * 8);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 59,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 0);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 60,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 1);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 61,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * -1);",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 62,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * (8+1));",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/maxmind_geoip-api-java/src/main/java/com/maxmind/geoip/LookupService.java",
+        "id": 63,
+        "linenumber": 796,
+        "mutated_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * (8-1));",
+        "orginal_code": "            metroareaCombo += unsignedByteToInt(buffer.get()) << (j * 8);"
+    }
+]

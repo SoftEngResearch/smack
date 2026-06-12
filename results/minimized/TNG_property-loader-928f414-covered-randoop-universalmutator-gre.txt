@@ -1,0 +1,5 @@
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_20Test#testLine29()#r0
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_22Test#testLine27()#r1
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_23Test#testLine137()#r0
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_23Test#testLine29()#r1
+TNG_property-loader#com.tngtech.propertyloader.impl.filters.VariableResolvingFilter_24Test#testLine31()#r1

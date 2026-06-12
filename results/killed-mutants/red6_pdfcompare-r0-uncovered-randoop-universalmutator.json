@@ -1,0 +1,210 @@
+[
+    {
+        "inline_test_linenumber": "130",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/AbstractCompareResultWithSwap.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "de.redsix.pdfcompare.AbstractCompareResultWithSwap_126Test",
+        "test_method_name": "testLine130()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/AbstractCompareResultWithSwap.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "126",
+        "test_class_name": "de.redsix.pdfcompare.AbstractCompareResultWithSwap_126Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    },
+    {
+        "inline_test_linenumber": "497",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine497()"
+    },
+    {
+        "inline_test_linenumber": "496",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/red6_pdfcompare/src/main/java/de/redsix/pdfcompare/PdfComparator.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "492",
+        "test_class_name": "de.redsix.pdfcompare.PdfComparator_492Test",
+        "test_method_name": "testLine496()"
+    }
+]

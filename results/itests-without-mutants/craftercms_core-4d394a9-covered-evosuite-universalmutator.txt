@@ -1,0 +1,9 @@
+craftercms_core;org.craftercms.core.url.impl.ExtractRequestAttributesUrlTransformer;55;60
+craftercms_core;org.craftercms.core.xml.mergers.impl.resolvers.UrlPatternMergeStrategyResolver;52;56
+craftercms_core;org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy;81;87
+craftercms_core;org.craftercms.core.xml.mergers.impl.strategies.ContentBundleMergeStrategy;103;107
+craftercms_core;org.craftercms.core.url.impl.AddDebugParamUrlTransformer;50;54
+craftercms_core;org.craftercms.core.xml.mergers.impl.strategies.ContentBundleMergeStrategy;133;139
+craftercms_core;org.craftercms.core.util.template.impl.freemarker.FreeMarkerStringTemplateCompiler;57;61
+craftercms_core;org.craftercms.core.xml.mergers.impl.cues.impl.MergeCueResolverImpl;134;138
+craftercms_core;org.craftercms.core.processors.impl.resolvers.UrlPatternProcessorResolver;53;57

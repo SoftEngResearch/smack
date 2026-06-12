@@ -1,0 +1,962 @@
+[
+    {
+        "grep-cmd": "grep -rn SdkServiceClient_191 /home/itdocker/mlinline-internal/generated-tests/AquaticInformatics_aquarius-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String parameterName = m.group(1);",
+        "tool": [],
+        "url": "https://github.com/AquaticInformatics/aquarius-sdk-java/tree/8f4edb9/src/main/java/com/aquaticinformatics/aquarius/sdk/helpers/SdkServiceClient.java#L191"
+    },
+    {
+        "grep-cmd": "grep -rn InstantDeserializer_45 /home/itdocker/mlinline-internal/generated-tests/AquaticInformatics_aquarius-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "text = text.substring(0, text.indexOf('['));",
+        "tool": [],
+        "url": "https://github.com/AquaticInformatics/aquarius-sdk-java/tree/8f4edb9/src/main/java/com/aquaticinformatics/aquarius/sdk/samples/serializers/InstantDeserializer.java#L45"
+    },
+    {
+        "grep-cmd": "grep -rn VersionJsonAnnotationIntrospector_39 /home/itdocker/mlinline-internal/generated-tests/CycloneDX_cyclonedx-core-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (Arrays.stream(filter.versions()).noneMatch(v -> v.equals(version)))",
+        "tool": [],
+        "url": "https://github.com/CycloneDX/cyclonedx-core-java/tree/d933705/src/main/java/org/cyclonedx/util/VersionJsonAnnotationIntrospector.java#L39"
+    },
+    {
+        "grep-cmd": "grep -rn VersionXmlAnnotationIntrospector_40 /home/itdocker/mlinline-internal/generated-tests/CycloneDX_cyclonedx-core-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (Arrays.stream(filter.versions()).noneMatch(v -> v.equals(version)))",
+        "tool": [],
+        "url": "https://github.com/CycloneDX/cyclonedx-core-java/tree/d933705/src/main/java/org/cyclonedx/util/VersionXmlAnnotationIntrospector.java#L40"
+    },
+    {
+        "grep-cmd": "grep -rn PropertyLoader_294 /home/itdocker/mlinline-internal/generated-tests/TNG_property-loader/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "includes = properties.getProperty(INCLUDE_KEY).split(\",\");",
+        "tool": [],
+        "url": "https://github.com/TNG/property-loader/tree/928f414/src/main/java/com/tngtech/propertyloader/PropertyLoader.java#L294"
+    },
+    {
+        "grep-cmd": "grep -rn EnvironmentResolvingFilter_22 /home/itdocker/mlinline-internal/generated-tests/TNG_property-loader/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/TNG/property-loader/tree/928f414/src/main/java/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter.java#L22"
+    },
+    {
+        "grep-cmd": "grep -rn TaggingByPathProcessor_44 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (path.matches(entry.getKey()))",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/processors/impl/TaggingByPathProcessor.java#L44"
+    },
+    {
+        "grep-cmd": "grep -rn UrlPatternProcessorResolver_53 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (item.getUrl().matches(mapping.getKey()))",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/processors/impl/resolvers/UrlPatternProcessorResolver.java#L53"
+    },
+    {
+        "grep-cmd": "grep -rn UrlPatternMergeStrategyResolver_52 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (descriptorUrl.matches(entry.getKey()))",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/xml/mergers/impl/resolvers/UrlPatternMergeStrategyResolver.java#L52"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_51 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/util/UrlUtils.java#L51"
+    },
+    {
+        "grep-cmd": "grep -rn RegexBasedContentBundleUrlParser_61 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/util/url/impl/RegexBasedContentBundleUrlParser.java#L61"
+    },
+    {
+        "grep-cmd": "grep -rn ExtractRequestAttributesUrlTransformer_48 /home/itdocker/mlinline-internal/generated-tests/craftercms_core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (uriTemplate.matches(url))",
+        "tool": [],
+        "url": "https://github.com/craftercms/core/tree/4d394a9/src/main/java/org/craftercms/core/url/impl/ExtractRequestAttributesUrlTransformer.java#L48"
+    },
+    {
+        "grep-cmd": "grep -rn Proc_205 /home/itdocker/mlinline-internal/generated-tests/fleipold_jproc/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (m.find())",
+        "tool": [],
+        "url": "https://github.com/fleipold/jproc/tree/b872abf/src/main/java/org/buildobjects/process/Proc.java#L205"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeEndorsementPolicy_90 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (match.matches() && match.groupCount() == 1)",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeEndorsementPolicy.java#L90"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeEndorsementPolicy_92 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String matchStingNo = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeEndorsementPolicy.java#L92"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeCollectionConfiguration_289 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (match.matches() && match.groupCount() == 1)",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeCollectionConfiguration.java#L289"
+    },
+    {
+        "grep-cmd": "grep -rn ChaincodeCollectionConfiguration_291 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String matchStingNo = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/ChaincodeCollectionConfiguration.java#L291"
+    },
+    {
+        "grep-cmd": "grep -rn Endpoint_345 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (match.matches() && match.groupCount() == 1)",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/Endpoint.java#L345"
+    },
+    {
+        "grep-cmd": "grep -rn Endpoint_346 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "methodName = match.group(1).trim();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/Endpoint.java#L346"
+    },
+    {
+        "grep-cmd": "grep -rn IdemixRoles_47 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "mask = mask | getIdemixRoleFromMSPRole(role);",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/identity/IdemixRoles.java#L47"
+    },
+    {
+        "grep-cmd": "grep -rn Utils_310 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (m.matches())",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/helper/Utils.java#L310"
+    },
+    {
+        "grep-cmd": "grep -rn EmailRecipientUtils_111 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String message = String.format(\"Resolved %s to %s\", user.getId(), addr);",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/EmailRecipientUtils.java#L111"
+    },
+    {
+        "grep-cmd": "grep -rn FailedTestsContent_137 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String name = String.format(\"%s.%s\", (failedTest instanceof CaseResult) ? ((CaseResult) failedTest).getClassName() : failedTest.getFullName(), failedTest.getDisplayName());",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/plugins/content/FailedTestsContent.java#L137"
+    },
+    {
+        "grep-cmd": "grep -rn Client_180 /home/itdocker/mlinline-internal/generated-tests/jscep_jscep/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!url.getProtocol().matches(\"^https?$\"))",
+        "tool": [],
+        "url": "https://github.com/jscep/jscep/tree/b20e944/src/main/java/org/jscep/client/Client.java#L180"
+    },
+    {
+        "grep-cmd": "grep -rn OrganizationParser_144 /home/itdocker/mlinline-internal/generated-tests/lamarios_sherdog-parser/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String[] split = td.html().split(\">\");",
+        "tool": [],
+        "url": "https://github.com/lamarios/sherdog-parser/tree/aa6806a/src/main/java/com/ftpix/sherdogparser/parsers/OrganizationParser.java#L144"
+    },
+    {
+        "grep-cmd": "grep -rn PinyinAlphabetTokenizer_59 /home/itdocker/mlinline-internal/generated-tests/medcl_elasticsearch-analysis-pinyin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (lastWord & sb.length() > 0)",
+        "tool": [],
+        "url": "https://github.com/medcl/elasticsearch-analysis-pinyin/tree/01dda56/src/main/java/org/elasticsearch/index/analysis/PinyinAlphabetTokenizer.java#L59"
+    },
+    {
+        "grep-cmd": "grep -rn AbstractRegexPropertyMojo_64 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.find())",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/AbstractRegexPropertyMojo.java#L64"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_60 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L60"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_62 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String buildNumber = matcher.group(4);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L62"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_63 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String qualifier = matcher.group(5);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L63"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_70 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.group(7) != null)",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L70"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_72 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "qualifier = matcher.group(7);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L72"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_75 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.group(9) != null)",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L75"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_77 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "qualifier = matcher.group(9);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L77"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_100 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L100"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_102 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String majorString = matcher.group(2);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L102"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_103 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String minorString = matcher.group(4);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L103"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_104 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String patchString = matcher.group(6);",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L104"
+    },
+    {
+        "grep-cmd": "grep -rn VersionInformation_125 /home/itdocker/mlinline-internal/generated-tests/mojohaus_build-helper-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcherDigits.matches())",
+        "tool": [],
+        "url": "https://github.com/mojohaus/build-helper-maven-plugin/tree/f1fac8c/src/main/java/org/codehaus/mojo/buildhelper/versioning/VersionInformation.java#L125"
+    },
+    {
+        "grep-cmd": "grep -rn PropertyResolver_76 /home/itdocker/mlinline-internal/generated-tests/mojohaus_properties-maven-plugin/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "value = environment.getProperty(key.substring(4));",
+        "tool": [],
+        "url": "https://github.com/mojohaus/properties-maven-plugin/tree/6cf7c2b/src/main/java/org/codehaus/mojo/properties/PropertyResolver.java#L76"
+    },
+    {
+        "grep-cmd": "grep -rn BeanPropertyExtraction_97 /home/itdocker/mlinline-internal/generated-tests/mp911de_logstash-gelf/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/mp911de/logstash-gelf/tree/66debd8/src/main/java/biz/paluch/logging/gelf/standalone/BeanPropertyExtraction.java#L97"
+    },
+    {
+        "grep-cmd": "grep -rn GelfMessage_466 /home/itdocker/mlinline-internal/generated-tests/mp911de_logstash-gelf/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (entry.getKey().matcher(fieldName).matches())",
+        "tool": [],
+        "url": "https://github.com/mp911de/logstash-gelf/tree/66debd8/src/main/java/biz/paluch/logging/gelf/intern/GelfMessage.java#L466"
+    },
+    {
+        "grep-cmd": "grep -rn QueryStringParser_47 /home/itdocker/mlinline-internal/generated-tests/mp911de_logstash-gelf/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "queryString = uri.getSchemeSpecificPart().substring(uri.getSchemeSpecificPart().indexOf('?') + 1);",
+        "tool": [],
+        "url": "https://github.com/mp911de/logstash-gelf/tree/66debd8/src/main/java/biz/paluch/logging/gelf/intern/sender/QueryStringParser.java#L47"
+    },
+    {
+        "grep-cmd": "grep -rn QueryStringParser_122 /home/itdocker/mlinline-internal/generated-tests/mp911de_logstash-gelf/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "host = host.substring(0, host.indexOf('?'));",
+        "tool": [],
+        "url": "https://github.com/mp911de/logstash-gelf/tree/66debd8/src/main/java/biz/paluch/logging/gelf/intern/sender/QueryStringParser.java#L122"
+    },
+    {
+        "grep-cmd": "grep -rn Base64Coder_81 /home/itdocker/mlinline-internal/generated-tests/mp911de_logstash-gelf/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "int i0 = in[ip++] & 0xff;",
+        "tool": [],
+        "url": "https://github.com/mp911de/logstash-gelf/tree/66debd8/src/main/java/biz/paluch/logging/gelf/intern/sender/Base64Coder.java#L81"
+    },
+    {
+        "grep-cmd": "grep -rn AndroidExporter_137 /home/itdocker/mlinline-internal/generated-tests/netceteragroup_trema-core/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String placeholderIOS = matcher.group();",
+        "tool": [],
+        "url": "https://github.com/netceteragroup/trema-core/tree/fa9f76d/src/main/java/com/netcetera/trema/core/exporting/AndroidExporter.java#L137"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_149 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L149"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_151 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (\"mm\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L151"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_153 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (\"cm\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L153"
+    },
+    {
+        "grep-cmd": "grep -rn Exclusions_155 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (\"pt\".equals(matcher.group(2)))",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/Exclusions.java#L155"
+    },
+    {
+        "grep-cmd": "grep -rn DefaultJsonMapper_386 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "Set<String> facebookFieldNamesWithMultipleMappings = facebookFieldsNamesWithOccurrenceCount.entrySet().stream().filter(entry -> entry.getValue() > 1).map(Entry::getKey).collect(Collectors.toSet());",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/DefaultJsonMapper.java#L386"
+    },
+    {
+        "grep-cmd": "grep -rn DefaultFacebookExceptionGenerator_138 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/exception/generator/DefaultFacebookExceptionGenerator.java#L138"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_142 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "parameters = Pattern.compile(\"&\").splitAsStream(query).map(s -> Arrays.copyOf(s.split(\"=\"), 2)).collect(Collectors.groupingBy(s -> urlDecode(s[0]), Collectors.mapping(s -> urlDecode(s[1]), toList())));",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L142"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_164 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "String[] urlParts = url.split(\"\\\\?\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L164"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_191 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "String[] urlParts = url.split(\"\\\\?\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L191"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_197 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "String result = url.replace(key + \"=\" + queryValue, \"\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L197"
+    },
+    {
+        "grep-cmd": "grep -rn UrlUtils_200 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "result = result.replace(\"?&\", \"?\").replace(\"&&\", \"&\");",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/util/UrlUtils.java#L200"
+    },
+    {
+        "grep-cmd": "grep -rn MessageMLParser_388 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String newAttribute = Arrays.stream(element.getAttribute(input).split(\"\\\\s+\")).filter(it -> !it.equalsIgnoreCase(attribute)).collect(Collectors.joining(\" \"));",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/MessageMLParser.java#L388"
+    },
+    {
+        "grep-cmd": "grep -rn EntityDelimiterProcessor_73 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String[] text = node.getLiteral().split(String.valueOf(FIELD_DELIMITER));",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/markdown/EntityDelimiterProcessor.java#L73"
+    },
+    {
+        "grep-cmd": "grep -rn MarkdownRenderer_385 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.matches())",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/markdown/MarkdownRenderer.java#L385"
+    },
+    {
+        "grep-cmd": "grep -rn EmojiShortcodeToUnicode_36 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String[] unicodeAStringArray = properties.getProperty(key).split(\",\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/util/EmojiShortcodeToUnicode.java#L36"
+    },
+    {
+        "grep-cmd": "grep -rn Element_697 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String permittedParentsClassAsString = permittedParents.stream().map(permittedParentClass -> permittedParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L697"
+    },
+    {
+        "grep-cmd": "grep -rn Element_714 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String permittedParentsClassAsString = permittedParents.stream().map(permittedParentClass -> permittedParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L714"
+    },
+    {
+        "grep-cmd": "grep -rn Element_731 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String forbiddenParentsClassAsString = forbiddenParents.stream().map(forbiddenParentClass -> forbiddenParentClass.getSimpleName().toLowerCase()).reduce((item, anotherItem) -> String.format(\"%s, %s\", item, anotherItem)).orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L731"
+    },
+    {
+        "grep-cmd": "grep -rn Styles_148 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "int separator = input.indexOf(\":\");",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Styles.java#L148"
+    },
+    {
+        "grep-cmd": "grep -rn BiContext_101 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "if (!StringUtils.isEmpty(String.valueOf(value)) && optionalBiItem.get().getAttributes().get(key) != null)",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/bi/BiContext.java#L101"
+    },
+    {
+        "grep-cmd": "grep -rn GerritRestClient_388 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (matcher.find())",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java#L388"
+    },
+    {
+        "grep-cmd": "grep -rn UserAgentHttpRequestInterceptor_34 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String userAgent = String.format(\"gerrit-rest-java-client/%s using %s\", Version.get(), existingUserAgent.getValue());",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/urswolfer/gerrit/client/rest/http/UserAgentHttpRequestInterceptor.java#L34"
+    },
+    {
+        "grep-cmd": "grep -rn ListChangesOptionByVersion_52 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!versionMatcher.matches())",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java#L52"
+    },
+    {
+        "grep-cmd": "grep -rn ListChangesOptionByVersion_57 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "ListChangesOption maxOption = MAX_CHANGE_OPTION_BY_VERSION.get(versionMatcher.group(1) + \".\" + versionMatcher.group(2));",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java#L57"
+    },
+    {
+        "grep-cmd": "grep -rn StandardKeyEncoder_91 /home/itdocker/mlinline-internal/generated-tests/uwolfer_gerrit-rest-java-client/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final int v = (hexb[e.charAt(i + 1)] << 4) | hexb[e.charAt(i + 2)];",
+        "tool": [],
+        "url": "https://github.com/uwolfer/gerrit-rest-java-client/tree/a0bf7cc/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java#L91"
+    },
+    {
+        "grep-cmd": "grep -rn DFBigDecimalValidador_83 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (valor.toPlainString().length() > tamanho || StringUtils.split(valor.toPlainString(), \".\")[0].length() > (tamanho - (posicaoPontoFlutuante + 1)) || valor.scale() > posicaoPontoFlutuante)",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFBigDecimalValidador.java#L83"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_41 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L41"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_50 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L50"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_59 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L59"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_70 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L70"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_80 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L80"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_181 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L181"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_190 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L190"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_199 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L199"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_208 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L208"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_218 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L218"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_227 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L227"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_237 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L237"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_246 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L246"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_255 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L255"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_655 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L655"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_664 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L664"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_728 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L728"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_738 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L738"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_747 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L747"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_775 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L775"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_782 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L782"
+    },
+    {
+        "grep-cmd": "grep -rn DFStringValidador_829 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "Method modalidadeMethod = Arrays.stream(typeMethods).filter(method1 -> method1.getReturnType().equals(NFNotaInfoItemModalidadeBCICMSST.class)).findAny().get();",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/validadores/DFStringValidador.java#L829"
+    },
+    {
+        "grep-cmd": "grep -rn NFGeraQRCode_70 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final String dtf = DateTimeFormatter.ofPattern(\"yyyy-MM-dd'T'HH:mm:ssXXX\").format(dt);",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe400/utils/NFGeraQRCode.java#L70"
+    },
+    {
+        "grep-cmd": "grep -rn NFGeraQRCodeContingenciaOffline20_23 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final String diaEmissao = DateTimeFormatter.ofPattern(\"dd\").format(dt);",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe400/utils/qrcode20/NFGeraQRCodeContingenciaOffline20.java#L23"
+    },
+    {
+        "grep-cmd": "grep -rn DFAssinaturaDigital_83 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final String cn = new LdapName(dn).getRdns().stream().filter(rdn -> StringUtils.equalsIgnoreCase(rdn.getType(), \"CN\")).map(val -> String.valueOf(val.getValue())).findFirst().orElse(\"\");",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/utils/DFAssinaturaDigital.java#L83"
+    },
+    {
+        "grep-cmd": "grep -rn DFUtils_83 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final int digitoCPF = Integer.parseInt(cpf.substring(i - 1, i));",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/utils/DFUtils.java#L83"
+    },
+    {
+        "grep-cmd": "grep -rn NFNotaInfoCana_50 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (!matcher.find())",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe310/classes/nota/NFNotaInfoCana.java#L50"
+    },
+    {
+        "grep-cmd": "grep -rn NFVerificaChave_35 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "valorTemp = Integer.parseInt(String.valueOf(valores[i - 1]));",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe310/utils/NFVerificaChave.java#L35"
+    },
+    {
+        "grep-cmd": "grep -rn NFGeraChave_38 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "valorTemp = Integer.parseInt(String.valueOf(valores[i - 1]));",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe310/utils/NFGeraChave.java#L38"
+    },
+    {
+        "grep-cmd": "grep -rn NFGeraQRCode_39 /home/itdocker/mlinline-internal/generated-tests/wmixvideo_nfe/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "final String dtf = DateTimeFormatter.ofPattern(\"yyyy-MM-dd'T'HH:mm:ssXXX\").format(dt);",
+        "tool": [],
+        "url": "https://github.com/wmixvideo/nfe/tree/1ccdba7/src/main/java/com/fincatto/documentofiscal/nfe310/utils/NFGeraQRCode.java#L39"
+    },
+    {
+        "grep-cmd": "grep -rn IntHashMap_163 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "int index = (e.hash & 0x7FFFFFFF) % newCapacity;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/IntHashMap.java#L163"
+    },
+    {
+        "grep-cmd": "grep -rn IntHashMap_177 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "int index = (key & 0x7FFFFFFF) % table.length;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/IntHashMap.java#L177"
+    },
+    {
+        "grep-cmd": "grep -rn IntHashMap_201 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "int index = (key & 0x7FFFFFFF) % table.length;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/IntHashMap.java#L201"
+    },
+    {
+        "grep-cmd": "grep -rn IntHashMap_234 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "int index = (key & 0x7FFFFFFF) % table.length;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/IntHashMap.java#L234"
+    },
+    {
+        "grep-cmd": "grep -rn OgnlRuntime_3031 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String propertyName = Introspector.decapitalize(methodName.substring(3));",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/OgnlRuntime.java#L3031"
+    },
+    {
+        "grep-cmd": "grep -rn OgnlRuntime_3591 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (name.indexOf('\"') >= 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/OgnlRuntime.java#L3591"
+    },
+    {
+        "grep-cmd": "grep -rn OgnlRuntime_3683 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "if (name.indexOf('\"') >= 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/OgnlRuntime.java#L3683"
+    },
+    {
+        "grep-cmd": "grep -rn ListPropertyAccessor_94 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (name instanceof String && ((String) name).indexOf(\"$\") < 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ListPropertyAccessor.java#L94"
+    },
+    {
+        "grep-cmd": "grep -rn ListPropertyAccessor_135 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "String key = (indexStr.indexOf('\"') >= 0 ? indexStr.replaceAll(\"\\\"\", \"\") : indexStr);",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ListPropertyAccessor.java#L135"
+    },
+    {
+        "grep-cmd": "grep -rn ObjectPropertyAccessor_192 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "String key = (indexStr.indexOf('\"') >= 0) ? indexStr.replaceAll(\"\\\"\", \"\") : indexStr;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ObjectPropertyAccessor.java#L192"
+    },
+    {
+        "grep-cmd": "grep -rn ObjectPropertyAccessor_220 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String methodName = (indexStr.indexOf('\"') >= 0 ? indexStr.replaceAll(\"\\\"\", \"\") : indexStr);",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ObjectPropertyAccessor.java#L220"
+    },
+    {
+        "grep-cmd": "grep -rn ObjectPropertyAccessor_228 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "m = OgnlRuntime.getReadMethod(target.getClass(), (currentObjectStr.indexOf('\"') >= 0 ? currentObjectStr.replaceAll(\"\\\"\", \"\") : currentObjectStr));",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ObjectPropertyAccessor.java#L228"
+    },
+    {
+        "grep-cmd": "grep -rn ObjectPropertyAccessor_274 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "String methodName = (indexStr.indexOf('\"') >= 0 ? indexStr.replaceAll(\"\\\"\", \"\") : indexStr);",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ObjectPropertyAccessor.java#L274"
+    },
+    {
+        "grep-cmd": "grep -rn ASTAdd_246 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "if (expr.indexOf('\"') >= 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ASTAdd.java#L246"
+    },
+    {
+        "grep-cmd": "grep -rn ASTAdd_226 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "if (expr.indexOf('\\'') >= 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/ASTAdd.java#L226"
+    },
+    {
+        "grep-cmd": "grep -rn ClassCacheImpl_69 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "int i = key.hashCode() & TABLE_SIZE_MASK;",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/internal/ClassCacheImpl.java#L69"
+    },
+    {
+        "grep-cmd": "grep -rn ExpressionCompiler_212 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "randoop tests are generated.",
+        "label": "",
+        "line": "if (intf[i].getName().indexOf(\"util.List\") > 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/enhance/ExpressionCompiler.java#L212"
+    },
+    {
+        "grep-cmd": "grep -rn ExpressionCompiler_549 /home/itdocker/mlinline-internal/generated-tests/jkuhnert_ognl/covered-stmts-randoop-tests",
+        "grep-res": "No randoop tests are generated.",
+        "label": "",
+        "line": "if (body.indexOf(\"..\") >= 0)",
+        "tool": [],
+        "url": "https://github.com/jkuhnert/ognl/tree/5c30e1e/src/main/java/ognl/enhance/ExpressionCompiler.java#L549"
+    }
+]

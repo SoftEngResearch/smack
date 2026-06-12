@@ -1,0 +1,2 @@
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.AbstractRegexPropertyMojo_64Test#testLine70(),mojohaus_build-helper-maven-plugin-64
+mojohaus_build-helper-maven-plugin#org.codehaus.mojo.buildhelper.AbstractRegexPropertyMojo_64Test#testLine73(),mojohaus_build-helper-maven-plugin-64

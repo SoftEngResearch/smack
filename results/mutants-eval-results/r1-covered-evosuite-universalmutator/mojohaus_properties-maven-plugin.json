@@ -1,0 +1,216 @@
+[
+    {
+        "exception": "expected: <-1> but was: <0>",
+        "id": 0,
+        "killed": true,
+        "time": 3.1075706481933594
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 1,
+        "killed": true,
+        "time": 3.2097160816192627
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <org.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 2,
+        "killed": true,
+        "time": 3.1321616172790527
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 3,
+        "killed": true,
+        "time": 3.1258180141448975
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <org.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 4,
+        "killed": true,
+        "time": 3.200260639190674
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <org.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 5,
+        "killed": true,
+        "time": 3.2092232704162598
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <g.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 6,
+        "killed": true,
+        "time": 3.1589369773864746
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <org.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 7,
+        "killed": true,
+        "time": 3.1504366397857666
+    },
+    {
+        "exception": "expected: <rg.codehaus.mojo.properties.ExpansionBuffer_88> but was: <org.codehaus.mojo.properties.ExpansionBuffer_88>",
+        "id": 8,
+        "killed": true,
+        "time": 3.1715359687805176
+    },
+    {
+        "exception": "expected: <-1> but was: <0>",
+        "id": 9,
+        "killed": true,
+        "time": 3.098823308944702
+    },
+    {
+        "id": 10,
+        "killed": false,
+        "time": 3.1614601612091064
+    },
+    {
+        "id": 11,
+        "killed": false,
+        "time": 3.1265859603881836
+    },
+    {
+        "id": 12,
+        "killed": false,
+        "time": 3.0892691612243652
+    },
+    {
+        "id": 13,
+        "killed": false,
+        "time": 3.1635332107543945
+    },
+    {
+        "id": 14,
+        "killed": false,
+        "time": 3.134613275527954
+    },
+    {
+        "id": 15,
+        "killed": false,
+        "time": 3.0798838138580322
+    },
+    {
+        "id": 16,
+        "killed": false,
+        "time": 3.1343071460723877
+    },
+    {
+        "id": 17,
+        "killed": false,
+        "time": 3.1677138805389404
+    },
+    {
+        "id": 18,
+        "killed": false,
+        "time": 3.0935935974121094
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 19,
+        "killed": true,
+        "time": 3.1860084533691406
+    },
+    {
+        "id": 20,
+        "killed": false,
+        "time": 3.2137532234191895
+    },
+    {
+        "id": 21,
+        "killed": false,
+        "time": 3.225363254547119
+    },
+    {
+        "id": 22,
+        "killed": false,
+        "time": 3.278425693511963
+    },
+    {
+        "id": 23,
+        "killed": false,
+        "time": 3.1988425254821777
+    },
+    {
+        "exception": "expected: <*E+`6Rj,VQzk<@> but was: <E+`6Rj,VQzk<@>",
+        "id": 24,
+        "killed": true,
+        "time": 3.1813576221466064
+    },
+    {
+        "exception": "expected: <*E+`6Rj,VQzk<@> but was: <4*E+`6Rj,VQzk<@>",
+        "id": 25,
+        "killed": true,
+        "time": 3.1353330612182617
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 26,
+        "killed": true,
+        "time": 3.208357572555542
+    },
+    {
+        "exception": "expected: <*E+`6Rj,VQzk<@> but was: <4*E+`6Rj,VQzk<@>",
+        "id": 27,
+        "killed": true,
+        "time": 3.2556827068328857
+    },
+    {
+        "id": 28,
+        "killed": false,
+        "time": 3.130286693572998
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <rg.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 29,
+        "killed": true,
+        "time": 3.1051907539367676
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <org.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 30,
+        "killed": true,
+        "time": 3.246659755706787
+    },
+    {
+        "exception": "String index out of range: -2",
+        "id": 31,
+        "killed": true,
+        "time": 3.158496379852295
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <org.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 32,
+        "killed": true,
+        "time": 3.191162586212158
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 33,
+        "killed": true,
+        "time": 3.0951972007751465
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 34,
+        "killed": true,
+        "time": 3.182853937149048
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <org.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 35,
+        "killed": true,
+        "time": 3.187922477722168
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <org.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 36,
+        "killed": true,
+        "time": 3.2015366554260254
+    },
+    {
+        "exception": "expected: <g.codehaus.mojo.properties.ExpansionBuffer_99> but was: <rg.codehaus.mojo.properties.ExpansionBuffer_99>",
+        "id": 37,
+        "killed": true,
+        "time": 3.219465494155884
+    }
+]

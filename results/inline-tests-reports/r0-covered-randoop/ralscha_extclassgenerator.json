@@ -1,0 +1,1111 @@
+{
+    "testsuite": {
+        "@errors": "0",
+        "@failures": "0",
+        "@hostname": "848fe7fe56f1",
+        "@name": "JUnit Jupiter",
+        "@skipped": "0",
+        "@tests": "148",
+        "@time": "0.068",
+        "@timestamp": "2024-12-28T19:34:09",
+        "properties": {
+            "property": [
+                {
+                    "@name": "awt.toolkit",
+                    "@value": "sun.awt.X11.XToolkit"
+                },
+                {
+                    "@name": "file.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "file.encoding.pkg",
+                    "@value": "sun.io"
+                },
+                {
+                    "@name": "file.separator",
+                    "@value": "/"
+                },
+                {
+                    "@name": "java.awt.graphicsenv",
+                    "@value": "sun.awt.X11GraphicsEnvironment"
+                },
+                {
+                    "@name": "java.awt.printerjob",
+                    "@value": "sun.print.PSPrinterJob"
+                },
+                {
+                    "@name": "java.class.path",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar"
+                },
+                {
+                    "@name": "java.class.version",
+                    "@value": "52.0"
+                },
+                {
+                    "@name": "java.endorsed.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/endorsed"
+                },
+                {
+                    "@name": "java.ext.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/ext:/usr/java/packages/lib/ext"
+                },
+                {
+                    "@name": "java.home",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre"
+                },
+                {
+                    "@name": "java.io.tmpdir",
+                    "@value": "/tmp"
+                },
+                {
+                    "@name": "java.library.path",
+                    "@value": "/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/lib"
+                },
+                {
+                    "@name": "java.runtime.name",
+                    "@value": "OpenJDK Runtime Environment"
+                },
+                {
+                    "@name": "java.runtime.version",
+                    "@value": "1.8.0_302-b08"
+                },
+                {
+                    "@name": "java.specification.name",
+                    "@value": "Java Platform API Specification"
+                },
+                {
+                    "@name": "java.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vendor.url",
+                    "@value": "http://java.oracle.com/"
+                },
+                {
+                    "@name": "java.vendor.url.bug",
+                    "@value": "http://bugreport.sun.com/bugreport/"
+                },
+                {
+                    "@name": "java.version",
+                    "@value": "1.8.0_302"
+                },
+                {
+                    "@name": "java.vm.info",
+                    "@value": "mixed mode"
+                },
+                {
+                    "@name": "java.vm.name",
+                    "@value": "OpenJDK 64-Bit Server VM"
+                },
+                {
+                    "@name": "java.vm.specification.name",
+                    "@value": "Java Virtual Machine Specification"
+                },
+                {
+                    "@name": "java.vm.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vm.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.version",
+                    "@value": "25.302-b08"
+                },
+                {
+                    "@name": "line.separator",
+                    "@value": " "
+                },
+                {
+                    "@name": "os.arch",
+                    "@value": "amd64"
+                },
+                {
+                    "@name": "os.name",
+                    "@value": "Linux"
+                },
+                {
+                    "@name": "os.version",
+                    "@value": "6.8.0-49-generic"
+                },
+                {
+                    "@name": "path.separator",
+                    "@value": ":"
+                },
+                {
+                    "@name": "sun.arch.data.model",
+                    "@value": "64"
+                },
+                {
+                    "@name": "sun.boot.class.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/resources.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/rt.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/sunrsasign.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jsse.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jce.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/charsets.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jfr.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/classes"
+                },
+                {
+                    "@name": "sun.boot.library.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/amd64"
+                },
+                {
+                    "@name": "sun.cpu.endian",
+                    "@value": "little"
+                },
+                {
+                    "@name": "sun.cpu.isalist",
+                    "@value": ""
+                },
+                {
+                    "@name": "sun.io.unicode.encoding",
+                    "@value": "UnicodeLittle"
+                },
+                {
+                    "@name": "sun.java.command",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar -cp /home/itdocker/.m2/repository/org/inlinetest/inlinetest/1.0/inlinetest-1.0.jar:inlinetests:/home/itdocker/exli/java/raninline/target/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.1/jackson-databind-2.13.1.jar:/home/itdocker/.m2/repository/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1.jar:/home/itdocker/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.1/jackson-annotations-2.13.1.jar:/home/itdocker/exli/_downloads/ralscha_extclassgenerator/target/classes:/home/itdocker/.m2/repository/com/fasterxml/classmate/1.3.4/classmate-1.3.4.jar:/home/itdocker/.m2/repository/nl/jqno/equalsverifier/equalsverifier/3.8.2/equalsverifier-3.8.2.jar:/home/itdocker/.m2/repository/org/hibernate/validator/hibernate-validator/6.1.2.Final/hibernate-validator-6.1.2.Final.jar:/home/itdocker/.m2/repository/joda-time/joda-time/2.10.13/joda-time-2.10.13.jar:/home/itdocker/.m2/repository/org/raninline/raninline/1.0-SNAPSHOT/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/jakarta/validation/jakarta.validation-api/2.0.2/jakarta.validation-api-2.0.2.jar:/home/itdocker/.m2/repository/org/springframework/spring-jcl/5.3.15/spring-jcl-5.3.15.jar:/home/itdocker/.m2/repository/org/jboss/logging/jboss-logging/3.3.2.Final/jboss-logging-3.3.2.Final.jar:/home/itdocker/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/home/itdocker/exli/_downloads/ralscha_extclassgenerator/target/test-classes:/home/itdocker/.m2/repository/org/springframework/spring-web/5.3.15/spring-web-5.3.15.jar:/home/itdocker/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.1/jackson-core-2.13.1.jar:/home/itdocker/.m2/repository/ch/rasc/extclassgenerator-annotations/1.0.10/extclassgenerator-annotations-1.0.10.jar:/home/itdocker/.m2/repository/org/springframework/spring-core/5.3.15/spring-core-5.3.15.jar:/home/itdocker/.m2/repository/org/springframework/spring-beans/5.3.15/spring-beans-5.3.15.jar:/home/itdocker/.m2/repository/org/springframework/spring-test/5.3.15/spring-test-5.3.15.jar:/home/itdocker/.m2/repository/org/assertj/assertj-core/3.22.0/assertj-core-3.22.0.jar:/home/itdocker/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/home/itdocker/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar --select-package ch --reports-dir reports"
+                },
+                {
+                    "@name": "sun.java.launcher",
+                    "@value": "SUN_STANDARD"
+                },
+                {
+                    "@name": "sun.jnu.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "sun.management.compiler",
+                    "@value": "HotSpot 64-Bit Tiered Compilers"
+                },
+                {
+                    "@name": "sun.os.patch.level",
+                    "@value": "unknown"
+                },
+                {
+                    "@name": "user.country",
+                    "@value": "US"
+                },
+                {
+                    "@name": "user.dir",
+                    "@value": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator"
+                },
+                {
+                    "@name": "user.home",
+                    "@value": "/home/itdocker"
+                },
+                {
+                    "@name": "user.language",
+                    "@value": "en"
+                },
+                {
+                    "@name": "user.name",
+                    "@value": "itdocker"
+                },
+                {
+                    "@name": "user.timezone",
+                    "@value": "Etc/UTC"
+                }
+            ]
+        },
+        "system-out": "unique-id: [engine:junit-jupiter]\ndisplay-name: JUnit Jupiter",
+        "testcase": [
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine998()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine998()]\ndisplay-name: testLine998()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine975()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine975()]\ndisplay-name: testLine975()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine952()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine952()]\ndisplay-name: testLine952()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine74()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine74()]\ndisplay-name: testLine74()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine97()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine97()]\ndisplay-name: testLine97()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine994()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine994()]\ndisplay-name: testLine994()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine971()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine971()]\ndisplay-name: testLine971()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine70()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine70()]\ndisplay-name: testLine70()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine32()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine32()]\ndisplay-name: testLine32()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine93()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine93()]\ndisplay-name: testLine93()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine51()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine51()]\ndisplay-name: testLine51()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1019()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1019()]\ndisplay-name: testLine1019()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine979()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine979()]\ndisplay-name: testLine979()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine956()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine956()]\ndisplay-name: testLine956()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1011()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1011()]\ndisplay-name: testLine1011()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1015()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1015()]\ndisplay-name: testLine1015()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine990()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine990()]\ndisplay-name: testLine990()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine36()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine36()]\ndisplay-name: testLine36()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine55()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine55()]\ndisplay-name: testLine55()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine78()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine78()]\ndisplay-name: testLine78()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine59()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine59()]\ndisplay-name: testLine59()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine987()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine987()]\ndisplay-name: testLine987()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine964()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine964()]\ndisplay-name: testLine964()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine85()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine85()]\ndisplay-name: testLine85()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine983()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine983()]\ndisplay-name: testLine983()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine960()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine960()]\ndisplay-name: testLine960()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine81()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine81()]\ndisplay-name: testLine81()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine43()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine43()]\ndisplay-name: testLine43()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine62()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine62()]\ndisplay-name: testLine62()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1008()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1008()]\ndisplay-name: testLine1008()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine968()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine968()]\ndisplay-name: testLine968()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1023()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1023()]\ndisplay-name: testLine1023()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1000()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1000()]\ndisplay-name: testLine1000()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1004()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1004()]\ndisplay-name: testLine1004()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine47()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine47()]\ndisplay-name: testLine47()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine103()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine103()]\ndisplay-name: testLine103()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine66()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine66()]\ndisplay-name: testLine66()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine89()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine89()]\ndisplay-name: testLine89()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine999()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine999()]\ndisplay-name: testLine999()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine953()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine953()]\ndisplay-name: testLine953()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine98()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine98()]\ndisplay-name: testLine98()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine75()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine75()]\ndisplay-name: testLine75()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine976()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine976()]\ndisplay-name: testLine976()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine995()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine995()]\ndisplay-name: testLine995()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine94()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine94()]\ndisplay-name: testLine94()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine71()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine71()]\ndisplay-name: testLine71()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine52()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine52()]\ndisplay-name: testLine52()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine972()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine972()]\ndisplay-name: testLine972()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1018()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1018()]\ndisplay-name: testLine1018()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine90()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine90()]\ndisplay-name: testLine90()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine957()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine957()]\ndisplay-name: testLine957()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1010()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1010()]\ndisplay-name: testLine1010()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1014()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1014()]\ndisplay-name: testLine1014()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine991()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine991()]\ndisplay-name: testLine991()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine56()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine56()]\ndisplay-name: testLine56()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine33()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine33()]\ndisplay-name: testLine33()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine79()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine79()]\ndisplay-name: testLine79()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine37()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine37()]\ndisplay-name: testLine37()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine988()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine988()]\ndisplay-name: testLine988()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine86()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine86()]\ndisplay-name: testLine86()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine965()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine965()]\ndisplay-name: testLine965()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine984()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine984()]\ndisplay-name: testLine984()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine82()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine82()]\ndisplay-name: testLine82()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine63()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine63()]\ndisplay-name: testLine63()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine40()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine40()]\ndisplay-name: testLine40()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine961()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine961()]\ndisplay-name: testLine961()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1007()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1007()]\ndisplay-name: testLine1007()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine969()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine969()]\ndisplay-name: testLine969()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1022()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1022()]\ndisplay-name: testLine1022()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine102()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine102()]\ndisplay-name: testLine102()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1003()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1003()]\ndisplay-name: testLine1003()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine980()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine980()]\ndisplay-name: testLine980()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine67()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine67()]\ndisplay-name: testLine67()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine44()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine44()]\ndisplay-name: testLine44()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine48()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine48()]\ndisplay-name: testLine48()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine95()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine95()]\ndisplay-name: testLine95()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine996()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine996()]\ndisplay-name: testLine996()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine977()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine977()]\ndisplay-name: testLine977()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine954()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine954()]\ndisplay-name: testLine954()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine76()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine76()]\ndisplay-name: testLine76()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine91()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine91()]\ndisplay-name: testLine91()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine53()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine53()]\ndisplay-name: testLine53()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine992()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine992()]\ndisplay-name: testLine992()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine973()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine973()]\ndisplay-name: testLine973()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine950()",
+                "@time": "0.009",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine950()]\ndisplay-name: testLine950()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine72()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine72()]\ndisplay-name: testLine72()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine958()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine958()]\ndisplay-name: testLine958()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1013()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1013()]\ndisplay-name: testLine1013()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1017()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1017()]\ndisplay-name: testLine1017()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine57()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine57()]\ndisplay-name: testLine57()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine34()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine34()]\ndisplay-name: testLine34()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine99()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine99()]\ndisplay-name: testLine99()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine38()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine38()]\ndisplay-name: testLine38()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine60()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine60()]\ndisplay-name: testLine60()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine985()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine985()]\ndisplay-name: testLine985()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine966()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine966()]\ndisplay-name: testLine966()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine87()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine87()]\ndisplay-name: testLine87()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine64()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine64()]\ndisplay-name: testLine64()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine981()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine981()]\ndisplay-name: testLine981()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine962()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine962()]\ndisplay-name: testLine962()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine83()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine83()]\ndisplay-name: testLine83()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine41()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine41()]\ndisplay-name: testLine41()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine989()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine989()]\ndisplay-name: testLine989()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1002()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1002()]\ndisplay-name: testLine1002()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1021()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1021()]\ndisplay-name: testLine1021()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1006()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1006()]\ndisplay-name: testLine1006()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine101()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine101()]\ndisplay-name: testLine101()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1025()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1025()]\ndisplay-name: testLine1025()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine68()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine68()]\ndisplay-name: testLine68()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine45()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine45()]\ndisplay-name: testLine45()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine49()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine49()]\ndisplay-name: testLine49()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine96()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine96()]\ndisplay-name: testLine96()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine73()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine73()]\ndisplay-name: testLine73()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine50()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine50()]\ndisplay-name: testLine50()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine974()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine974()]\ndisplay-name: testLine974()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine997()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine997()]\ndisplay-name: testLine997()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine955()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine955()]\ndisplay-name: testLine955()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine54()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine54()]\ndisplay-name: testLine54()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine92()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine92()]\ndisplay-name: testLine92()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine970()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine970()]\ndisplay-name: testLine970()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine993()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine993()]\ndisplay-name: testLine993()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine951()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine951()]\ndisplay-name: testLine951()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine978()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine978()]\ndisplay-name: testLine978()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine959()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine959()]\ndisplay-name: testLine959()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1012()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1012()]\ndisplay-name: testLine1012()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1016()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1016()]\ndisplay-name: testLine1016()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine58()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine58()]\ndisplay-name: testLine58()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine35()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine35()]\ndisplay-name: testLine35()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine77()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine77()]\ndisplay-name: testLine77()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine39()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine39()]\ndisplay-name: testLine39()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine84()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine84()]\ndisplay-name: testLine84()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine61()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine61()]\ndisplay-name: testLine61()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine963()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine963()]\ndisplay-name: testLine963()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine986()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine986()]\ndisplay-name: testLine986()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine80()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine80()]\ndisplay-name: testLine80()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine65()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine65()]\ndisplay-name: testLine65()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine42()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine42()]\ndisplay-name: testLine42()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine982()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine982()]\ndisplay-name: testLine982()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1009()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1009()]\ndisplay-name: testLine1009()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine967()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine967()]\ndisplay-name: testLine967()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1024()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1024()]\ndisplay-name: testLine1024()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1001()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1001()]\ndisplay-name: testLine1001()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine100()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine100()]\ndisplay-name: testLine100()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1005()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1005()]\ndisplay-name: testLine1005()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine69()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine69()]\ndisplay-name: testLine69()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine46()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine46()]\ndisplay-name: testLine46()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.validation.FormatValidation_28Test",
+                "@name": "testLine88()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.validation.FormatValidation_28Test]/[method:testLine88()]\ndisplay-name: testLine88()"
+            },
+            {
+                "@classname": "ch.rasc.extclassgenerator.ModelGenerator_946Test",
+                "@name": "testLine1020()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:ch.rasc.extclassgenerator.ModelGenerator_946Test]/[method:testLine1020()]\ndisplay-name: testLine1020()"
+            }
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+[
+    {
+        "exception": "expected: <localhost: org.hyperledger.fabric.sdk.security.default_jdk_provider> but was: <: org.hyperledger.fabric.sdk.security.default_jdk_provider>",
+        "id": 0,
+        "killed": true,
+        "time": 7.460160970687866
+    }
+]

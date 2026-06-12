@@ -1,0 +1,218 @@
+[
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "154",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "150",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test",
+        "test_method_name": "testLine154()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "262",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "257",
+        "test_class_name": "ch.rasc.extclassgenerator.validation.AbstractValidation_257Test",
+        "test_method_name": "testLine262()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    },
+    {
+        "inline_test_linenumber": "159",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "153",
+        "test_class_name": "ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test",
+        "test_method_name": "testLine159()"
+    }
+]

@@ -1,0 +1,9 @@
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_344Test#testLine363()#r1,phax_ph-pdf-layout-5,phax_ph-pdf-layout-6,phax_ph-pdf-layout-8,phax_ph-pdf-layout-9
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_352Test#testLine372()#r1,phax_ph-pdf-layout-10,phax_ph-pdf-layout-11,phax_ph-pdf-layout-13,phax_ph-pdf-layout-14
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_346Test#testLine365()#r1,phax_ph-pdf-layout-15,phax_ph-pdf-layout-16,phax_ph-pdf-layout-17,phax_ph-pdf-layout-18,phax_ph-pdf-layout-19,phax_ph-pdf-layout-20,phax_ph-pdf-layout-21,phax_ph-pdf-layout-22
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_75Test#testLine80()#r1,phax_ph-pdf-layout-23,phax_ph-pdf-layout-24,phax_ph-pdf-layout-25,phax_ph-pdf-layout-26,phax_ph-pdf-layout-27,phax_ph-pdf-layout-28,phax_ph-pdf-layout-29,phax_ph-pdf-layout-30,phax_ph-pdf-layout-31,phax_ph-pdf-layout-32,phax_ph-pdf-layout-34,phax_ph-pdf-layout-35,phax_ph-pdf-layout-36,phax_ph-pdf-layout-37,phax_ph-pdf-layout-38,phax_ph-pdf-layout-39,phax_ph-pdf-layout-40,phax_ph-pdf-layout-41
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_74Test#testLine82()#r0,phax_ph-pdf-layout-0,phax_ph-pdf-layout-1,phax_ph-pdf-layout-2,phax_ph-pdf-layout-3,phax_ph-pdf-layout-4
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_74Test#testLine78()#r0,phax_ph-pdf-layout-0,phax_ph-pdf-layout-1,phax_ph-pdf-layout-2,phax_ph-pdf-layout-3,phax_ph-pdf-layout-4
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_74Test#testLine79()#r0,phax_ph-pdf-layout-0,phax_ph-pdf-layout-1,phax_ph-pdf-layout-2,phax_ph-pdf-layout-3,phax_ph-pdf-layout-4
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_74Test#testLine81()#r0,phax_ph-pdf-layout-0,phax_ph-pdf-layout-1,phax_ph-pdf-layout-2,phax_ph-pdf-layout-3,phax_ph-pdf-layout-4
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_75Test#testLine89()#r0,phax_ph-pdf-layout-33

@@ -1,0 +1,2 @@
+CycloneDX_cyclonedx-core-java;org.cyclonedx.util.ExtensibleTypesSerializer;60;67
+CycloneDX_cyclonedx-core-java;org.cyclonedx.model.Dependency;57;61

@@ -1,0 +1,49 @@
+[
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\"+s\">undefined</string>>",
+        "id": 0,
+        "killed": true,
+        "time": 2.74889874458313
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\"-s\">undefined</string>>",
+        "id": 1,
+        "killed": true,
+        "time": 2.758427143096924
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\"*s\">undefined</string>>",
+        "id": 2,
+        "killed": true,
+        "time": 2.744077205657959
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\"/s\">undefined</string>>",
+        "id": 3,
+        "killed": true,
+        "time": 2.744847059249878
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <>",
+        "id": 4,
+        "killed": true,
+        "time": 2.7207436561584473
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\">",
+        "id": 5,
+        "killed": true,
+        "time": 2.748886823654175
+    },
+    {
+        "exception": "expected: <  <string name=\"undefined\">undefined</string>> but was: <  <string name=\"undefined\">",
+        "id": 6,
+        "killed": true,
+        "time": 2.780104398727417
+    },
+    {
+        "id": 7,
+        "killed": false,
+        "time": 2.6976261138916016
+    }
+]

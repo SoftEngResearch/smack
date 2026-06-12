@@ -1,0 +1,386 @@
+[
+    {
+        "id": 0,
+        "killed": false,
+        "time": 3.3928511142730713
+    },
+    {
+        "id": 1,
+        "killed": false,
+        "time": 3.4539387226104736
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 5,
+        "killed": true,
+        "time": 3.3729894161224365
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 6,
+        "killed": true,
+        "time": 3.3595223426818848
+    },
+    {
+        "exception": "expected: <ItemUrlTransformingProcessor[transformedUrlPropName='null', transformerName='null', urlTransformatio> but was: <temUrlTransformingProcessor[transformedUrlPropName='null', transformerName='null', urlTransformatio>",
+        "id": 7,
+        "killed": true,
+        "time": 3.3739497661590576
+    },
+    {
+        "exception": "expected: <ItemUrlTransformingProcessor[transformedUrlPropName='null', transformerName='null', urlTransformatio> but was: <temUrlTransformingProcessor[transformedUrlPropName='null', transformerName='null', urlTransformatio>",
+        "id": 8,
+        "killed": true,
+        "time": 3.4712014198303223
+    },
+    {
+        "exception": "String index out of range: -100",
+        "id": 9,
+        "killed": true,
+        "time": 3.4953105449676514
+    },
+    {
+        "exception": "expected: <1> but was: <0>",
+        "id": 10,
+        "killed": true,
+        "time": 3.3852176666259766
+    },
+    {
+        "id": 11,
+        "killed": false,
+        "time": 3.404078722000122
+    },
+    {
+        "id": 12,
+        "killed": false,
+        "time": 3.353299379348755
+    },
+    {
+        "exception": "/ by zero",
+        "id": 13,
+        "killed": true,
+        "time": 3.430701732635498
+    },
+    {
+        "id": 14,
+        "killed": false,
+        "time": 3.3544023036956787
+    },
+    {
+        "id": 15,
+        "killed": false,
+        "time": 3.361900806427002
+    },
+    {
+        "exception": "expected: <1> but was: <-1>",
+        "id": 16,
+        "killed": true,
+        "time": 3.347230911254883
+    },
+    {
+        "exception": "/ by zero",
+        "id": 17,
+        "killed": true,
+        "time": 3.384960174560547
+    },
+    {
+        "exception": "expected: <1> but was: <0>",
+        "id": 18,
+        "killed": true,
+        "time": 3.3762753009796143
+    },
+    {
+        "exception": "expected: <1> but was: <32>",
+        "id": 19,
+        "killed": true,
+        "time": 3.3962161540985107
+    },
+    {
+        "id": 20,
+        "killed": false,
+        "time": 3.3831214904785156
+    },
+    {
+        "id": 21,
+        "killed": false,
+        "time": 3.4306588172912598
+    },
+    {
+        "id": 22,
+        "killed": false,
+        "time": 3.3882124423980713
+    },
+    {
+        "id": 23,
+        "killed": false,
+        "time": 3.357668876647949
+    },
+    {
+        "exception": "expected: <1> but was: <0>",
+        "id": 24,
+        "killed": true,
+        "time": 3.376406669616699
+    },
+    {
+        "exception": "expected: <1> but was: <32>",
+        "id": 25,
+        "killed": true,
+        "time": 3.4054689407348633
+    },
+    {
+        "id": 26,
+        "killed": false,
+        "time": 3.3798465728759766
+    },
+    {
+        "exception": "expected: <1> but was: <0>",
+        "id": 27,
+        "killed": true,
+        "time": 3.3636884689331055
+    },
+    {
+        "id": 28,
+        "killed": false,
+        "time": 3.386345386505127
+    },
+    {
+        "exception": "expected: <-1> but was: <4>",
+        "id": 32,
+        "killed": true,
+        "time": 3.426870346069336
+    },
+    {
+        "id": 33,
+        "killed": false,
+        "time": 3.356095790863037
+    },
+    {
+        "id": 34,
+        "killed": false,
+        "time": 3.393303394317627
+    },
+    {
+        "id": 35,
+        "killed": false,
+        "time": 3.403803825378418
+    },
+    {
+        "exception": "array lengths differ, expected: <1> but was: <0>",
+        "id": 36,
+        "killed": true,
+        "time": 3.4466302394866943
+    },
+    {
+        "id": 37,
+        "killed": false,
+        "time": 3.4142603874206543
+    },
+    {
+        "id": 41,
+        "killed": false,
+        "time": 3.375148057937622
+    },
+    {
+        "id": 42,
+        "killed": false,
+        "time": 3.4096288681030273
+    },
+    {
+        "id": 43,
+        "killed": false,
+        "time": 3.3350296020507812
+    },
+    {
+        "id": 44,
+        "killed": false,
+        "time": 3.353672742843628
+    },
+    {
+        "id": 45,
+        "killed": false,
+        "time": 3.418008804321289
+    },
+    {
+        "id": 46,
+        "killed": false,
+        "time": 3.3701441287994385
+    },
+    {
+        "id": 47,
+        "killed": false,
+        "time": 3.418382406234741
+    },
+    {
+        "id": 48,
+        "killed": false,
+        "time": 3.310553789138794
+    },
+    {
+        "exception": "/ by zero",
+        "id": 49,
+        "killed": true,
+        "time": 3.37967848777771
+    },
+    {
+        "exception": "expected: <31> but was: <-2147483617>",
+        "id": 50,
+        "killed": true,
+        "time": 3.39154314994812
+    },
+    {
+        "id": 51,
+        "killed": false,
+        "time": 3.3217968940734863
+    },
+    {
+        "id": 52,
+        "killed": false,
+        "time": 3.3929569721221924
+    },
+    {
+        "exception": "expected: <31> but was: <-1>",
+        "id": 53,
+        "killed": true,
+        "time": 3.387258768081665
+    },
+    {
+        "exception": "expected: <31> but was: <32>",
+        "id": 54,
+        "killed": true,
+        "time": 3.3422372341156006
+    },
+    {
+        "id": 55,
+        "killed": false,
+        "time": 3.418738603591919
+    },
+    {
+        "exception": "expected: <31> but was: <0>",
+        "id": 56,
+        "killed": true,
+        "time": 3.3812482357025146
+    },
+    {
+        "id": 57,
+        "killed": false,
+        "time": 3.396608591079712
+    },
+    {
+        "exception": "expected: <31> but was: <30>",
+        "id": 58,
+        "killed": true,
+        "time": 3.444823741912842
+    },
+    {
+        "id": 59,
+        "killed": false,
+        "time": 3.4090089797973633
+    },
+    {
+        "exception": "expected: <31> but was: <30>",
+        "id": 60,
+        "killed": true,
+        "time": 3.2977280616760254
+    },
+    {
+        "exception": "expected: <31> but was: <29>",
+        "id": 61,
+        "killed": true,
+        "time": 3.415898561477661
+    },
+    {
+        "exception": "expected: <31> but was: <1>",
+        "id": 62,
+        "killed": true,
+        "time": 3.4273455142974854
+    },
+    {
+        "exception": "expected: <31> but was: <0>",
+        "id": 63,
+        "killed": true,
+        "time": 3.403157949447632
+    },
+    {
+        "exception": "expected: <31> but was: <32>",
+        "id": 64,
+        "killed": true,
+        "time": 3.3569154739379883
+    },
+    {
+        "id": 65,
+        "killed": false,
+        "time": 3.280151844024658
+    },
+    {
+        "exception": "/ by zero",
+        "id": 66,
+        "killed": true,
+        "time": 3.414189577102661
+    },
+    {
+        "exception": "expected: <31> but was: <0>",
+        "id": 67,
+        "killed": true,
+        "time": 3.37207293510437
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 68,
+        "killed": true,
+        "time": 3.478980779647827
+    },
+    {
+        "id": 69,
+        "killed": false,
+        "time": 3.3787636756896973
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 70,
+        "killed": true,
+        "time": 3.409684419631958
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 71,
+        "killed": true,
+        "time": 3.389972686767578
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 72,
+        "killed": true,
+        "time": 3.4133987426757812
+    },
+    {
+        "exception": "array contents differ at index [0], expected: <descriptor> but was: <>",
+        "id": 78,
+        "killed": true,
+        "time": 3.362229585647583
+    },
+    {
+        "id": 82,
+        "killed": false,
+        "time": 3.480309009552002
+    },
+    {
+        "id": 83,
+        "killed": false,
+        "time": 3.4579055309295654
+    },
+    {
+        "id": 84,
+        "killed": false,
+        "time": 3.4934194087982178
+    },
+    {
+        "id": 85,
+        "killed": false,
+        "time": 3.4801619052886963
+    },
+    {
+        "id": 86,
+        "killed": false,
+        "time": 3.4761016368865967
+    }
+]

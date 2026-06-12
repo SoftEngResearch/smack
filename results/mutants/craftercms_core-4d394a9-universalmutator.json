@@ -1,0 +1,23 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByFieldValueProcessor.java",
+        "id": 0,
+        "linenumber": 74,
+        "mutated_code": "                    if (!(sourceValue.matches(entry.getKey()))) {",
+        "orginal_code": "                    if (sourceValue.matches(entry.getKey())) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByFieldValueProcessor.java",
+        "id": 1,
+        "linenumber": 74,
+        "mutated_code": "                    if (0==1) {",
+        "orginal_code": "                    if (sourceValue.matches(entry.getKey())) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/craftercms_core/src/main/java/org/craftercms/core/processors/impl/TaggingByFieldValueProcessor.java",
+        "id": 2,
+        "linenumber": 74,
+        "mutated_code": "                    if (1==1) {",
+        "orginal_code": "                    if (sourceValue.matches(entry.getKey())) {"
+    }
+]

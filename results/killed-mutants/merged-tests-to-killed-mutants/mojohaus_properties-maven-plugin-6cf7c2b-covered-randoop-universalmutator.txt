@@ -1,0 +1,11 @@
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_104Test#testLine115()#r1,mojohaus_properties-maven-plugin-0
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine96()#r1,mojohaus_properties-maven-plugin-1,mojohaus_properties-maven-plugin-2,mojohaus_properties-maven-plugin-3,mojohaus_properties-maven-plugin-4,mojohaus_properties-maven-plugin-5,mojohaus_properties-maven-plugin-6,mojohaus_properties-maven-plugin-8
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_35Test#testLine40()#r1,mojohaus_properties-maven-plugin-9
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ReadPropertiesMojo_382Test#testLine387()#r1,mojohaus_properties-maven-plugin-24,mojohaus_properties-maven-plugin-25,mojohaus_properties-maven-plugin-26,mojohaus_properties-maven-plugin-27
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_98Test#testLine107()#r1,mojohaus_properties-maven-plugin-28
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_99Test#testLine109()#r1,mojohaus_properties-maven-plugin-29,mojohaus_properties-maven-plugin-30,mojohaus_properties-maven-plugin-31,mojohaus_properties-maven-plugin-32,mojohaus_properties-maven-plugin-33,mojohaus_properties-maven-plugin-34,mojohaus_properties-maven-plugin-35,mojohaus_properties-maven-plugin-36,mojohaus_properties-maven-plugin-37
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine132()#r0,mojohaus_properties-maven-plugin-7
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine126()#r0,mojohaus_properties-maven-plugin-7
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine131()#r0,mojohaus_properties-maven-plugin-7
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine129()#r0,mojohaus_properties-maven-plugin-7
+mojohaus_properties-maven-plugin#org.codehaus.mojo.properties.ExpansionBuffer_88Test#testLine127()#r0,mojohaus_properties-maven-plugin-7

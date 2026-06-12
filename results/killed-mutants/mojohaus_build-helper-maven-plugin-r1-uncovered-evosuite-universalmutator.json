@@ -1,0 +1,706 @@
+[
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "208",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "199",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_199Test",
+        "test_method_name": "testLine208()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 25,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "421",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 26,
+        "target_stmt_linenumber": "416",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_416Test",
+        "test_method_name": "testLine421()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 34,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 35,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "193",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 38,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_187Test",
+        "test_method_name": "testLine193()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 40,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 43,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 44,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "218",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 51,
+        "target_stmt_linenumber": "207",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_207Test",
+        "test_method_name": "testLine218()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 54,
+        "target_stmt_linenumber": "130",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_130Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 55,
+        "target_stmt_linenumber": "130",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_130Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 56,
+        "target_stmt_linenumber": "130",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_130Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "135",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 57,
+        "target_stmt_linenumber": "130",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_130Test",
+        "test_method_name": "testLine135()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 59,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 65,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 69,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "223",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "211",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_211Test",
+        "test_method_name": "testLine223()"
+    },
+    {
+        "inline_test_linenumber": "471",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 73,
+        "target_stmt_linenumber": "465",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_465Test",
+        "test_method_name": "testLine471()"
+    },
+    {
+        "inline_test_linenumber": "471",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 74,
+        "target_stmt_linenumber": "465",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_465Test",
+        "test_method_name": "testLine471()"
+    },
+    {
+        "inline_test_linenumber": "471",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 75,
+        "target_stmt_linenumber": "465",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_465Test",
+        "test_method_name": "testLine471()"
+    },
+    {
+        "inline_test_linenumber": "471",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReserveListenerPortMojo.java",
+        "killed_mutant_id": 76,
+        "target_stmt_linenumber": "465",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReserveListenerPortMojo_465Test",
+        "test_method_name": "testLine471()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 77,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 78,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 81,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 83,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 85,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 86,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 87,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "203",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 89,
+        "target_stmt_linenumber": "195",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_195Test",
+        "test_method_name": "testLine203()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 91,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 92,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 95,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 97,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 99,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 100,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 101,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "198",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 103,
+        "target_stmt_linenumber": "191",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_191Test",
+        "test_method_name": "testLine198()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 105,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 108,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 109,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 110,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 111,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 112,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 113,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 115,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "228",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 116,
+        "target_stmt_linenumber": "215",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_215Test",
+        "test_method_name": "testLine228()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 119,
+        "target_stmt_linenumber": "127",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_127Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 120,
+        "target_stmt_linenumber": "127",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_127Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 121,
+        "target_stmt_linenumber": "127",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_127Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "131",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/ReleasedVersionMojo.java",
+        "killed_mutant_id": 122,
+        "target_stmt_linenumber": "127",
+        "test_class_name": "org.codehaus.mojo.buildhelper.ReleasedVersionMojo_127Test",
+        "test_method_name": "testLine131()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 123,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 126,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 127,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 128,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 129,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 130,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 131,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 133,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    },
+    {
+        "inline_test_linenumber": "213",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/mojohaus_build-helper-maven-plugin/src/main/java/org/codehaus/mojo/buildhelper/TimestampPropertyMojo.java",
+        "killed_mutant_id": 134,
+        "target_stmt_linenumber": "203",
+        "test_class_name": "org.codehaus.mojo.buildhelper.TimestampPropertyMojo_203Test",
+        "test_method_name": "testLine213()"
+    }
+]

@@ -1,0 +1,6 @@
+Tag,Description
+TEST_ASSERTION_BUG,The specific assert type (ex. checkTrue) used by the inline test is buggy.
+TEST_TYPES_BUG,The inline test needs knowledge of the type of the value being checked.
+TEST_ARG_BUG,A wrong input is given to the statement as an argument.
+TEST_EXPECTED_VALUE_BUG,The inline test provides a buggy expected value.
+UNKNOWN,Unknown and need to revisit

@@ -1,0 +1,1698 @@
+[
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 12,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 13,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "109",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine109()"
+    },
+    {
+        "inline_test_linenumber": "107",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine107()"
+    },
+    {
+        "inline_test_linenumber": "106",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine106()"
+    },
+    {
+        "inline_test_linenumber": "100",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine100()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "110",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine110()"
+    },
+    {
+        "inline_test_linenumber": "99",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine99()"
+    },
+    {
+        "inline_test_linenumber": "104",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine104()"
+    },
+    {
+        "inline_test_linenumber": "103",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine103()"
+    },
+    {
+        "inline_test_linenumber": "102",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 14,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine102()"
+    },
+    {
+        "inline_test_linenumber": "108",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine108()"
+    },
+    {
+        "inline_test_linenumber": "101",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine101()"
+    },
+    {
+        "inline_test_linenumber": "111",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine111()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "105",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 15,
+        "target_stmt_linenumber": "81",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_81Test",
+        "test_method_name": "testLine105()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "60",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine60()"
+    },
+    {
+        "inline_test_linenumber": "59",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine59()"
+    },
+    {
+        "inline_test_linenumber": "57",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine57()"
+    },
+    {
+        "inline_test_linenumber": "58",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 16,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine58()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "57",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine57()"
+    },
+    {
+        "inline_test_linenumber": "58",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 17,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine58()"
+    },
+    {
+        "inline_test_linenumber": "60",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine60()"
+    },
+    {
+        "inline_test_linenumber": "59",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 18,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine59()"
+    },
+    {
+        "inline_test_linenumber": "56",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine56()"
+    },
+    {
+        "inline_test_linenumber": "60",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine60()"
+    },
+    {
+        "inline_test_linenumber": "59",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine59()"
+    },
+    {
+        "inline_test_linenumber": "57",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine57()"
+    },
+    {
+        "inline_test_linenumber": "58",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/changes/ListChangesOptionByVersion.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "52",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test",
+        "test_method_name": "testLine58()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 24,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 27,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 28,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 29,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 30,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 31,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 32,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 33,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 37,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 40,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 42,
+        "target_stmt_linenumber": "91",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_91Test",
+        "test_method_name": "testLine122()"
+    },
+    {
+        "inline_test_linenumber": "394",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 44,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine394()"
+    },
+    {
+        "inline_test_linenumber": "395",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 44,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine395()"
+    },
+    {
+        "inline_test_linenumber": "396",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 44,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine396()"
+    },
+    {
+        "inline_test_linenumber": "392",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine392()"
+    },
+    {
+        "inline_test_linenumber": "393",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine393()"
+    },
+    {
+        "inline_test_linenumber": "394",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine394()"
+    },
+    {
+        "inline_test_linenumber": "395",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine395()"
+    },
+    {
+        "inline_test_linenumber": "396",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 45,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine396()"
+    },
+    {
+        "inline_test_linenumber": "392",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine392()"
+    },
+    {
+        "inline_test_linenumber": "393",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/GerritRestClient.java",
+        "killed_mutant_id": 46,
+        "target_stmt_linenumber": "388",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test",
+        "test_method_name": "testLine393()"
+    },
+    {
+        "inline_test_linenumber": "91",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine91()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "97",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine97()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "93",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine93()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 47,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "91",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine91()"
+    },
+    {
+        "inline_test_linenumber": "98",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine98()"
+    },
+    {
+        "inline_test_linenumber": "97",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine97()"
+    },
+    {
+        "inline_test_linenumber": "96",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine96()"
+    },
+    {
+        "inline_test_linenumber": "95",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine95()"
+    },
+    {
+        "inline_test_linenumber": "94",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine94()"
+    },
+    {
+        "inline_test_linenumber": "92",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/accounts/AccountsRestClient.java",
+        "killed_mutant_id": 48,
+        "target_stmt_linenumber": "87",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.accounts.AccountsRestClient_87Test",
+        "test_method_name": "testLine92()"
+    },
+    {
+        "inline_test_linenumber": "39",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/UserAgentHttpRequestInterceptor.java",
+        "killed_mutant_id": 49,
+        "target_stmt_linenumber": "34",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.UserAgentHttpRequestInterceptor_34Test",
+        "test_method_name": "testLine39()"
+    },
+    {
+        "inline_test_linenumber": "83",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/google/gwtorm/server/StandardKeyEncoder.java",
+        "killed_mutant_id": 50,
+        "target_stmt_linenumber": "67",
+        "test_class_name": "com.google.gwtorm.server.StandardKeyEncoder_67Test",
+        "test_method_name": "testLine83()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 60,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 61,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 62,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 63,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 64,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 65,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 65,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 65,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 66,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 67,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 68,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 69,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 69,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 69,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 70,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "139",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine139()"
+    },
+    {
+        "inline_test_linenumber": "140",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine140()"
+    },
+    {
+        "inline_test_linenumber": "141",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/GerritAuthData.java",
+        "killed_mutant_id": 71,
+        "target_stmt_linenumber": "135",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.GerritAuthData_135Test",
+        "test_method_name": "testLine141()"
+    },
+    {
+        "inline_test_linenumber": "120",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine120()"
+    },
+    {
+        "inline_test_linenumber": "127",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine127()"
+    },
+    {
+        "inline_test_linenumber": "125",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine125()"
+    },
+    {
+        "inline_test_linenumber": "126",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine126()"
+    },
+    {
+        "inline_test_linenumber": "123",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine123()"
+    },
+    {
+        "inline_test_linenumber": "124",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine124()"
+    },
+    {
+        "inline_test_linenumber": "121",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine121()"
+    },
+    {
+        "inline_test_linenumber": "122",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/uwolfer_gerrit-rest-java-client/src/main/java/com/urswolfer/gerrit/client/rest/http/projects/ProjectsRestClient.java",
+        "killed_mutant_id": 72,
+        "target_stmt_linenumber": "116",
+        "test_class_name": "com.urswolfer.gerrit.client.rest.http.projects.ProjectsRestClient_116Test",
+        "test_method_name": "testLine122()"
+    }
+]

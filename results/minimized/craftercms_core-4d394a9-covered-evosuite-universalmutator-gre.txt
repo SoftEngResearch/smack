@@ -1,0 +1,15 @@
+craftercms_core#org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test#testLine48()#r1
+craftercms_core#org.craftercms.core.processors.impl.TaggingByPathProcessor_44Test#testLine49()#r0
+craftercms_core#org.craftercms.core.service.CachingOptions_98Test#testLine102()#r1
+craftercms_core#org.craftercms.core.service.CachingOptions_98Test#testLine112()#r0
+craftercms_core#org.craftercms.core.service.CachingOptions_99Test#testLine104()#r1
+craftercms_core#org.craftercms.core.service.CachingOptions_99Test#testLine121()#r0
+craftercms_core#org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test#testLine110()#r1
+craftercms_core#org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test#testLine101()#r1
+craftercms_core#org.craftercms.core.url.impl.LongToShortUrlTransformer_57Test#testLine61()#r1
+craftercms_core#org.craftercms.core.url.impl.ReplaceSubstringUrlTransformer_51Test#testLine55()#r1
+craftercms_core#org.craftercms.core.url.impl.ShortToLongUrlTransformer_94Test#testLine98()#r1
+craftercms_core#org.craftercms.core.util.UrlUtils_51Test#testLine55()#r1
+craftercms_core#org.craftercms.core.util.url.impl.RegexBasedContentBundleUrlParser_61Test#testLine65()#r1
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_72Test#testLine76()#r1
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test#testLine81()#r1

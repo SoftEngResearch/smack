@@ -1,0 +1,134 @@
+[
+    {
+        "id": 0,
+        "killed": false,
+        "time": 2.6045846939086914
+    },
+    {
+        "exception": "expected: <1FOc=y*-@T> but was: <1FOc=y*/@T>",
+        "id": 1,
+        "killed": true,
+        "time": 2.610088586807251
+    },
+    {
+        "id": 2,
+        "killed": false,
+        "time": 2.6726763248443604
+    },
+    {
+        "id": 3,
+        "killed": false,
+        "time": 2.565073013305664
+    },
+    {
+        "exception": "expected: <com-bernardomg-velocity-tool-ConfigTool-288> but was: <com%bernardomg%velocity%tool%ConfigTool-288>",
+        "id": 4,
+        "killed": true,
+        "time": 2.600965976715088
+    },
+    {
+        "id": 5,
+        "killed": false,
+        "time": 2.6429545879364014
+    },
+    {
+        "exception": "expected: <com-bernardomg-velocity-tool-ConfigTool-288> but was: <com+bernardomg+velocity+tool+ConfigTool-288>",
+        "id": 6,
+        "killed": true,
+        "time": 2.614955186843872
+    },
+    {
+        "id": 7,
+        "killed": false,
+        "time": 2.587590456008911
+    },
+    {
+        "id": 8,
+        "killed": false,
+        "time": 2.639326810836792
+    },
+    {
+        "id": 9,
+        "killed": false,
+        "time": 2.555879831314087
+    },
+    {
+        "exception": "expected: <com-bernardomg-velocity-tool-ConfigTool-288> but was: <com*bernardomg*velocity*tool*ConfigTool-288>",
+        "id": 10,
+        "killed": true,
+        "time": 2.66424822807312
+    },
+    {
+        "exception": "expected: <1FOc=y*-@T> but was: <1FOc=y*\\@T>",
+        "id": 11,
+        "killed": true,
+        "time": 2.664781093597412
+    },
+    {
+        "exception": "expected: <com-bernardomg-velocity-tool-ConfigTool-288> but was: <com/bernardomg/velocity/tool/ConfigTool-288>",
+        "id": 12,
+        "killed": true,
+        "time": 2.641514778137207
+    },
+    {
+        "id": 13,
+        "killed": false,
+        "time": 2.5748291015625
+    },
+    {
+        "exception": "expected: <com-bernardomg-velocity-tool-ConfigTool-288> but was: <com.bernardomg.velocity.tool.ConfigTool-288>",
+        "id": 14,
+        "killed": true,
+        "time": 2.605729103088379
+    },
+    {
+        "exception": "expected: <1FOc=y*-@T> but was: <1FOc=y--@T>",
+        "id": 15,
+        "killed": true,
+        "time": 2.5880563259124756
+    },
+    {
+        "id": 16,
+        "killed": false,
+        "time": 2.571719169616699
+    },
+    {
+        "id": 17,
+        "killed": false,
+        "time": 2.541713237762451
+    },
+    {
+        "id": 18,
+        "killed": false,
+        "time": 2.5393943786621094
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 19,
+        "killed": true,
+        "time": 2.5913310050964355
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 20,
+        "killed": true,
+        "time": 2.656201124191284
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 21,
+        "killed": true,
+        "time": 2.5934641361236572
+    },
+    {
+        "id": 22,
+        "killed": false,
+        "time": 2.5957562923431396
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 23,
+        "killed": true,
+        "time": 2.6756885051727295
+    }
+]

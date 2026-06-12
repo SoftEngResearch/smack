@@ -1,0 +1,49 @@
+[
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\"+s\">null</string>>",
+        "id": 0,
+        "killed": true,
+        "time": 2.74788498878479
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\"-s\">null</string>>",
+        "id": 1,
+        "killed": true,
+        "time": 2.7391417026519775
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\"*s\">null</string>>",
+        "id": 2,
+        "killed": true,
+        "time": 2.719099760055542
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\"/s\">null</string>>",
+        "id": 3,
+        "killed": true,
+        "time": 2.7212016582489014
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <>",
+        "id": 4,
+        "killed": true,
+        "time": 2.7135939598083496
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\">",
+        "id": 5,
+        "killed": true,
+        "time": 2.734400510787964
+    },
+    {
+        "exception": "expected: <  <string name=\"null\">null</string>> but was: <  <string name=\"null\">",
+        "id": 6,
+        "killed": true,
+        "time": 2.7530763149261475
+    },
+    {
+        "id": 7,
+        "killed": false,
+        "time": 2.7488625049591064
+    }
+]

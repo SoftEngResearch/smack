@@ -1,0 +1,2 @@
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine108()#r1
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine208()#r0

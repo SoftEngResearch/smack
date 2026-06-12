@@ -1,0 +1,26 @@
+[
+    {
+        "exception": "inlinetests/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter_23Test.java:26: error: cannot find symbol",
+        "id": 0,
+        "killed": true,
+        "time": 1.8543798923492432
+    },
+    {
+        "exception": "inlinetests/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter_23Test.java:26: error: cannot find symbol",
+        "id": 1,
+        "killed": true,
+        "time": 1.849226713180542
+    },
+    {
+        "exception": "inlinetests/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter_23Test.java:26: error: cannot find symbol",
+        "id": 2,
+        "killed": true,
+        "time": 1.9104347229003906
+    },
+    {
+        "exception": "inlinetests/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter_23Test.java:26: error: cannot find symbol",
+        "id": 3,
+        "killed": true,
+        "time": 1.913036584854126
+    }
+]

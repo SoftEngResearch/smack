@@ -1,0 +1,7 @@
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinAlphabetTokenizer_127Test#testLine132()#r1
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinAlphabetTokenizer_86Test#testLine90()#r1
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenFilter_145Test#testLine153()#r1
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenFilter_145Test#testLine171()#r0
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenFilter_145Test#testLine173()#r0
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenizer_201Test#testLine211()#r1
+medcl_elasticsearch-analysis-pinyin#org.elasticsearch.index.analysis.PinyinTokenizer_201Test#testLine232()#r0

@@ -1,0 +1,4 @@
+ralscha_extclassgenerator#ch.rasc.extclassgenerator.ModelAnnotationProcessor_150Test#testLine154()#r1
+ralscha_extclassgenerator#ch.rasc.extclassgenerator.ModelAnnotationProcessor_153Test#testLine159()#r1
+ralscha_extclassgenerator#ch.rasc.extclassgenerator.validation.AbstractValidation_257Test#testLine268()#r0
+ralscha_extclassgenerator#ch.rasc.extclassgenerator.validation.AbstractValidation_257Test#testLine274()#r0

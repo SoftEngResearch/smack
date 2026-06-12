@@ -1,0 +1,30 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter.java",
+        "id": 0,
+        "linenumber": 23,
+        "mutated_code": "            value = getenv(matcher.group(0));",
+        "orginal_code": "            value = getenv(matcher.group(1));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter.java",
+        "id": 1,
+        "linenumber": 23,
+        "mutated_code": "            value = getenv(matcher.group(-1));",
+        "orginal_code": "            value = getenv(matcher.group(1));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter.java",
+        "id": 2,
+        "linenumber": 23,
+        "mutated_code": "            value = getenv(matcher.group((1+1)));",
+        "orginal_code": "            value = getenv(matcher.group(1));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/TNG_property-loader/src/main/java/com/tngtech/propertyloader/impl/filters/EnvironmentResolvingFilter.java",
+        "id": 3,
+        "linenumber": 23,
+        "mutated_code": "            value = getenv(matcher.group((1-1)));",
+        "orginal_code": "            value = getenv(matcher.group(1));"
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "exception": "array lengths differ, expected: <1> but was: <10>",
+        "id": 78,
+        "killed": true,
+        "time": 3.7014670372009277
+    },
+    {
+        "exception": "expected: <{\"host\":\"{\\\"version\\\":\\\"writeBackoffTime\\\",\\\"short_message\\\":\\\"id\\\",\\\"facility\\\":\\\"logstash-gelf\\\"}\",\"facility\":\"logstash-gelf> but was: <\"host\":\"{\\\"version\\\":\\\"writeBackoffTime\\\",\\\"short_message\\\":\\\"id\\\",\\\"facility\\\":\\\"logstash-gelf\\\"}\",\"facility\":\"logstash-gelf>",
+        "id": 79,
+        "killed": true,
+        "time": 3.6419432163238525
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 80,
+        "killed": true,
+        "time": 3.57989501953125
+    },
+    {
+        "exception": "expected: <{\"host\":\"{\\\"version\\\":\\\"writeBackoffTime\\\",\\\"short_message\\\":\\\"id\\\",\\\"facility\\\":\\\"logstash-gelf\\\"}\",\"facility\":\"logstash-gelf> but was: <\"host\":\"{\\\"version\\\":\\\"writeBackoffTime\\\",\\\"short_message\\\":\\\"id\\\",\\\"facility\\\":\\\"logstash-gelf\\\"}\",\"facility\":\"logstash-gelf>",
+        "id": 81,
+        "killed": true,
+        "time": 3.6907896995544434
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 82,
+        "killed": true,
+        "time": 3.5474395751953125
+    },
+    {
+        "exception": "expected: <{\"host\":\"{\\\"version\\\":\\\"writeBackoffTime\\\",\\\"short_message\\\":\\\"id\\\",\\\"facility\\\":\\\"logstash-gelf\\\"}\",\"facility\":\"logstash-gelf> but was: <.hostname\"}>",
+        "id": 83,
+        "killed": true,
+        "time": 3.5831973552703857
+    },
+    {
+        "exception": "expected: <cHJvZmlsaW5nLnJlcXVlc3REdXJhdGlvbi5taWxsaXM=> but was: <bGV2ZWw=@cbGV2ZWw=@HbGV2ZWw=@JbGV2ZWw=@vbGV2ZWw=@ZbGV2ZWw=@mbGV2ZWw=@lbGV2ZWw=@sbGV2ZWw=@abGV2ZWw=@WbGV2ZWw=@5bGV2ZWw=@nbGV2ZWw=@LbGV2ZWw=@nbGV2ZWw=@JbGV2ZWw=@lbGV2ZWw=@cbGV2ZWw=@XbGV2ZWw=@VbGV2ZWw=@lbGV2ZWw=@cbGV2ZWw=@3bGV2ZWw=@RbGV2ZWw=@EbGV2ZWw=@dbGV2ZWw=@XbGV2ZWw=@JbGV2ZWw=@hbGV2ZWw=@dbGV2ZWw=@GbGV2ZWw=@lbGV2ZWw=@vbGV2ZWw=@bbGV2ZWw=@ibGV2ZWw=@5bGV2ZWw=@tbGV2ZWw=@abGV2ZWw=@WbGV2ZWw=@xbGV2ZWw=@sbGV2ZWw=@abGV2ZWw=@XbGV2ZWw=@MbGV2ZWw=@=bGV2ZWw=@>",
+        "id": 85,
+        "killed": true,
+        "time": 3.68833065032959
+    }
+]

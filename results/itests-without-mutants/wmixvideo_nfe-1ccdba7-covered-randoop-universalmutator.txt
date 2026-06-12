@@ -1,0 +1,3 @@
+wmixvideo_nfe;com.fincatto.documentofiscal.validadores.DFStringValidador;832;837
+wmixvideo_nfe;com.fincatto.documentofiscal.validadores.DFXMLValidador;61;67
+wmixvideo_nfe;com.fincatto.documentofiscal.validadores.DFStringValidador;823;827

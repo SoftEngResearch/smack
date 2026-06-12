@@ -1,0 +1,2 @@
+red6_pdfcompare#de.redsix.pdfcompare.CompareResultImpl_130Test#testLine142()#r0
+red6_pdfcompare#de.redsix.pdfcompare.Exclusions_149Test#testLine153()#r1

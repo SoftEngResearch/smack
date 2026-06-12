@@ -1,0 +1,82 @@
+[
+    {
+        "inline_test_linenumber": "195",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenFilter_187Test",
+        "test_method_name": "testLine195()"
+    },
+    {
+        "inline_test_linenumber": "195",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenFilter_187Test",
+        "test_method_name": "testLine195()"
+    },
+    {
+        "inline_test_linenumber": "195",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenFilter_187Test",
+        "test_method_name": "testLine195()"
+    },
+    {
+        "inline_test_linenumber": "195",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenFilter_187Test",
+        "test_method_name": "testLine195()"
+    },
+    {
+        "inline_test_linenumber": "195",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenFilter.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "187",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenFilter_187Test",
+        "test_method_name": "testLine195()"
+    },
+    {
+        "inline_test_linenumber": "257",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "247",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenizer_247Test",
+        "test_method_name": "testLine257()"
+    },
+    {
+        "inline_test_linenumber": "257",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "247",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenizer_247Test",
+        "test_method_name": "testLine257()"
+    },
+    {
+        "inline_test_linenumber": "257",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "247",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenizer_247Test",
+        "test_method_name": "testLine257()"
+    },
+    {
+        "inline_test_linenumber": "257",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "247",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenizer_247Test",
+        "test_method_name": "testLine257()"
+    },
+    {
+        "inline_test_linenumber": "257",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/medcl_elasticsearch-analysis-pinyin/src/main/java/org/elasticsearch/index/analysis/PinyinTokenizer.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "247",
+        "test_class_name": "org.elasticsearch.index.analysis.PinyinTokenizer_247Test",
+        "test_method_name": "testLine257()"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"+s\"></string>>",
+        "id": 0,
+        "killed": true,
+        "time": 2.768223524093628
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"-s\"></string>>",
+        "id": 1,
+        "killed": true,
+        "time": 2.787421941757202
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"*s\"></string>>",
+        "id": 2,
+        "killed": true,
+        "time": 2.806962728500366
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"/s\"></string>>",
+        "id": 3,
+        "killed": true,
+        "time": 2.7905423641204834
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <>",
+        "id": 4,
+        "killed": true,
+        "time": 2.786675214767456
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\">",
+        "id": 5,
+        "killed": true,
+        "time": 2.756413221359253
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"\">",
+        "id": 6,
+        "killed": true,
+        "time": 2.777322769165039
+    },
+    {
+        "exception": "expected: <  <string name=\"\">null</string>> but was: <  <string name=\"null\"></string>>",
+        "id": 7,
+        "killed": true,
+        "time": 2.7686595916748047
+    }
+]

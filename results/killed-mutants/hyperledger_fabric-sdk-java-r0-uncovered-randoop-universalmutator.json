@@ -1,0 +1,10 @@
+[
+    {
+        "inline_test_linenumber": "1271",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/ServiceDiscovery.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "1267",
+        "test_class_name": "org.hyperledger.fabric.sdk.ServiceDiscovery_1267Test",
+        "test_method_name": "testLine1271()"
+    }
+]

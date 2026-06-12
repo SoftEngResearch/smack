@@ -1,0 +1,74 @@
+[
+    {
+        "exception": "expected: <visearch-java-sdk/HX > but was: <HX>",
+        "id": 0,
+        "killed": true,
+        "time": 2.6335625648498535
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/HX > but was: <>",
+        "id": 1,
+        "killed": true,
+        "time": 2.6176528930664062
+    },
+    {
+        "exception": "expected: <nullnull/%s/%s  > but was: <null>",
+        "id": 2,
+        "killed": true,
+        "time": 2.6049253940582275
+    },
+    {
+        "exception": "expected: <nullnull/%s/%s  > but was: <null%s/%s /null >",
+        "id": 3,
+        "killed": true,
+        "time": 2.6073737144470215
+    },
+    {
+        "exception": "",
+        "id": 4,
+        "killed": true,
+        "time": 2.5798938274383545
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/> but was: <>",
+        "id": 5,
+        "killed": true,
+        "time": 2.618039131164551
+    },
+    {
+        "exception": "expected: <visearch-java-sdk/> but was: <>",
+        "id": 6,
+        "killed": true,
+        "time": 2.6366140842437744
+    },
+    {
+        "exception": "expected: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r/,:@iMW=#5~c7/> but was: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r//,:@iMW=#5~c7>",
+        "id": 7,
+        "killed": true,
+        "time": 2.6271069049835205
+    },
+    {
+        "exception": "expected: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r/,:@iMW=#5~c7/> but was: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7>",
+        "id": 8,
+        "killed": true,
+        "time": 2.6159634590148926
+    },
+    {
+        "exception": "expected: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r/,:@iMW=#5~c7/> but was: <\u007fFS-Dggl4=F9\u007fOs>",
+        "id": 9,
+        "killed": true,
+        "time": 2.563831090927124
+    },
+    {
+        "exception": "expected: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r/,:@iMW=#5~c7/> but was: <\u007fFS-Dggl4=F9\u007fOsr/,:@iMW=#5~c7/,:@iMW=#5~c7/>",
+        "id": 10,
+        "killed": true,
+        "time": 2.6260135173797607
+    },
+    {
+        "exception": "expected: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/r/,:@iMW=#5~c7/> but was: <\u007fFS-Dggl4=F9\u007fOs,:@iMW=#5~c7/,:@iMW=#5~c7/r/>",
+        "id": 11,
+        "killed": true,
+        "time": 2.6138179302215576
+    }
+]

@@ -1,0 +1,16 @@
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine98(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine110(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine107(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine103(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine100(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine101(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-1,uwolfer_gerrit-rest-java-client-12,uwolfer_gerrit-rest-java-client-3
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine106(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine109(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine99(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine104(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.google.gwtorm.server.StandardKeyEncoder_81Test#testLine102(),uwolfer_gerrit-rest-java-client-0,uwolfer_gerrit-rest-java-client-14,uwolfer_gerrit-rest-java-client-7,uwolfer_gerrit-rest-java-client-9
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test#testLine57(),uwolfer_gerrit-rest-java-client-17
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test#testLine58(),uwolfer_gerrit-rest-java-client-17
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.changes.ListChangesOptionByVersion_52Test#testLine56(),uwolfer_gerrit-rest-java-client-17
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test#testLine393(),uwolfer_gerrit-rest-java-client-46
+uwolfer_gerrit-rest-java-client#com.urswolfer.gerrit.client.rest.http.GerritRestClient_388Test#testLine392(),uwolfer_gerrit-rest-java-client-46

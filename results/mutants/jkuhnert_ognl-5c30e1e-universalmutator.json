@@ -1,0 +1,478 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 0,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(0,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 1,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,0).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 2,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(1,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 3,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 4,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 5,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(-1,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 6,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,-1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 7,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(-1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 8,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((3+1),4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 9,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,(4+1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 10,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt((0+1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 11,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((3-1),4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 12,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,(4-1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 13,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt((0-1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 14,
+        "linenumber": 2611,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring (4,3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 15,
+        "linenumber": 2611,
+        "mutated_code": "            if (!(Character.isUpperCase(propertyName.substring(3,4).charAt(0)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 16,
+        "linenumber": 2611,
+        "mutated_code": "            if (0==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 17,
+        "linenumber": 2611,
+        "mutated_code": "            if (1==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 18,
+        "linenumber": 209,
+        "mutated_code": "                            expr = expr.substring(0, expr.length());",
+        "orginal_code": "                            expr = expr.substring(1, expr.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 19,
+        "linenumber": 209,
+        "mutated_code": "                            expr = expr.substring(-1, expr.length());",
+        "orginal_code": "                            expr = expr.substring(1, expr.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 20,
+        "linenumber": 209,
+        "mutated_code": "                            expr = expr.substring((1+1), expr.length());",
+        "orginal_code": "                            expr = expr.substring(1, expr.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 21,
+        "linenumber": 209,
+        "mutated_code": "                            expr = expr.substring((1-1), expr.length());",
+        "orginal_code": "                            expr = expr.substring(1, expr.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/internal/ClassCacheImpl.java",
+        "id": 22,
+        "linenumber": 49,
+        "mutated_code": "        int i = key.hashCode() | TABLE_SIZE_MASK;",
+        "orginal_code": "        int i = key.hashCode() & TABLE_SIZE_MASK;"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAssign.java",
+        "id": 23,
+        "linenumber": 82,
+        "mutated_code": "                core = core.substring(1, core.lastIndexOf(\";\"));",
+        "orginal_code": "                core = core.substring(0, core.lastIndexOf(\";\"));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAssign.java",
+        "id": 24,
+        "linenumber": 82,
+        "mutated_code": "                core = core.substring(-1, core.lastIndexOf(\";\"));",
+        "orginal_code": "                core = core.substring(0, core.lastIndexOf(\";\"));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAssign.java",
+        "id": 25,
+        "linenumber": 82,
+        "mutated_code": "                core = core.substring((0+1), core.lastIndexOf(\";\"));",
+        "orginal_code": "                core = core.substring(0, core.lastIndexOf(\";\"));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAssign.java",
+        "id": 26,
+        "linenumber": 82,
+        "mutated_code": "                core = core.substring((0-1), core.lastIndexOf(\";\"));",
+        "orginal_code": "                core = core.substring(0, core.lastIndexOf(\";\"));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAssign.java",
+        "id": 27,
+        "linenumber": 82,
+        "mutated_code": "                core = core.substring ( core.lastIndexOf(\";\",0));",
+        "orginal_code": "                core = core.substring(0, core.lastIndexOf(\";\"));"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 28,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(0,3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 29,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,0).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 30,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(1,3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 31,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 32,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 33,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(-1,3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 34,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,-1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 35,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(-1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 36,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((2+1),3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 37,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,(3+1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 38,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt((0+1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 39,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((2-1),3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 40,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,(3-1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 41,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt((0-1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 42,
+        "linenumber": 2621,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring (3,2).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 43,
+        "linenumber": 2621,
+        "mutated_code": "            if (!(Character.isUpperCase(propertyName.substring(2,3).charAt(0)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 44,
+        "linenumber": 2621,
+        "mutated_code": "            if (0==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 45,
+        "linenumber": 2621,
+        "mutated_code": "            if (1==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(2,3).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 46,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(0,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 47,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,0).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 48,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(1,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 49,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 50,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 51,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(-1,4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 52,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,-1).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 53,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(-1))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 54,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((3+1),4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 55,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,(4+1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 56,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt((0+1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 57,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring((3-1),4).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 58,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,(4-1)).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 59,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt((0-1)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 60,
+        "linenumber": 2616,
+        "mutated_code": "            if (Character.isUpperCase(propertyName.substring (4,3).charAt(0))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 61,
+        "linenumber": 2616,
+        "mutated_code": "            if (!(Character.isUpperCase(propertyName.substring(3,4).charAt(0)))) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 62,
+        "linenumber": 2616,
+        "mutated_code": "            if (0==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/OgnlRuntime.java",
+        "id": 63,
+        "linenumber": 2616,
+        "mutated_code": "            if (1==1) {",
+        "orginal_code": "            if (Character.isUpperCase(propertyName.substring(3,4).charAt(0))) {"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 64,
+        "linenumber": 193,
+        "mutated_code": "                            chain = chain.substring(0, chain.length());",
+        "orginal_code": "                            chain = chain.substring(1, chain.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 65,
+        "linenumber": 193,
+        "mutated_code": "                            chain = chain.substring(-1, chain.length());",
+        "orginal_code": "                            chain = chain.substring(1, chain.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 66,
+        "linenumber": 193,
+        "mutated_code": "                            chain = chain.substring((1+1), chain.length());",
+        "orginal_code": "                            chain = chain.substring(1, chain.length());"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/jkuhnert_ognl/src/main/java/ognl/ASTAdd.java",
+        "id": 67,
+        "linenumber": 193,
+        "mutated_code": "                            chain = chain.substring((1-1), chain.length());",
+        "orginal_code": "                            chain = chain.substring(1, chain.length());"
+    }
+]

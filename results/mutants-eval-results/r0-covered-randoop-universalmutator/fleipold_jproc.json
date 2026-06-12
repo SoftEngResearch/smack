@@ -1,0 +1,8 @@
+[
+    {
+        "exception": "array lengths differ, expected: <1> but was: <104>",
+        "id": 0,
+        "killed": true,
+        "time": 2.785510778427124
+    }
+]

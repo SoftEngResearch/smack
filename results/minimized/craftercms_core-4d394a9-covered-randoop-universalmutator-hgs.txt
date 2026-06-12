@@ -1,0 +1,17 @@
+craftercms_core#org.craftercms.core.service.CachingOptions_98Test#testLine102()#r1
+craftercms_core#org.craftercms.core.service.CachingOptions_98Test#testLine161()#r0
+craftercms_core#org.craftercms.core.service.CachingOptions_99Test#testLine104()#r1
+craftercms_core#org.craftercms.core.service.CachingOptions_99Test#testLine251()#r0
+craftercms_core#org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test#testLine110()#r1
+craftercms_core#org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_105Test#testLine196()#r0
+craftercms_core#org.craftercms.core.url.impl.ContentBundleShortToLongUrlTransformer_97Test#testLine172()#r0
+craftercms_core#org.craftercms.core.url.impl.ExtractRequestAttributesUrlTransformer_55Test#testLine124()#r0
+craftercms_core#org.craftercms.core.url.impl.LongToShortUrlTransformer_57Test#testLine61()#r1
+craftercms_core#org.craftercms.core.url.impl.ReplaceSubstringUrlTransformer_51Test#testLine98()#r0
+craftercms_core#org.craftercms.core.url.impl.ShortToLongUrlTransformer_94Test#testLine98()#r1
+craftercms_core#org.craftercms.core.util.template.impl.freemarker.FreeMarkerStringTemplateCompiler_57Test#testLine65()#r0
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_72Test#testLine76()#r1
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_72Test#testLine86()#r0
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_76Test#testLine81()#r1
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_81Test#testLine209()#r0
+craftercms_core#org.craftercms.core.xml.mergers.impl.strategies.AbstractInheritFromHierarchyMergeStrategy_81Test#testLine261()#r0

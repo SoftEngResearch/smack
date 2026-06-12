@@ -1,0 +1,11 @@
+Bernardo-MG_velocity-config-tool;com.bernardomg.velocity.tool.ConfigTool;195;199
+CycloneDX_cyclonedx-core-java;org.cyclonedx.util.VersionJsonAnnotationIntrospector;39;43
+CycloneDX_cyclonedx-core-java;org.cyclonedx.util.VersionXmlAnnotationIntrospector;40;44
+craftercms_core;org.craftercms.core.url.impl.ExtractRequestAttributesUrlTransformer;48;52
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Element;830;838
+hyperledger_fabric-sdk-java;org.hyperledger.fabric.sdk.Endpoint;339;344
+jkuhnert_ognl;ognl.internal.ClassCacheImpl;69;75
+jscep_jscep;org.jscep.client.Client;180;184
+mp911de_logstash-gelf;biz.paluch.logging.gelf.jul.JulLogEvent;88;94
+wmixvideo_nfe;com.fincatto.documentofiscal.validadores.DFBigDecimalValidador;83;87
+wmixvideo_nfe;com.fincatto.documentofiscal.validadores.DFXMLValidador;127;137

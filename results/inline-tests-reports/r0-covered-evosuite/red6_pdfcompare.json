@@ -1,0 +1,295 @@
+{
+    "testsuite": {
+        "@errors": "0",
+        "@failures": "0",
+        "@hostname": "848fe7fe56f1",
+        "@name": "JUnit Jupiter",
+        "@skipped": "0",
+        "@tests": "12",
+        "@time": "0.115",
+        "@timestamp": "2024-12-28T19:37:37",
+        "properties": {
+            "property": [
+                {
+                    "@name": "awt.toolkit",
+                    "@value": "sun.awt.X11.XToolkit"
+                },
+                {
+                    "@name": "file.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "file.encoding.pkg",
+                    "@value": "sun.io"
+                },
+                {
+                    "@name": "file.separator",
+                    "@value": "/"
+                },
+                {
+                    "@name": "java.awt.graphicsenv",
+                    "@value": "sun.awt.X11GraphicsEnvironment"
+                },
+                {
+                    "@name": "java.awt.printerjob",
+                    "@value": "sun.print.PSPrinterJob"
+                },
+                {
+                    "@name": "java.class.path",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar"
+                },
+                {
+                    "@name": "java.class.version",
+                    "@value": "52.0"
+                },
+                {
+                    "@name": "java.endorsed.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/endorsed"
+                },
+                {
+                    "@name": "java.ext.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/ext:/usr/java/packages/lib/ext"
+                },
+                {
+                    "@name": "java.home",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre"
+                },
+                {
+                    "@name": "java.io.tmpdir",
+                    "@value": "/tmp"
+                },
+                {
+                    "@name": "java.library.path",
+                    "@value": "/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/lib"
+                },
+                {
+                    "@name": "java.runtime.name",
+                    "@value": "OpenJDK Runtime Environment"
+                },
+                {
+                    "@name": "java.runtime.version",
+                    "@value": "1.8.0_302-b08"
+                },
+                {
+                    "@name": "java.specification.name",
+                    "@value": "Java Platform API Specification"
+                },
+                {
+                    "@name": "java.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vendor.url",
+                    "@value": "http://java.oracle.com/"
+                },
+                {
+                    "@name": "java.vendor.url.bug",
+                    "@value": "http://bugreport.sun.com/bugreport/"
+                },
+                {
+                    "@name": "java.version",
+                    "@value": "1.8.0_302"
+                },
+                {
+                    "@name": "java.vm.info",
+                    "@value": "mixed mode"
+                },
+                {
+                    "@name": "java.vm.name",
+                    "@value": "OpenJDK 64-Bit Server VM"
+                },
+                {
+                    "@name": "java.vm.specification.name",
+                    "@value": "Java Virtual Machine Specification"
+                },
+                {
+                    "@name": "java.vm.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vm.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.version",
+                    "@value": "25.302-b08"
+                },
+                {
+                    "@name": "line.separator",
+                    "@value": " "
+                },
+                {
+                    "@name": "os.arch",
+                    "@value": "amd64"
+                },
+                {
+                    "@name": "os.name",
+                    "@value": "Linux"
+                },
+                {
+                    "@name": "os.version",
+                    "@value": "6.8.0-49-generic"
+                },
+                {
+                    "@name": "path.separator",
+                    "@value": ":"
+                },
+                {
+                    "@name": "sun.arch.data.model",
+                    "@value": "64"
+                },
+                {
+                    "@name": "sun.boot.class.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/resources.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/rt.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/sunrsasign.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jsse.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jce.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/charsets.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jfr.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/classes"
+                },
+                {
+                    "@name": "sun.boot.library.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/amd64"
+                },
+                {
+                    "@name": "sun.cpu.endian",
+                    "@value": "little"
+                },
+                {
+                    "@name": "sun.cpu.isalist",
+                    "@value": ""
+                },
+                {
+                    "@name": "sun.io.unicode.encoding",
+                    "@value": "UnicodeLittle"
+                },
+                {
+                    "@name": "sun.java.command",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar -cp /home/itdocker/.m2/repository/org/inlinetest/inlinetest/1.0/inlinetest-1.0.jar:inlinetests:/home/itdocker/exli/java/raninline/target/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/commons-cli/commons-cli/1.5.0/commons-cli-1.5.0.jar:/home/itdocker/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/itdocker/.m2/repository/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar:/home/itdocker/.m2/repository/ch/qos/logback/logback-classic/1.2.10/logback-classic-1.2.10.jar:/home/itdocker/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/itdocker/.m2/repository/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar:/home/itdocker/.m2/repository/org/apache/pdfbox/fontbox/2.0.25/fontbox-2.0.25.jar:/home/itdocker/.m2/repository/org/raninline/raninline/1.0-SNAPSHOT/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/org/apache/pdfbox/pdfbox/2.0.25/pdfbox-2.0.25.jar:/home/itdocker/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar:/home/itdocker/.m2/repository/net/bytebuddy/byte-buddy-agent/1.12.7/byte-buddy-agent-1.12.7.jar:/home/itdocker/.m2/repository/org/mockito/mockito-core/4.3.1/mockito-core-4.3.1.jar:/home/itdocker/.m2/repository/org/junit/platform/junit-platform-launcher/1.8.2/junit-platform-launcher-1.8.2.jar:/home/itdocker/.m2/repository/com/typesafe/config/1.4.2/config-1.4.2.jar:/home/itdocker/exli/_downloads/red6_pdfcompare/target/test-classes:/home/itdocker/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/itdocker/.m2/repository/ch/qos/logback/logback-core/1.2.10/logback-core-1.2.10.jar:/home/itdocker/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/itdocker/.m2/repository/net/bytebuddy/byte-buddy/1.12.7/byte-buddy-1.12.7.jar:/home/itdocker/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar:/home/itdocker/.m2/repository/org/objenesis/objenesis/3.2/objenesis-3.2.jar:/home/itdocker/.m2/repository/org/slf4j/slf4j-api/1.7.35/slf4j-api-1.7.35.jar:/home/itdocker/exli/_downloads/red6_pdfcompare/target/classes --select-package de --reports-dir reports"
+                },
+                {
+                    "@name": "sun.java.launcher",
+                    "@value": "SUN_STANDARD"
+                },
+                {
+                    "@name": "sun.jnu.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "sun.management.compiler",
+                    "@value": "HotSpot 64-Bit Tiered Compilers"
+                },
+                {
+                    "@name": "sun.os.patch.level",
+                    "@value": "unknown"
+                },
+                {
+                    "@name": "user.country",
+                    "@value": "US"
+                },
+                {
+                    "@name": "user.dir",
+                    "@value": "/home/itdocker/exli/_downloads/red6_pdfcompare"
+                },
+                {
+                    "@name": "user.home",
+                    "@value": "/home/itdocker"
+                },
+                {
+                    "@name": "user.language",
+                    "@value": "en"
+                },
+                {
+                    "@name": "user.name",
+                    "@value": "itdocker"
+                },
+                {
+                    "@name": "user.timezone",
+                    "@value": "Etc/UTC"
+                }
+            ]
+        },
+        "system-out": "unique-id: [engine:junit-jupiter]\ndisplay-name: JUnit Jupiter",
+        "testcase": [
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine138()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine138()]\ndisplay-name: testLine138()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.Exclusions_149Test",
+                "@name": "testLine153()",
+                "@time": "0.082",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.Exclusions_149Test]/[method:testLine153()]\ndisplay-name: testLine153()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine139()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine139()]\ndisplay-name: testLine139()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.Exclusions_149Test",
+                "@name": "testLine154()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.Exclusions_149Test]/[method:testLine154()]\ndisplay-name: testLine154()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine134()",
+                "@time": "0.003",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine134()]\ndisplay-name: testLine134()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine135()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine135()]\ndisplay-name: testLine135()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine136()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine136()]\ndisplay-name: testLine136()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine137()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine137()]\ndisplay-name: testLine137()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine141()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine141()]\ndisplay-name: testLine141()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine142()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine142()]\ndisplay-name: testLine142()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine143()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine143()]\ndisplay-name: testLine143()"
+            },
+            {
+                "@classname": "de.redsix.pdfcompare.CompareResultImpl_130Test",
+                "@name": "testLine140()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:de.redsix.pdfcompare.CompareResultImpl_130Test]/[method:testLine140()]\ndisplay-name: testLine140()"
+            }
+        ]
+    }
+}

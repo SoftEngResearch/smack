@@ -1,0 +1,98 @@
+[
+    {
+        "inline_test_linenumber": "39",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 0,
+        "target_stmt_linenumber": "34",
+        "test_class_name": "com.visenze.visearch.ClientConfig_34Test",
+        "test_method_name": "testLine39()"
+    },
+    {
+        "inline_test_linenumber": "39",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 1,
+        "target_stmt_linenumber": "34",
+        "test_class_name": "com.visenze.visearch.ClientConfig_34Test",
+        "test_method_name": "testLine39()"
+    },
+    {
+        "inline_test_linenumber": "41",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 2,
+        "target_stmt_linenumber": "35",
+        "test_class_name": "com.visenze.visearch.ClientConfig_35Test",
+        "test_method_name": "testLine41()"
+    },
+    {
+        "inline_test_linenumber": "41",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 3,
+        "target_stmt_linenumber": "35",
+        "test_class_name": "com.visenze.visearch.ClientConfig_35Test",
+        "test_method_name": "testLine41()"
+    },
+    {
+        "inline_test_linenumber": "41",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "35",
+        "test_class_name": "com.visenze.visearch.ClientConfig_35Test",
+        "test_method_name": "testLine41()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 5,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.visenze.visearch.ClientConfig_42Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "50",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 6,
+        "target_stmt_linenumber": "42",
+        "test_class_name": "com.visenze.visearch.ClientConfig_42Test",
+        "test_method_name": "testLine50()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 7,
+        "target_stmt_linenumber": "36",
+        "test_class_name": "com.visenze.visearch.ClientConfig_36Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 8,
+        "target_stmt_linenumber": "36",
+        "test_class_name": "com.visenze.visearch.ClientConfig_36Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 9,
+        "target_stmt_linenumber": "36",
+        "test_class_name": "com.visenze.visearch.ClientConfig_36Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 10,
+        "target_stmt_linenumber": "36",
+        "test_class_name": "com.visenze.visearch.ClientConfig_36Test",
+        "test_method_name": "testLine43()"
+    },
+    {
+        "inline_test_linenumber": "43",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/visenze_visearch-sdk-java/src/main/java/com/visenze/visearch/ClientConfig.java",
+        "killed_mutant_id": 11,
+        "target_stmt_linenumber": "36",
+        "test_class_name": "com.visenze.visearch.ClientConfig_36Test",
+        "test_method_name": "testLine43()"
+    }
+]

@@ -1,0 +1,6 @@
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Mention;182;186
+finos_messageml-utils;org.symphonyoss.symphony.messageml.elements.Element;830;838
+finos_messageml-utils;org.symphonyoss.symphony.messageml.util.NoOpDataProvider;29;33
+finos_messageml-utils;org.symphonyoss.symphony.messageml.util.NoOpDataProvider;30;35
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.nodes.EmojiNode;30;34
+finos_messageml-utils;org.symphonyoss.symphony.messageml.markdown.MarkdownParser;388;392

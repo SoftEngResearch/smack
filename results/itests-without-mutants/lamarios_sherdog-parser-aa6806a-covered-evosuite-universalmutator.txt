@@ -1,0 +1,5 @@
+lamarios_sherdog-parser;com.ftpix.sherdogparser.models.SearchResults;44;52
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.ParserUtils;185;193
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.FighterParser;261;265
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.SherdogParser;28;32
+lamarios_sherdog-parser;com.ftpix.sherdogparser.parsers.OrganizationParser;144;148

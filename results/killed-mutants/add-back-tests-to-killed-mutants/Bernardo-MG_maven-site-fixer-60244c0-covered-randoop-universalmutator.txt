@@ -1,0 +1,2 @@
+Bernardo-MG_maven-site-fixer#com.bernardomg.velocity.tool.SiteTool_376Test#testLine382(),Bernardo-MG_maven-site-fixer-0,Bernardo-MG_maven-site-fixer-2,Bernardo-MG_maven-site-fixer-3
+Bernardo-MG_maven-site-fixer#com.bernardomg.velocity.tool.SiteTool_108Test#testLine113(),Bernardo-MG_maven-site-fixer-12,Bernardo-MG_maven-site-fixer-14,Bernardo-MG_maven-site-fixer-17,Bernardo-MG_maven-site-fixer-19,Bernardo-MG_maven-site-fixer-21

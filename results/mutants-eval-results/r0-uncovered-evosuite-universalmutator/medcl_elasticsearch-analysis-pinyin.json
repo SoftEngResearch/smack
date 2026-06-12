@@ -1,0 +1,62 @@
+[
+    {
+        "exception": "expected: <-1286.0AmXUs2O]{> but was: <1286.0AmXUs2O]{>",
+        "id": 0,
+        "killed": true,
+        "time": 3.0987284183502197
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 1,
+        "killed": true,
+        "time": 3.091801881790161
+    },
+    {
+        "exception": "expected: <-1286.0AmXUs2O]{> but was: <1286.0AmXUs2O]{>",
+        "id": 2,
+        "killed": true,
+        "time": 3.060636520385742
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 3,
+        "killed": true,
+        "time": 3.1031363010406494
+    },
+    {
+        "exception": "String index out of range: -16",
+        "id": 4,
+        "killed": true,
+        "time": 3.09610652923584
+    },
+    {
+        "exception": "expected: <-4*X#A6W)Iq!b`A*> but was: <4*X#A6W)Iq!b`A*>",
+        "id": 5,
+        "killed": true,
+        "time": 3.111363649368286
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 6,
+        "killed": true,
+        "time": 3.1114814281463623
+    },
+    {
+        "exception": "expected: <-4*X#A6W)Iq!b`A*> but was: <4*X#A6W)Iq!b`A*>",
+        "id": 7,
+        "killed": true,
+        "time": 3.127328634262085
+    },
+    {
+        "exception": "String index out of range: -1",
+        "id": 8,
+        "killed": true,
+        "time": 3.129868984222412
+    },
+    {
+        "exception": "String index out of range: -16",
+        "id": 9,
+        "killed": true,
+        "time": 3.109461545944214
+    }
+]

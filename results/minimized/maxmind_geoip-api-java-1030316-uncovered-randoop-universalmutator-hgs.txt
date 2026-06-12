@@ -1,0 +1,9 @@
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_358Test#testLine362()#r1
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_358Test#testLine462()#r0
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_518Test#testLine523()#r1
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_518Test#testLine658()#r0
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_518Test#testLine686()#r0
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_785Test#testLine1085()#r0
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_785Test#testLine791()#r1
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_796Test#testLine1163()#r0
+maxmind_geoip-api-java#com.maxmind.geoip.LookupService_796Test#testLine803()#r1

@@ -1,0 +1,9 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/hyperledger_fabric-sdk-java/src/main/java/org/hyperledger/fabric/sdk/ServiceDiscovery.java",
+        "id": 0,
+        "linenumber": 1267,
+        "mutated_code": "                            endPoint = \"\" + name.substring(name.lastIndexOf(':'));",
+        "orginal_code": "                            endPoint = \"localhost\" + name.substring(name.lastIndexOf(':'));"
+    }
+]

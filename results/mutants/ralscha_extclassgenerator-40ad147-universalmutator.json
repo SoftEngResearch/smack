@@ -1,0 +1,247 @@
+[
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 0,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot - 1);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 1,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot * 1);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 2,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot / 1);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 3,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot % 1);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 4,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 0);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 5,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + -1);",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 6,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + (1+1));",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 7,
+        "linenumber": 150,
+        "mutated_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + (1-1));",
+        "orginal_code": "\t\t\t\t\t\t\tfileName = modelName.substring(lastDot + 1);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 8,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != +1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 9,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue == null && minValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 10,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") == -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 11,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") <= -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 12,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") >= -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 13,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") > -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 14,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") < -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 15,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != 1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 16,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -0",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 17,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -(1+1)",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 18,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -(1-1)",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 19,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null || minValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 20,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (maxValue != null && minValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 21,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && maxValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 22,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && true",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 23,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (true && minValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 24,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif (minValue != null && (1==1) ",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/validation/AbstractValidation.java",
+        "id": 25,
+        "linenumber": 257,
+        "mutated_code": "\t\t\t\tif ((1==1) && minValue.indexOf(\".\") != -1",
+        "orginal_code": "\t\t\t\tif (minValue != null && minValue.indexOf(\".\") != -1"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 26,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot - 1, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 27,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot * 1, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 28,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot / 1, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 29,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot % 1, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 30,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 0, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 31,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + -1, lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 32,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + (1+1), lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 33,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + (1-1), lastDot);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    },
+    {
+        "filepath": "/home/itdocker/exli/_downloads/ralscha_extclassgenerator/src/main/java/ch/rasc/extclassgenerator/ModelAnnotationProcessor.java",
+        "id": 34,
+        "linenumber": 153,
+        "mutated_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring ( lastDot,firstDot + 1);",
+        "orginal_code": "\t\t\t\t\t\t\t\tpackageName = modelName.substring(firstDot + 1, lastDot);"
+    }
+]

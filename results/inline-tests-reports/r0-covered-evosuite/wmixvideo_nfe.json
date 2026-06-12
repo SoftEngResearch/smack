@@ -1,0 +1,1759 @@
+{
+    "testsuite": {
+        "@errors": "0",
+        "@failures": "0",
+        "@hostname": "848fe7fe56f1",
+        "@name": "JUnit Jupiter",
+        "@skipped": "0",
+        "@tests": "256",
+        "@time": "0.218",
+        "@timestamp": "2024-12-28T19:38:33",
+        "properties": {
+            "property": [
+                {
+                    "@name": "awt.toolkit",
+                    "@value": "sun.awt.X11.XToolkit"
+                },
+                {
+                    "@name": "file.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "file.encoding.pkg",
+                    "@value": "sun.io"
+                },
+                {
+                    "@name": "file.separator",
+                    "@value": "/"
+                },
+                {
+                    "@name": "java.awt.graphicsenv",
+                    "@value": "sun.awt.X11GraphicsEnvironment"
+                },
+                {
+                    "@name": "java.awt.printerjob",
+                    "@value": "sun.print.PSPrinterJob"
+                },
+                {
+                    "@name": "java.class.path",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar"
+                },
+                {
+                    "@name": "java.class.version",
+                    "@value": "52.0"
+                },
+                {
+                    "@name": "java.endorsed.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/endorsed"
+                },
+                {
+                    "@name": "java.ext.dirs",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/ext:/usr/java/packages/lib/ext"
+                },
+                {
+                    "@name": "java.home",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre"
+                },
+                {
+                    "@name": "java.io.tmpdir",
+                    "@value": "/tmp"
+                },
+                {
+                    "@name": "java.library.path",
+                    "@value": "/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/lib"
+                },
+                {
+                    "@name": "java.runtime.name",
+                    "@value": "OpenJDK Runtime Environment"
+                },
+                {
+                    "@name": "java.runtime.version",
+                    "@value": "1.8.0_302-b08"
+                },
+                {
+                    "@name": "java.specification.name",
+                    "@value": "Java Platform API Specification"
+                },
+                {
+                    "@name": "java.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vendor.url",
+                    "@value": "http://java.oracle.com/"
+                },
+                {
+                    "@name": "java.vendor.url.bug",
+                    "@value": "http://bugreport.sun.com/bugreport/"
+                },
+                {
+                    "@name": "java.version",
+                    "@value": "1.8.0_302"
+                },
+                {
+                    "@name": "java.vm.info",
+                    "@value": "mixed mode"
+                },
+                {
+                    "@name": "java.vm.name",
+                    "@value": "OpenJDK 64-Bit Server VM"
+                },
+                {
+                    "@name": "java.vm.specification.name",
+                    "@value": "Java Virtual Machine Specification"
+                },
+                {
+                    "@name": "java.vm.specification.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.specification.version",
+                    "@value": "1.8"
+                },
+                {
+                    "@name": "java.vm.vendor",
+                    "@value": "Oracle Corporation"
+                },
+                {
+                    "@name": "java.vm.version",
+                    "@value": "25.302-b08"
+                },
+                {
+                    "@name": "line.separator",
+                    "@value": "\n"
+                },
+                {
+                    "@name": "os.arch",
+                    "@value": "amd64"
+                },
+                {
+                    "@name": "os.name",
+                    "@value": "Linux"
+                },
+                {
+                    "@name": "os.version",
+                    "@value": "6.8.0-49-generic"
+                },
+                {
+                    "@name": "path.separator",
+                    "@value": ":"
+                },
+                {
+                    "@name": "sun.arch.data.model",
+                    "@value": "64"
+                },
+                {
+                    "@name": "sun.boot.class.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/resources.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/rt.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/sunrsasign.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jsse.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jce.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/charsets.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/jfr.jar:/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/classes"
+                },
+                {
+                    "@name": "sun.boot.library.path",
+                    "@value": "/home/itdocker/.sdkman/candidates/java/8.0.302-open/jre/lib/amd64"
+                },
+                {
+                    "@name": "sun.cpu.endian",
+                    "@value": "little"
+                },
+                {
+                    "@name": "sun.cpu.isalist",
+                    "@value": ""
+                },
+                {
+                    "@name": "sun.io.unicode.encoding",
+                    "@value": "UnicodeLittle"
+                },
+                {
+                    "@name": "sun.java.command",
+                    "@value": "/home/itdocker/exli/jars/junit-platform-console-standalone-1.9.0-RC1.jar -cp /home/itdocker/.m2/repository/org/inlinetest/inlinetest/1.0/inlinetest-1.0.jar:inlinetests:/home/itdocker/exli/java/raninline/target/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/xpp3/xpp3/1.1.3.3/xpp3-1.1.3.3.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/schema/XmlSchema/1.4.7/XmlSchema-1.4.7.jar:/home/itdocker/.m2/repository/org/apache/woden/woden-impl-dom/1.0M9/woden-impl-dom-1.0M9.jar:/home/itdocker/.m2/repository/org/codehaus/woodstox/stax2-api/3.1.1/stax2-api-3.1.1.jar:/home/itdocker/.m2/repository/commons-fileupload/commons-fileupload/1.3.1/commons-fileupload-1.3.1.jar:/home/itdocker/.m2/repository/stax/stax-api/1.0.1/stax-api-1.0.1.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-activation_1.1_spec/1.0.2/geronimo-activation_1.1_spec-1.0.2.jar:/home/itdocker/.m2/repository/commons-logging/commons-logging/1.1.1/commons-logging-1.1.1.jar:/home/itdocker/.m2/repository/commons-httpclient/commons-httpclient/3.1/commons-httpclient-3.1.jar:/home/itdocker/.m2/repository/org/apache/httpcomponents/httpcore/4.0/httpcore-4.0.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-transport-http/1.6.4/axis2-transport-http-1.6.4.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-api/1.2.15/axiom-api-1.2.15.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-adb/1.6.4/axis2-adb-1.6.4.jar:/home/itdocker/.m2/repository/org/codehaus/woodstox/woodstox-core-asl/4.2.0/woodstox-core-asl-4.2.0.jar:/home/itdocker/.m2/repository/javax/ws/rs/jsr311-api/1.1.1/jsr311-api-1.1.1.jar:/home/itdocker/.m2/repository/org/apache/neethi/neethi/3.0.2/neethi-3.0.2.jar:/home/itdocker/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar:/home/itdocker/.m2/repository/org/slf4j/slf4j-api/1.7.33/slf4j-api-1.7.33.jar:/home/itdocker/.m2/repository/org/raninline/raninline/1.0-SNAPSHOT/raninline-1.0-SNAPSHOT.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-compat/1.2.15/axiom-compat-1.2.15.jar:/home/itdocker/.m2/repository/org/apache/woden/woden-api/1.0M9/woden-api-1.0M9.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-stax-api_1.0_spec/1.0.1/geronimo-stax-api_1.0_spec-1.0.1.jar:/home/itdocker/.m2/repository/org/slf4j/slf4j-simple/1.7.33/slf4j-simple-1.7.33.jar:/home/itdocker/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/test-classes:/home/itdocker/.m2/repository/org/apache/woden/woden-impl-commons/1.0M9/woden-impl-commons-1.0M9.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-transport-local/1.6.4/axis2-transport-local-1.6.4.jar:/home/itdocker/.m2/repository/commons-io/commons-io/2.2/commons-io-2.2.jar:/home/itdocker/.m2/repository/org/apache/ws/commons/axiom/axiom-impl/1.2.15/axiom-impl-1.2.15.jar:/home/itdocker/.m2/repository/stax/stax/1.2.0/stax-1.2.0.jar:/home/itdocker/.m2/repository/org/apache/axis2/axis2-kernel/1.6.4/axis2-kernel-1.6.4.jar:/home/itdocker/.m2/repository/wsdl4j/wsdl4j/1.6.2/wsdl4j-1.6.2.jar:/home/itdocker/.m2/repository/org/apache/james/apache-mime4j-core/0.7.2/apache-mime4j-core-0.7.2.jar:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-jta_1.1_spec/1.1/geronimo-jta_1.1_spec-1.1.jar:/home/itdocker/.m2/repository/commons-codec/commons-codec/1.2/commons-codec-1.2.jar:/home/itdocker/.m2/repository/jaxen/jaxen/1.1.6/jaxen-1.1.6.jar:/home/itdocker/exli/_downloads/wmixvideo_nfe/target/classes:/home/itdocker/.m2/repository/org/apache/geronimo/specs/geronimo-ws-metadata_2.0_spec/1.1.2/geronimo-ws-metadata_2.0_spec-1.1.2.jar:/home/itdocker/.m2/repository/org/simpleframework/simple-xml/2.7.1/simple-xml-2.7.1.jar:/home/itdocker/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar --select-package com --reports-dir reports"
+                },
+                {
+                    "@name": "sun.java.launcher",
+                    "@value": "SUN_STANDARD"
+                },
+                {
+                    "@name": "sun.jnu.encoding",
+                    "@value": "UTF-8"
+                },
+                {
+                    "@name": "sun.management.compiler",
+                    "@value": "HotSpot 64-Bit Tiered Compilers"
+                },
+                {
+                    "@name": "sun.os.patch.level",
+                    "@value": "unknown"
+                },
+                {
+                    "@name": "user.country",
+                    "@value": "US"
+                },
+                {
+                    "@name": "user.dir",
+                    "@value": "/home/itdocker/exli/_downloads/wmixvideo_nfe"
+                },
+                {
+                    "@name": "user.home",
+                    "@value": "/home/itdocker"
+                },
+                {
+                    "@name": "user.language",
+                    "@value": "en"
+                },
+                {
+                    "@name": "user.name",
+                    "@value": "itdocker"
+                },
+                {
+                    "@name": "user.timezone",
+                    "@value": "Etc/UTC"
+                }
+            ]
+        },
+        "system-out": "unique-id: [engine:junit-jupiter]\ndisplay-name: JUnit Jupiter",
+        "testcase": [
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_199Test",
+                "@name": "testLine240()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_199Test]/[method:testLine240()]\ndisplay-name: testLine240()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine143()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine143()]\ndisplay-name: testLine143()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_218Test",
+                "@name": "testLine268()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_218Test]/[method:testLine268()]\ndisplay-name: testLine268()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine119()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine119()]\ndisplay-name: testLine119()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_41Test",
+                "@name": "testLine46()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_41Test]/[method:testLine46()]\ndisplay-name: testLine46()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_208Test",
+                "@name": "testLine255()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_208Test]/[method:testLine255()]\ndisplay-name: testLine255()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_190Test",
+                "@name": "testLine224()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_190Test]/[method:testLine224()]\ndisplay-name: testLine224()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_747Test",
+                "@name": "testLine844()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_747Test]/[method:testLine844()]\ndisplay-name: testLine844()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine122()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine122()]\ndisplay-name: testLine122()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_83Test",
+                "@name": "testLine116()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_83Test]/[method:testLine116()]\ndisplay-name: testLine116()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine162()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine162()]\ndisplay-name: testLine162()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine94()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine94()]\ndisplay-name: testLine94()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_775Test",
+                "@name": "testLine876()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_775Test]/[method:testLine876()]\ndisplay-name: testLine876()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine122()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine122()]\ndisplay-name: testLine122()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine57()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test]/[method:testLine57()]\ndisplay-name: testLine57()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine34()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine34()]\ndisplay-name: testLine34()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine118()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine118()]\ndisplay-name: testLine118()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine81()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine81()]\ndisplay-name: testLine81()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital_83Test",
+                "@name": "testLine91()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFAssinaturaDigital_83Test]/[method:testLine91()]\ndisplay-name: testLine91()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_782Test",
+                "@name": "testLine886()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_782Test]/[method:testLine886()]\ndisplay-name: testLine886()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine47()",
+                "@time": "0.069",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine47()]\ndisplay-name: testLine47()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.qrcode20.NFGeraQRCodeContingenciaOffline20_23Test",
+                "@name": "testLine27()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.qrcode20.NFGeraQRCodeContingenciaOffline20_23Test]/[method:testLine27()]\ndisplay-name: testLine27()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_246Test",
+                "@name": "testLine314()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_246Test]/[method:testLine314()]\ndisplay-name: testLine314()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_218Test",
+                "@name": "testLine271()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_218Test]/[method:testLine271()]\ndisplay-name: testLine271()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_832Test",
+                "@name": "testLine942()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_832Test]/[method:testLine942()]\ndisplay-name: testLine942()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine133()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine133()]\ndisplay-name: testLine133()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine110()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine110()]\ndisplay-name: testLine110()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine179()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine179()]\ndisplay-name: testLine179()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine145()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine145()]\ndisplay-name: testLine145()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine20()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine20()]\ndisplay-name: testLine20()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine158()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine158()]\ndisplay-name: testLine158()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_655Test",
+                "@name": "testLine733()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_655Test]/[method:testLine733()]\ndisplay-name: testLine733()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_199Test",
+                "@name": "testLine241()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_199Test]/[method:testLine241()]\ndisplay-name: testLine241()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_218Test",
+                "@name": "testLine269()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_218Test]/[method:testLine269()]\ndisplay-name: testLine269()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine144()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine144()]\ndisplay-name: testLine144()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine150()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine150()]\ndisplay-name: testLine150()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_41Test",
+                "@name": "testLine45()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_41Test]/[method:testLine45()]\ndisplay-name: testLine45()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine182()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine182()]\ndisplay-name: testLine182()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_208Test",
+                "@name": "testLine256()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_208Test]/[method:testLine256()]\ndisplay-name: testLine256()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine118()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine118()]\ndisplay-name: testLine118()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine24()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine24()]\ndisplay-name: testLine24()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_747Test",
+                "@name": "testLine843()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_747Test]/[method:testLine843()]\ndisplay-name: testLine843()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine121()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine121()]\ndisplay-name: testLine121()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine93()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine93()]\ndisplay-name: testLine93()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_655Test",
+                "@name": "testLine729()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_655Test]/[method:testLine729()]\ndisplay-name: testLine729()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_50Test",
+                "@name": "testLine60()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_50Test]/[method:testLine60()]\ndisplay-name: testLine60()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_199Test",
+                "@name": "testLine238()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_199Test]/[method:testLine238()]\ndisplay-name: testLine238()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine121()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine121()]\ndisplay-name: testLine121()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine58()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test]/[method:testLine58()]\ndisplay-name: testLine58()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_775Test",
+                "@name": "testLine877()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_775Test]/[method:testLine877()]\ndisplay-name: testLine877()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine50()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine50()]\ndisplay-name: testLine50()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine117()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine117()]\ndisplay-name: testLine117()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine82()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine82()]\ndisplay-name: testLine82()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_255Test",
+                "@name": "testLine324()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_255Test]/[method:testLine324()]\ndisplay-name: testLine324()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1256Test",
+                "@name": "testLine1263()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1256Test]/[method:testLine1263()]\ndisplay-name: testLine1263()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_728Test",
+                "@name": "testLine812()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_728Test]/[method:testLine812()]\ndisplay-name: testLine812()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFAssinaturaDigital_83Test",
+                "@name": "testLine92()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFAssinaturaDigital_83Test]/[method:testLine92()]\ndisplay-name: testLine92()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine129()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine129()]\ndisplay-name: testLine129()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_80Test",
+                "@name": "testLine104()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_80Test]/[method:testLine104()]\ndisplay-name: testLine104()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_664Test",
+                "@name": "testLine743()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_664Test]/[method:testLine743()]\ndisplay-name: testLine743()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_246Test",
+                "@name": "testLine313()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_246Test]/[method:testLine313()]\ndisplay-name: testLine313()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine163()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine163()]\ndisplay-name: testLine163()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine35()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine35()]\ndisplay-name: testLine35()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine132()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine132()]\ndisplay-name: testLine132()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_104Test",
+                "@name": "testLine139()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_104Test]/[method:testLine139()]\ndisplay-name: testLine139()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine146()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine146()]\ndisplay-name: testLine146()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine46()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine46()]\ndisplay-name: testLine46()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_655Test",
+                "@name": "testLine732()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_655Test]/[method:testLine732()]\ndisplay-name: testLine732()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine159()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine159()]\ndisplay-name: testLine159()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine159()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine159()]\ndisplay-name: testLine159()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine151()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine151()]\ndisplay-name: testLine151()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1558Test",
+                "@name": "testLine1566()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1558Test]/[method:testLine1566()]\ndisplay-name: testLine1566()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_59Test",
+                "@name": "testLine73()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_59Test]/[method:testLine73()]\ndisplay-name: testLine73()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.utils.NFGeraQRCode_39Test",
+                "@name": "testLine44()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.utils.NFGeraQRCode_39Test]/[method:testLine44()]\ndisplay-name: testLine44()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine25()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine25()]\ndisplay-name: testLine25()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_190Test",
+                "@name": "testLine226()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_190Test]/[method:testLine226()]\ndisplay-name: testLine226()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_199Test",
+                "@name": "testLine239()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_199Test]/[method:testLine239()]\ndisplay-name: testLine239()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine124()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine124()]\ndisplay-name: testLine124()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine96()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine96()]\ndisplay-name: testLine96()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine120()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine120()]\ndisplay-name: testLine120()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine185()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine185()]\ndisplay-name: testLine185()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_181Test",
+                "@name": "testLine213()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_181Test]/[method:testLine213()]\ndisplay-name: testLine213()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine55()",
+                "@time": "0.002",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test]/[method:testLine55()]\ndisplay-name: testLine55()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_775Test",
+                "@name": "testLine878()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_775Test]/[method:testLine878()]\ndisplay-name: testLine878()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine83()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine83()]\ndisplay-name: testLine83()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1256Test",
+                "@name": "testLine1262()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1256Test]/[method:testLine1262()]\ndisplay-name: testLine1262()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_237Test",
+                "@name": "testLine296()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_237Test]/[method:testLine296()]\ndisplay-name: testLine296()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine101()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine101()]\ndisplay-name: testLine101()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_80Test",
+                "@name": "testLine105()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_80Test]/[method:testLine105()]\ndisplay-name: testLine105()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_782Test",
+                "@name": "testLine888()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_782Test]/[method:testLine888()]\ndisplay-name: testLine888()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine162()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine162()]\ndisplay-name: testLine162()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine109()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine109()]\ndisplay-name: testLine109()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_246Test",
+                "@name": "testLine312()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_246Test]/[method:testLine312()]\ndisplay-name: testLine312()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine147()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine147()]\ndisplay-name: testLine147()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine112()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine112()]\ndisplay-name: testLine112()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine45()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine45()]\ndisplay-name: testLine45()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_29Test",
+                "@name": "testLine45()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_29Test]/[method:testLine45()]\ndisplay-name: testLine45()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_655Test",
+                "@name": "testLine731()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_655Test]/[method:testLine731()]\ndisplay-name: testLine731()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_199Test",
+                "@name": "testLine242()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_199Test]/[method:testLine242()]\ndisplay-name: testLine242()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_655Test",
+                "@name": "testLine730()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_655Test]/[method:testLine730()]\ndisplay-name: testLine730()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine142()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine142()]\ndisplay-name: testLine142()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine158()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine158()]\ndisplay-name: testLine158()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine152()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine152()]\ndisplay-name: testLine152()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_70Test",
+                "@name": "testLine93()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_70Test]/[method:testLine93()]\ndisplay-name: testLine93()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1558Test",
+                "@name": "testLine1567()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_1558Test]/[method:testLine1567()]\ndisplay-name: testLine1567()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_190Test",
+                "@name": "testLine225()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_190Test]/[method:testLine225()]\ndisplay-name: testLine225()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine26()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine26()]\ndisplay-name: testLine26()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_246Test",
+                "@name": "testLine310()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_246Test]/[method:testLine310()]\ndisplay-name: testLine310()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine95()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine95()]\ndisplay-name: testLine95()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine123()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine123()]\ndisplay-name: testLine123()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine184()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine184()]\ndisplay-name: testLine184()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_181Test",
+                "@name": "testLine214()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_181Test]/[method:testLine214()]\ndisplay-name: testLine214()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine56()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test]/[method:testLine56()]\ndisplay-name: testLine56()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_782Test",
+                "@name": "testLine887()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_782Test]/[method:testLine887()]\ndisplay-name: testLine887()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine84()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine84()]\ndisplay-name: testLine84()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_80Test",
+                "@name": "testLine106()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_80Test]/[method:testLine106()]\ndisplay-name: testLine106()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine100()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine100()]\ndisplay-name: testLine100()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_237Test",
+                "@name": "testLine297()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_237Test]/[method:testLine297()]\ndisplay-name: testLine297()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine161()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine161()]\ndisplay-name: testLine161()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_246Test",
+                "@name": "testLine311()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_246Test]/[method:testLine311()]\ndisplay-name: testLine311()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_747Test",
+                "@name": "testLine845()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_747Test]/[method:testLine845()]\ndisplay-name: testLine845()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine111()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine111()]\ndisplay-name: testLine111()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine148()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine148()]\ndisplay-name: testLine148()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_227Test",
+                "@name": "testLine285()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_227Test]/[method:testLine285()]\ndisplay-name: testLine285()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine25()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine25()]\ndisplay-name: testLine25()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine134()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine134()]\ndisplay-name: testLine134()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_782Test",
+                "@name": "testLine890()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_782Test]/[method:testLine890()]\ndisplay-name: testLine890()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine44()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine44()]\ndisplay-name: testLine44()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_70Test",
+                "@name": "testLine92()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_70Test]/[method:testLine92()]\ndisplay-name: testLine92()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine157()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine157()]\ndisplay-name: testLine157()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_237Test",
+                "@name": "testLine300()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_237Test]/[method:testLine300()]\ndisplay-name: testLine300()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_738Test",
+                "@name": "testLine831()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_738Test]/[method:testLine831()]\ndisplay-name: testLine831()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_181Test",
+                "@name": "testLine211()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_181Test]/[method:testLine211()]\ndisplay-name: testLine211()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine147()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine147()]\ndisplay-name: testLine147()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine153()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine153()]\ndisplay-name: testLine153()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_59Test",
+                "@name": "testLine75()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_59Test]/[method:testLine75()]\ndisplay-name: testLine75()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine27()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine27()]\ndisplay-name: testLine27()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_190Test",
+                "@name": "testLine228()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_190Test]/[method:testLine228()]\ndisplay-name: testLine228()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_50Test",
+                "@name": "testLine63()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_50Test]/[method:testLine63()]\ndisplay-name: testLine63()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine90()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine90()]\ndisplay-name: testLine90()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine126()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine126()]\ndisplay-name: testLine126()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_728Test",
+                "@name": "testLine815()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_728Test]/[method:testLine815()]\ndisplay-name: testLine815()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine98()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine98()]\ndisplay-name: testLine98()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_738Test",
+                "@name": "testLine828()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_738Test]/[method:testLine828()]\ndisplay-name: testLine828()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine30()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine30()]\ndisplay-name: testLine30()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine85()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine85()]\ndisplay-name: testLine85()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_255Test",
+                "@name": "testLine327()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_255Test]/[method:testLine327()]\ndisplay-name: testLine327()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_664Test",
+                "@name": "testLine746()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_664Test]/[method:testLine746()]\ndisplay-name: testLine746()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_70Test",
+                "@name": "testLine89()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_70Test]/[method:testLine89()]\ndisplay-name: testLine89()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_80Test",
+                "@name": "testLine107()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_80Test]/[method:testLine107()]\ndisplay-name: testLine107()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine160()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine160()]\ndisplay-name: testLine160()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_237Test",
+                "@name": "testLine298()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_237Test]/[method:testLine298()]\ndisplay-name: testLine298()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine149()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine149()]\ndisplay-name: testLine149()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_227Test",
+                "@name": "testLine284()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_227Test]/[method:testLine284()]\ndisplay-name: testLine284()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine114()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine114()]\ndisplay-name: testLine114()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine24()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine24()]\ndisplay-name: testLine24()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine103()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine103()]\ndisplay-name: testLine103()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_50Test",
+                "@name": "testLine59()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_50Test]/[method:testLine59()]\ndisplay-name: testLine59()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine43()",
+                "@time": "0.011",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine43()]\ndisplay-name: testLine43()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_70Test",
+                "@name": "testLine91()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_70Test]/[method:testLine91()]\ndisplay-name: testLine91()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test",
+                "@name": "testLine156()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_112Test]/[method:testLine156()]\ndisplay-name: testLine156()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_208Test",
+                "@name": "testLine252()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_208Test]/[method:testLine252()]\ndisplay-name: testLine252()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine148()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine148()]\ndisplay-name: testLine148()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_41Test",
+                "@name": "testLine49()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_41Test]/[method:testLine49()]\ndisplay-name: testLine49()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine28()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine28()]\ndisplay-name: testLine28()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.utils.NFGeraQRCode_39Test",
+                "@name": "testLine43()",
+                "@time": "0.003",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.utils.NFGeraQRCode_39Test]/[method:testLine43()]\ndisplay-name: testLine43()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_59Test",
+                "@name": "testLine74()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_59Test]/[method:testLine74()]\ndisplay-name: testLine74()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_190Test",
+                "@name": "testLine227()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_190Test]/[method:testLine227()]\ndisplay-name: testLine227()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.utils.NFVerificaChave_35Test",
+                "@name": "testLine39()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.utils.NFVerificaChave_35Test]/[method:testLine39()]\ndisplay-name: testLine39()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine125()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine125()]\ndisplay-name: testLine125()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine97()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine97()]\ndisplay-name: testLine97()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_728Test",
+                "@name": "testLine816()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_728Test]/[method:testLine816()]\ndisplay-name: testLine816()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine186()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine186()]\ndisplay-name: testLine186()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_738Test",
+                "@name": "testLine829()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_738Test]/[method:testLine829()]\ndisplay-name: testLine829()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_181Test",
+                "@name": "testLine212()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_181Test]/[method:testLine212()]\ndisplay-name: testLine212()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test",
+                "@name": "testLine54()",
+                "@time": "0.002",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaInfoCana_50Test]/[method:testLine54()]\ndisplay-name: testLine54()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine31()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine31()]\ndisplay-name: testLine31()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine86()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine86()]\ndisplay-name: testLine86()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_80Test",
+                "@name": "testLine108()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_80Test]/[method:testLine108()]\ndisplay-name: testLine108()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_664Test",
+                "@name": "testLine747()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_664Test]/[method:testLine747()]\ndisplay-name: testLine747()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_255Test",
+                "@name": "testLine328()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_255Test]/[method:testLine328()]\ndisplay-name: testLine328()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_782Test",
+                "@name": "testLine889()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_782Test]/[method:testLine889()]\ndisplay-name: testLine889()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_237Test",
+                "@name": "testLine299()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_237Test]/[method:testLine299()]\ndisplay-name: testLine299()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine23()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine23()]\ndisplay-name: testLine23()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine102()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine102()]\ndisplay-name: testLine102()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine113()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine113()]\ndisplay-name: testLine113()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_227Test",
+                "@name": "testLine283()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_227Test]/[method:testLine283()]\ndisplay-name: testLine283()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe310.utils.NFGeraChave_38Test",
+                "@name": "testLine42()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe310.utils.NFGeraChave_38Test]/[method:testLine42()]\ndisplay-name: testLine42()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_70Test",
+                "@name": "testLine90()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_70Test]/[method:testLine90()]\ndisplay-name: testLine90()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_208Test",
+                "@name": "testLine253()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_208Test]/[method:testLine253()]\ndisplay-name: testLine253()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.NFGeraQRCode_70Test",
+                "@name": "testLine74()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.NFGeraQRCode_70Test]/[method:testLine74()]\ndisplay-name: testLine74()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine124()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine124()]\ndisplay-name: testLine124()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine145()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine145()]\ndisplay-name: testLine145()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine181()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine181()]\ndisplay-name: testLine181()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_41Test",
+                "@name": "testLine48()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_41Test]/[method:testLine48()]\ndisplay-name: testLine48()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine29()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine29()]\ndisplay-name: testLine29()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine117()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine117()]\ndisplay-name: testLine117()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_747Test",
+                "@name": "testLine842()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_747Test]/[method:testLine842()]\ndisplay-name: testLine842()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_59Test",
+                "@name": "testLine77()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_59Test]/[method:testLine77()]\ndisplay-name: testLine77()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine120()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine120()]\ndisplay-name: testLine120()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine19()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine19()]\ndisplay-name: testLine19()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine92()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine92()]\ndisplay-name: testLine92()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_934Test",
+                "@name": "testLine939()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_934Test]/[method:testLine939()]\ndisplay-name: testLine939()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_50Test",
+                "@name": "testLine61()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_50Test]/[method:testLine61()]\ndisplay-name: testLine61()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine160()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine160()]\ndisplay-name: testLine160()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_775Test",
+                "@name": "testLine874()",
+                "@time": "0.003",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_775Test]/[method:testLine874()]\ndisplay-name: testLine874()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine32()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine32()]\ndisplay-name: testLine32()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine87()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine87()]\ndisplay-name: testLine87()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine49()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine49()]\ndisplay-name: testLine49()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_255Test",
+                "@name": "testLine325()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_255Test]/[method:testLine325()]\ndisplay-name: testLine325()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_728Test",
+                "@name": "testLine813()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_728Test]/[method:testLine813()]\ndisplay-name: testLine813()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine128()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine128()]\ndisplay-name: testLine128()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_664Test",
+                "@name": "testLine744()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_664Test]/[method:testLine744()]\ndisplay-name: testLine744()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_104Test",
+                "@name": "testLine138()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_104Test]/[method:testLine138()]\ndisplay-name: testLine138()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine131()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine131()]\ndisplay-name: testLine131()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_227Test",
+                "@name": "testLine282()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_227Test]/[method:testLine282()]\ndisplay-name: testLine282()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine22()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine22()]\ndisplay-name: testLine22()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine89()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine89()]\ndisplay-name: testLine89()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_823Test",
+                "@name": "testLine932()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_823Test]/[method:testLine932()]\ndisplay-name: testLine932()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_218Test",
+                "@name": "testLine267()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_218Test]/[method:testLine267()]\ndisplay-name: testLine267()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine123()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine123()]\ndisplay-name: testLine123()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test",
+                "@name": "testLine180()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_127Test]/[method:testLine180()]\ndisplay-name: testLine180()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_738Test",
+                "@name": "testLine830()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_738Test]/[method:testLine830()]\ndisplay-name: testLine830()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test",
+                "@name": "testLine146()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_105Test]/[method:testLine146()]\ndisplay-name: testLine146()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_181Test",
+                "@name": "testLine210()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_181Test]/[method:testLine210()]\ndisplay-name: testLine210()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.NFGeraQRCode_70Test",
+                "@name": "testLine75()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.NFGeraQRCode_70Test]/[method:testLine75()]\ndisplay-name: testLine75()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine116()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine116()]\ndisplay-name: testLine116()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_41Test",
+                "@name": "testLine47()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_41Test]/[method:testLine47()]\ndisplay-name: testLine47()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_208Test",
+                "@name": "testLine254()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_208Test]/[method:testLine254()]\ndisplay-name: testLine254()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_747Test",
+                "@name": "testLine841()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_747Test]/[method:testLine841()]\ndisplay-name: testLine841()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_59Test",
+                "@name": "testLine76()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_59Test]/[method:testLine76()]\ndisplay-name: testLine76()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine91()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine91()]\ndisplay-name: testLine91()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_50Test",
+                "@name": "testLine62()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_50Test]/[method:testLine62()]\ndisplay-name: testLine62()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_934Test",
+                "@name": "testLine938()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.cte300.webservices.recepcao.CteRecepcaoStub_934Test]/[method:testLine938()]\ndisplay-name: testLine938()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine161()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine161()]\ndisplay-name: testLine161()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine99()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine99()]\ndisplay-name: testLine99()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_775Test",
+                "@name": "testLine875()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_775Test]/[method:testLine875()]\ndisplay-name: testLine875()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_738Test",
+                "@name": "testLine827()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_738Test]/[method:testLine827()]\ndisplay-name: testLine827()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_20Test",
+                "@name": "testLine33()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_20Test]/[method:testLine33()]\ndisplay-name: testLine33()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test",
+                "@name": "testLine119()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_89Test]/[method:testLine119()]\ndisplay-name: testLine119()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_255Test",
+                "@name": "testLine326()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_255Test]/[method:testLine326()]\ndisplay-name: testLine326()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_728Test",
+                "@name": "testLine814()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_728Test]/[method:testLine814()]\ndisplay-name: testLine814()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test",
+                "@name": "testLine48()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_31Test]/[method:testLine48()]\ndisplay-name: testLine48()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_218Test",
+                "@name": "testLine270()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_218Test]/[method:testLine270()]\ndisplay-name: testLine270()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_104Test",
+                "@name": "testLine140()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_104Test]/[method:testLine140()]\ndisplay-name: testLine140()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_664Test",
+                "@name": "testLine745()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_664Test]/[method:testLine745()]\ndisplay-name: testLine745()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.utils.qrcode20.NFGeraQRCodeContingenciaOffline20_23Test",
+                "@name": "testLine28()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.utils.qrcode20.NFGeraQRCodeContingenciaOffline20_23Test]/[method:testLine28()]\ndisplay-name: testLine28()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine127()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine127()]\ndisplay-name: testLine127()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine130()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine130()]\ndisplay-name: testLine130()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_72Test",
+                "@name": "testLine104()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_72Test]/[method:testLine104()]\ndisplay-name: testLine104()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test",
+                "@name": "testLine115()",
+                "@time": "0.001",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_105Test]/[method:testLine115()]\ndisplay-name: testLine115()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.utils.DFUtils_107Test",
+                "@name": "testLine144()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.utils.DFUtils_107Test]/[method:testLine144()]\ndisplay-name: testLine144()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFStringValidador_227Test",
+                "@name": "testLine281()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFStringValidador_227Test]/[method:testLine281()]\ndisplay-name: testLine281()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test",
+                "@name": "testLine21()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_15Test]/[method:testLine21()]\ndisplay-name: testLine21()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test",
+                "@name": "testLine88()",
+                "@time": "0",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.validadores.DFXMLValidador_61Test]/[method:testLine88()]\ndisplay-name: testLine88()"
+            },
+            {
+                "@classname": "com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test",
+                "@name": "testLine157()",
+                "@time": "0.004",
+                "system-out": "unique-id: [engine:junit-jupiter]/[class:com.fincatto.documentofiscal.nfe400.classes.nota.NFNotaInfoIdentificacao_127Test]/[method:testLine157()]\ndisplay-name: testLine157()"
+            }
+        ]
+    }
+}

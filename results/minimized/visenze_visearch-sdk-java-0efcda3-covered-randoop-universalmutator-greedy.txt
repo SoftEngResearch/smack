@@ -1,0 +1,4 @@
+visenze_visearch-sdk-java#com.visenze.visearch.ClientConfig_34Test#testLine39()#r1
+visenze_visearch-sdk-java#com.visenze.visearch.ClientConfig_35Test#testLine41()#r1
+visenze_visearch-sdk-java#com.visenze.visearch.ClientConfig_36Test#testLine43()#r1
+visenze_visearch-sdk-java#com.visenze.visearch.ClientConfig_42Test#testLine50()#r1

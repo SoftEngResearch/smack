@@ -1,0 +1,1 @@
+ralscha_extclassgenerator;ch.rasc.extclassgenerator.ModelAnnotationProcessor;151;156

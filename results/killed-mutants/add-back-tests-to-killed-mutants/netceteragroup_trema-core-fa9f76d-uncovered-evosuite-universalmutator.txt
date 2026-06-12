@@ -1,0 +1,7 @@
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine116(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine110(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine115(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine112(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine117(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine109(),netceteragroup_trema-core-7
+netceteragroup_trema-core#com.netcetera.trema.core.exporting.AndroidExporter_104Test#testLine113(),netceteragroup_trema-core-7

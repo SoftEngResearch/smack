@@ -1,0 +1,20 @@
+[
+    {
+        "exception": "expected: </\\/Ext.define(\"null\",{extend:\"Ext.data.Model\",config:{fields:[]}});\\//> but was: <>",
+        "id": 0,
+        "killed": true,
+        "time": 2.6745026111602783
+    },
+    {
+        "exception": "expected: </\\/Ext.define(\"null\",{extend:\"Ext.data.Model\",config:{fields:[]}});\\//> but was: <//Ext.define(\"null\",{extend:\"Ext.data.Model\",config:{fields:[]}});//>",
+        "id": 1,
+        "killed": true,
+        "time": 2.6486520767211914
+    },
+    {
+        "exception": "expected: <Ext.define('/range/',{extend:'Ext.data.Model',config:{fields:[],proxy:{type:'direct',api:{create:'/hi!/'}}}});> but was: <Ext.define(\"/range/\",{extend:\"Ext.data.Model\",config:{fields:[],proxy:{type:\"direct\",api:{create:\"/hi!/\"}}}});>",
+        "id": 2,
+        "killed": true,
+        "time": 2.7505457401275635
+    }
+]

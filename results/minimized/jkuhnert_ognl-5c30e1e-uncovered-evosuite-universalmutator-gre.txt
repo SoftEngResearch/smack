@@ -1,0 +1,10 @@
+jkuhnert_ognl#ognl.ASTAdd_193Test#testLine227()#r1
+jkuhnert_ognl#ognl.ASTAdd_209Test#testLine245()#r1
+jkuhnert_ognl#ognl.ASTAssign_82Test#testLine87()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_2611Test#testLine2727()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_2616Test#testLine2733()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_2616Test#testLine2735()#r0
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2739()#r1
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2741()#r0
+jkuhnert_ognl#ognl.OgnlRuntime_2621Test#testLine2742()#r0
+jkuhnert_ognl#ognl.internal.ClassCacheImpl_49Test#testLine53()#r1

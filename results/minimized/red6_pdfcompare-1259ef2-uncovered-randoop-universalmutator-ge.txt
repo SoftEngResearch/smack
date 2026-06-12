@@ -1,0 +1,2 @@
+red6_pdfcompare#de.redsix.pdfcompare.AbstractCompareResultWithSwap_126Test#testLine130()#r1
+red6_pdfcompare#de.redsix.pdfcompare.PdfComparator_492Test#testLine496()#r1

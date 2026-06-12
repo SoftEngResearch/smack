@@ -1,0 +1,10 @@
+[
+    {
+        "inline_test_linenumber": "23",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/AquaticInformatics_aquarius-sdk-java/src/main/java/com/aquaticinformatics/aquarius/sdk/AquariusServerVersion.java",
+        "killed_mutant_id": 4,
+        "target_stmt_linenumber": "19",
+        "test_class_name": "com.aquaticinformatics.aquarius.sdk.AquariusServerVersion_19Test",
+        "test_method_name": "testLine23()"
+    }
+]

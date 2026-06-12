@@ -1,0 +1,42 @@
+[
+    {
+        "inline_test_linenumber": "205",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 19,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine205()"
+    },
+    {
+        "inline_test_linenumber": "205",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 20,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine205()"
+    },
+    {
+        "inline_test_linenumber": "205",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 21,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine205()"
+    },
+    {
+        "inline_test_linenumber": "205",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 22,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine205()"
+    },
+    {
+        "inline_test_linenumber": "205",
+        "killed_mutant_file_path": "/home/itdocker/exli/_downloads/Bernardo-MG_velocity-config-tool/src/main/java/com/bernardomg/velocity/tool/ConfigTool.java",
+        "killed_mutant_id": 23,
+        "target_stmt_linenumber": "200",
+        "test_class_name": "com.bernardomg.velocity.tool.ConfigTool_200Test",
+        "test_method_name": "testLine205()"
+    }
+]

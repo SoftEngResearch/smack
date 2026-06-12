@@ -1,0 +1,1 @@
+jenkinsci_email-ext-plugin;hudson.plugins.emailext.plugins.content.FailedTestsContent;237;243

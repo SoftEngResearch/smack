@@ -1,0 +1,106 @@
+[
+    {
+        "grep-cmd": "grep -rn NetworkConfig_798 /home/itdocker/mlinline-internal/generated-tests/hyperledger_fabric-sdk-java/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "byte[] pemBytes = getJsonValueAsList(jsonTlsCaCerts.get(\"pem\"), NetworkConfig::getJsonValueAsString).stream().collect(Collectors.joining(\"\\n\")).getBytes();",
+        "tool": [],
+        "url": "https://github.com/hyperledger/fabric-sdk-java/tree/da35400/src/main/java/org/hyperledger/fabric/sdk/NetworkConfig.java#L798"
+    },
+    {
+        "grep-cmd": "grep -rn ExtendedEmailPublisher_1047 /home/itdocker/mlinline-internal/generated-tests/jenkinsci_email-ext-plugin/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "FilePath savedOutput = new FilePath(workspace, String.format(\"%s-%s%s\", context.getTrigger().getDescriptor().getDisplayName(), context.getRun().getId(), extension));",
+        "tool": [],
+        "url": "https://github.com/jenkinsci/email-ext-plugin/tree/699277c/src/main/java/hudson/plugins/emailext/ExtendedEmailPublisher.java#L1047"
+    },
+    {
+        "grep-cmd": "grep -rn ModelGenerator_539 /home/itdocker/mlinline-internal/generated-tests/ralscha_extclassgenerator/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "name = StringUtils.uncapitalize(method.getName().substring(2));",
+        "tool": [],
+        "url": "https://github.com/ralscha/extclassgenerator/tree/40ad147/src/main/java/ch/rasc/extclassgenerator/ModelGenerator.java#L539"
+    },
+    {
+        "grep-cmd": "grep -rn ModelGenerator_536 /home/itdocker/mlinline-internal/generated-tests/ralscha_extclassgenerator/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "name = StringUtils.uncapitalize(method.getName().substring(3));",
+        "tool": [],
+        "url": "https://github.com/ralscha/extclassgenerator/tree/40ad147/src/main/java/ch/rasc/extclassgenerator/ModelGenerator.java#L536"
+    },
+    {
+        "grep-cmd": "grep -rn AbstractCompareResultWithSwap_126 /home/itdocker/mlinline-internal/generated-tests/red6_pdfcompare/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "final Path tempFile = getTempDir().resolve(String.format(\"partial_%06d.pdf\", minPageIndex));",
+        "tool": [],
+        "url": "https://github.com/red6/pdfcompare/tree/1259ef2/src/main/java/de/redsix/pdfcompare/AbstractCompareResultWithSwap.java#L126"
+    },
+    {
+        "grep-cmd": "grep -rn User_607 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (isBlank(getBirthday()) || getBirthday().split(\"/\").length < 2)",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/lombok/com/restfb/types/User.java#L607"
+    },
+    {
+        "grep-cmd": "grep -rn Subscription_97 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "fields = compatFields.stream().map(SubscriptionField::new).collect(Collectors.toList());",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/lombok/com/restfb/types/Subscription.java#L97"
+    },
+    {
+        "grep-cmd": "grep -rn DefaultFacebookClient_311 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "if (Stream.of(parameters).anyMatch(p -> IDS_PARAM_NAME.equals(p.name)))",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/DefaultFacebookClient.java#L311"
+    },
+    {
+        "grep-cmd": "grep -rn DefaultFacebookClient_428 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "String json = makeRequest(\"/oauth/exchange_sessions\", true, false, null, Parameter.with(CLIENT_ID, appId), Parameter.with(PARAM_CLIENT_SECRET, secretKey), Parameter.with(\"sessions\", String.join(\",\", sessionKeys)));",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/DefaultFacebookClient.java#L428"
+    },
+    {
+        "grep-cmd": "grep -rn DefaultFacebookClient_885 /home/itdocker/mlinline-internal/generated-tests/restfb_restfb/uncovered-stmts-evosuite-tests",
+        "grep-res": "No evosuite tests are generated.",
+        "label": "",
+        "line": "apiCall = apiCall.substring(1);",
+        "tool": [],
+        "url": "https://github.com/restfb/restfb/tree/35a34dd/src/main/java/com/restfb/DefaultFacebookClient.java#L885"
+    },
+    {
+        "grep-cmd": "grep -rn Element_748 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "boolean hasPermittedElementAsChild = this.getChildren().stream().anyMatch(element -> elementTypes.contains(element.getClass()));",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L748"
+    },
+    {
+        "grep-cmd": "grep -rn Element_765 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "boolean hasPermittedElementAsChild = this.getChildren().stream().anyMatch(element -> elementTypes.contains(element.getClass()));",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L765"
+    },
+    {
+        "grep-cmd": "grep -rn Element_816 /home/itdocker/mlinline-internal/generated-tests/finos_messageml-utils/uncovered-stmts-evosuite-tests",
+        "grep-res": "evosuite tests are generated.",
+        "label": "",
+        "line": "boolean hasExceeded = elementTypes.stream().anyMatch(type -> findElements(type).size() > maxCountPerElementType);",
+        "tool": [],
+        "url": "https://github.com/finos/messageml-utils/tree/b4c75c6/src/main/java/org/symphonyoss/symphony/messageml/elements/Element.java#L816"
+    }
+]

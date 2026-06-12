@@ -1,0 +1,6 @@
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_344Test#testLine363()#r1
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_346Test#testLine365()#r1
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_352Test#testLine372()#r1
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_74Test#testLine79()#r0
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_75Test#testLine80()#r1
+phax_ph-pdf-layout#com.helger.pdflayout.spec.LoadedFont_75Test#testLine89()#r0
